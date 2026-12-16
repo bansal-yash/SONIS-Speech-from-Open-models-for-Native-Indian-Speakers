@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Demo · Team 8511</title>
+<style>
+  /* SONIS design language (the deck's tools/design.py, variants.py, typeset.py, spacing.py):
+     Barlow / Barlow Condensed Bold / IBM Plex Mono / Noto Sans for Devanagari and Tamil; a hue per part;
+     margin 86, kicker 56, footer 1020; borders 3 px in ink; corners 4 tags, 8 boxes, 16 cards, pill for chips */
+  @font-face { font-family:"Barlow"; src:url("fonts/Barlow-Regular.ttf") format("truetype"); font-weight:400; font-style:normal; font-display:block; }
+  @font-face { font-family:"Barlow"; src:url("fonts/Barlow-Bold.ttf") format("truetype"); font-weight:700; font-style:normal; font-display:block; }
+  @font-face { font-family:"Barlow"; src:url("fonts/Barlow-Italic.ttf") format("truetype"); font-weight:400; font-style:italic; font-display:block; }
+  @font-face { font-family:"Barlow Condensed"; src:url("fonts/BarlowCondensed-Bold.ttf") format("truetype"); font-weight:700; font-style:normal; font-display:block; }
+  @font-face { font-family:"IBM Plex Mono"; src:url("fonts/IBMPlexMono-Regular.ttf") format("truetype"); font-weight:400; font-style:normal; font-display:block; }
+  @font-face { font-family:"IBM Plex Mono"; src:url("fonts/IBMPlexMono-Bold.ttf") format("truetype"); font-weight:700; font-style:normal; font-display:block; }
+  @font-face { font-family:"Noto Sans Devanagari"; src:url("fonts/NotoSansDevanagari-Regular.ttf") format("truetype"); font-weight:400; font-style:normal; font-display:block; }
+  @font-face { font-family:"Noto Sans Devanagari"; src:url("fonts/NotoSansDevanagari-Bold.ttf") format("truetype"); font-weight:700; font-style:normal; font-display:block; }
+  @font-face { font-family:"Noto Sans Tamil"; src:url("fonts/NotoSansTamil-Regular.ttf") format("truetype"); font-weight:400; font-style:normal; font-display:block; }
+  @font-face { font-family:"Noto Sans Tamil"; src:url("fonts/NotoSansTamil-Bold.ttf") format("truetype"); font-weight:700; font-style:normal; font-display:block; }
+  :root {
+    /* neutrals */
+    --ink:#24211D; --textgrey:#3A3530; --label:#5A544C; --muted:#6E655A; --border:#958A7A; --base:#B8B0A3; --rule:#DDD6C9; --page:#FFFCF8;
+    /* highlight, signal */
+    --yellow:#FCEBC4; --gold:#FFD46F; --red:#B4322A; --redtint:#F6DAD3;
+    /* parts: hue, dark, light, tint */
+    --p1:#276F42; --p1d:#1B4D2D; --p1l:#A9D6B7; --p1t:#DDEFE3;
+    --p2:#7A3A9E; --p2d:#4B2266; --p2l:#D5B6EA; --p2t:#F1E6F8;
+    --p3:#1C64B4; --p3d:#123F75; --p3l:#A6C4EA; --p3t:#DFE9F7;
+    --p4:#C01F7E; --p4d:#701247; --p4l:#F6B4DA; --p4t:#FDE5F2;
+    --hue:var(--ink); --hued:var(--ink); --huet:var(--rule);
+    --sans:"Barlow","Noto Sans Devanagari","Noto Sans Tamil",sans-serif;
+    --head:"Barlow Condensed","Noto Sans Devanagari",sans-serif;
+    --mono:"IBM Plex Mono","Noto Sans Devanagari","Noto Sans Tamil",monospace;
+    --W:3px;                                 /* every border: one weight, in ink */
+  }
+  .pt2 { --hue:var(--p2); --hued:var(--p2d); --huet:var(--p2t); }
+  .pt3 { --hue:var(--p3); --hued:var(--p3d); --huet:var(--p3t); }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html,body { width:100%; height:100%; background:var(--page); overflow:hidden; font-family:var(--sans); color:var(--ink); }
+  #stage { position:absolute; left:50%; top:50%; width:1920px; height:1080px; transform-origin:0 0; background:var(--page); overflow:hidden; }
+
+  /* kicker (56 from the top, at the margin): the part, in its hue, mono bold capitals; the counter in the label grey */
+  .head { position:absolute; top:56px; left:86px; right:86px; display:flex; align-items:center; }
+  .head .l { font-family:var(--mono); font-weight:700; font-size:25px; line-height:1.2; letter-spacing:2px; text-transform:uppercase; color:var(--hue); display:flex; align-items:center; }
+  .head .l::before { content:''; width:12px; height:12px; border-radius:6px; background:var(--hue); margin-right:14px; }
+  .head .l:empty::before { display:none; }
+  .head .l span { font-weight:400; color:var(--label); letter-spacing:1px; margin-left:18px; }
+  /* footer (1020): team and system at the left, progress and slide number at the right */
+  .foot { position:absolute; top:1012px; left:86px; right:86px; display:flex; justify-content:space-between; align-items:center;
+    font-family:var(--mono); font-size:24px; color:var(--label); letter-spacing:2px; }
+  .foot .fr { display:flex; align-items:center; gap:28px; }
+  .dots { display:flex; gap:8px; }
+  .dot { width:10px; height:10px; border-radius:5px; background:var(--rule); }
+  .dot.on { background:var(--hue); width:28px; }
+  .dot.done { background:var(--base); }
+  .sno { letter-spacing:1px; }
+  .body { position:absolute; top:120px; left:86px; right:86px; bottom:100px; }
+
+  /* ---------- audio player: a round ink button, the waveform in the baseline grey, played in the part's hue ---------- */
+  .player { display:flex; align-items:center; gap:32px; }
+  .pbtn { flex:none; width:104px; height:104px; border-radius:52px; border:var(--W) solid var(--ink); background:var(--page);
+    display:flex; align-items:center; justify-content:center; cursor:pointer; }
+  .pbtn svg { width:40px; height:40px; fill:var(--ink); }
+  .pbtn.playing { background:var(--hue); border-color:var(--hue); } .pbtn.playing svg { fill:var(--page); }
+  .player canvas { flex:1; height:130px; width:100%; }
+  .p3 { height:100%; display:flex; flex-direction:column; justify-content:center; }
+  .mini { margin-top:48px; } .mini .player { gap:24px; }
+  .mini .pbtn { width:68px; height:68px; border-radius:34px; } .mini .pbtn svg { width:28px; height:28px; }
+  .mini .player canvas { height:68px; } .mini .time { font-size:24px; width:200px; }
+  .time { font-family:var(--mono); font-size:24px; color:var(--label); width:230px; text-align:right; flex:none; white-space:nowrap; }
+
+  /* ---------- Part 2 ---------- */
+  .p2 { display:flex; flex-direction:column; justify-content:center; height:100%; gap:48px; }
+  .p2 { transform:translateY(-60px); }   /* enrollment and the three Part 2 slides sit a little above centre */
+  .chip { display:inline-block; font-size:43px; color:var(--label); }
+  .chip b { font-family:var(--head); font-weight:700; color:var(--hued); }
+  .bigtitle { font-family:var(--head); font-size:128px; font-weight:700; line-height:1.05; color:var(--ink); }
+  .sent { font-size:50px; line-height:1.45; color:var(--ink); }
+
+  /* ---------- Part 3 ---------- */
+  .words { font-size:64px; line-height:1.3; display:flex; flex-wrap:wrap; column-gap:18px; row-gap:22px; }
+  .w { display:inline-flex; flex-direction:column; transition:opacity .35s, color .35s; white-space:nowrap; }
+  .w .ul { height:4px; margin-top:2px; border-radius:2px; opacity:0; transition:opacity .35s; }
+  .w .badge { margin-top:8px; min-height:78px; font-family:var(--mono); font-size:28px; font-weight:700; line-height:38px; letter-spacing:1px; white-space:nowrap; opacity:0; transition:opacity .35s; }
+  .w .badge i { font-style:normal; opacity:.75; }
+  .w .badge { width:0; overflow:visible; }   /* the tag hangs to the right; it doesn't widen the word */
+  .w .badge .bt { display:inline-block; }
+  .tagged .w.t .ul, .tagged .w.t .badge { opacity:1; }
+  .focus .w { opacity:.3; } .focus .w.f { opacity:1; }
+  .focus .w.f .ul,.focus .w.f .badge { opacity:1; }
+  .raw .w { color:var(--ink); }
+  /* tag classes in the palette's hues (each reads at 4.5:1 or more on the page) */
+  .c-NUM{--c:var(--p3)} .c-CODE{--c:var(--p4)} .c-ABBR{--c:var(--p2)} .c-NAME{--c:var(--p1)} .c-PLAIN{--c:var(--muted)}
+  .w.t { color:var(--c); } .w .ul { background:var(--c); } .w .badge { color:var(--c); }
+  .legend { display:flex; gap:32px; font-family:var(--mono); font-size:25px; font-weight:700; letter-spacing:1px; color:var(--ink); margin-top:20px; opacity:0; transition:opacity .4s; }
+  .tagged .legend { opacity:1; }
+  .legend span::before { content:''; display:inline-block; width:16px; height:16px; border-radius:4px; background:var(--c); margin-right:10px; vertical-align:-1px; }
+
+  /* the three cards: panel (ink border, corner 16), section head in mono capitals over a rule */
+  .panel { margin-top:24px; display:grid; grid-template-columns:1.25fr 1fr 1.05fr; gap:32px; }
+  .card { background:var(--page); border:var(--W) solid var(--ink); border-radius:16px; padding:20px 28px; min-height:290px; opacity:0; animation:up .6s forwards; }
+  .card h4 { font-family:var(--mono); font-size:22px; font-weight:400; color:var(--label); letter-spacing:2px; text-transform:uppercase;
+    padding-bottom:6px; border-bottom:2px solid var(--rule); margin-bottom:12px; }
+  .card.c1 { animation-delay:0s; } .card.c2 { animation-delay:.9s; } .card.c3 { animation-delay:1.8s; }
+  @keyframes up { from { opacity:0; transform:translateY(12px);} to { opacity:1; transform:none; } }
+  /* rules: chip/petrol, the rule that writes the words chip/yellow, a reader (name, short form) chip/orange */
+  .rules { display:flex; flex-direction:column; gap:6px; }
+  .rule { font-family:var(--mono); font-size:20px; line-height:1.3; padding:4px 12px; border-radius:0; background:rgba(9,105,218,.08); color:var(--ink);
+    width:max-content; max-width:100%; }   /* rules arrive with their card, like the other two cards' contents */
+  .rule.last { background:rgba(255,193,7,.16); }
+  .rule.res { background:rgba(26,127,55,.1); }
+  .tree { font-family:var(--mono); font-size:22px; line-height:1.55; }
+  .tree .k { color:var(--label); } .tree .v { color:var(--p3d); font-weight:700; }
+  .spoken { font-size:40px; line-height:1.35; color:var(--p3d); font-weight:700; }
+  .written { font-size:26px; color:var(--label); margin-bottom:12px; font-family:var(--mono); }
+
+  .final { height:100%; display:flex; flex-direction:column; justify-content:center; padding-bottom:40px; }
+  .final .txt { font-size:50px; line-height:1.8; margin-top:0; }
+  .final .txt .hi { color:var(--ink); } .final .txt .en { color:var(--p3); }
+  .final .txt .hl { background:var(--yellow); border-radius:4px; padding:4px 4px; -webkit-box-decoration-break:clone; box-decoration-break:clone; }
+  .final .rawline { font-size:27px; color:var(--muted); line-height:1.5; margin-bottom:44px; }
+  .final .leg { display:flex; gap:32px; font-family:var(--mono); font-size:25px; font-weight:700; letter-spacing:1px; margin:44px 0 56px; color:var(--label); }
+  .final .leg .sw { display:inline-block; width:16px; height:16px; border-radius:4px; margin-right:10px; vertical-align:-1px; }
+  .stat { font-family:var(--mono); font-size:24px; color:var(--label); }
+  .stat b { color:var(--p3d); font-weight:700; }
+  .sm .words { font-size:40px; row-gap:0; column-gap:12px; } .sm .w .badge { font-size:22px; min-height:56px; line-height:28px; margin-top:5px; }
+  .sm .legend { margin-top:14px; font-size:24px; } .sm .panel { margin-top:18px; gap:24px; } .sm .card { min-height:0; padding:18px 24px; }
+  .sm .rule { font-size:19px; } .sm .tree { font-size:20px; line-height:1.5; } .sm .spoken { font-size:32px; } .sm .written { font-size:20px; }
+  .sm .final .txt, .sm.final .txt { font-size:33px; line-height:1.55; } .sm .rawline { font-size:19px; margin-bottom:16px; }
+  .md .words { font-size:56px; } .md.final .txt { font-size:44px; }
+  .p3:has(.panel) .card { min-height:0; }
+  /* tags and per-tag steps: the sentence stays at one height whatever the size of the cards below it */
+  .p3.tagged { justify-content:flex-start; padding-top:24px; }
+  /* raw-text step: the hidden tags take no height, so the lines sit close and the block is centred */
+  .raw .words { row-gap:20px; }
+  .raw .w .badge { min-height:0; height:0; margin-top:0; }
+  /* raw -> tags: words glide apart (script), then underlines, tags and legend fade in */
+  @keyframes fadein { from { opacity:0; } to { opacity:1; } }
+  .enter .w.t .ul, .enter .w.t .badge, .enter .legend { animation:fadein .45s .3s both; }
+  .thanks { height:100%; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:28px; }
+  .thanks .ty { font-family:var(--head); font-size:160px; font-weight:700; color:var(--ink); line-height:1; animation:up .7s both; }
+  .thanks .tyteam { font-family:var(--mono); font-weight:700; font-size:25px; color:var(--label); letter-spacing:2px; text-transform:uppercase; animation:up .7s .35s both; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <div class="head"><div class="l" id="hl"></div></div>
+  <div class="body" id="body"></div>
+  <div class="foot"><div class="fl" id="fl">TEAM 8511 · SONIS</div><div class="fr"><div class="dots" id="dots"></div><div class="sno" id="sno"></div></div></div>
+</div>
+<audio id="A" preload="auto"></audio>
+<script>
+const D = {"enroll": {"audio": "audio/enroll_hindi.wav", "bars": [1.0, 0.914, 0.825, 0.842, 0.811, 0.759, 0.759, 0.542, 0.843, 0.767, 0.472, 0.424, 0.405, 0.446, 0.546, 0.493, 0.567, 0.617, 0.456, 0.664, 0.7, 0.423, 0.506, 0.431, 0.234, 0.539, 0.591, 0.598, 0.29, 0.487, 0.594, 0.206, 0.733, 0.72, 0.688, 0.565, 0.424, 0.785, 0.584, 0.449, 0.455, 0.493, 0.556, 0.646, 0.623, 0.479, 0.287, 0.564, 0.466, 0.259, 0.07, 0.048, 0.056, 0.178, 0.204, 0.212, 0.104, 0.479, 0.913, 0.901, 0.688, 0.679, 0.54, 0.472, 0.405, 0.42, 0.511, 0.404, 0.4, 0.388, 0.468, 0.449, 0.715, 0.919, 0.695, 0.582, 0.511, 0.48, 0.515, 0.544, 0.641, 0.436, 0.546, 0.599, 0.614, 0.362, 0.11, 0.177, 0.163, 0.474, 0.602, 0.689, 0.678, 0.405, 0.262, 0.681, 0.8, 0.799, 0.788, 0.629, 0.521, 0.585, 0.607, 0.445, 0.383, 0.47, 0.399, 0.479, 0.413, 0.484, 0.342, 0.509, 0.685, 0.675, 0.529, 0.589, 0.292, 0.742, 0.705, 0.598, 0.249, 0.592, 0.67, 0.265, 0.465, 0.771, 0.777, 0.202, 0.477, 0.408, 0.541, 0.403, 0.58, 0.647, 0.675, 0.729, 0.598, 0.599, 0.514, 0.244], "dur": 10.5}, "p2": [{"audio": "audio/p2_bho_3.wav", "bars": [0.0, 0.0, 0.007, 0.071, 0.495, 0.942, 0.778, 0.63, 0.537, 0.177, 0.627, 0.982, 0.947, 0.949, 0.936, 0.7, 0.636, 0.31, 0.948, 0.957, 0.654, 0.614, 0.899, 1.0, 0.903, 0.557, 0.479, 0.464, 0.695, 0.639, 0.375, 0.319, 0.447, 0.506, 0.51, 0.428, 0.373, 0.273, 0.293, 0.328, 0.308, 0.266, 0.21, 0.113, 0.061, 0.015, 0.01, 0.006, 0.074, 0.397, 0.468, 0.472, 0.43, 0.527, 0.695, 0.68, 0.296, 0.168, 0.89, 0.913, 0.486, 0.541, 0.707, 0.712, 0.264, 0.383, 0.297, 0.17, 0.409, 0.543, 0.784, 0.833, 0.844, 0.731, 0.678, 0.762, 0.856, 0.72, 0.379, 0.354, 0.387, 0.398, 0.317, 0.201, 0.084, 0.026, 0.069, 0.098, 0.171, 0.179, 0.168, 0.126, 0.061, 0.021, 0.031, 0.529, 0.748, 0.732, 0.601, 0.739, 0.761, 0.607, 0.489, 0.649, 0.955, 0.956, 0.276, 0.205, 0.215, 0.496, 0.684, 0.687, 0.651, 0.503, 0.435, 0.461, 0.843, 0.903, 0.825, 0.826, 0.589, 0.344, 0.559, 0.553, 0.811, 0.687, 0.257, 0.098, 0.573, 0.584, 0.454, 0.432, 0.429, 0.434, 0.48, 0.449, 0.245, 0.057, 0.0, 0.0], "dur": 5.4, "lang": "Bhojpuri", "text": "हम काल्ह बाजार गइल रहनी, उहाँ बहुत भीड़ रहे, एही से phone ना उठा पवनी।"}, {"audio": "audio/p2_hi_2.wav", "bars": [0.0, 0.0, 0.245, 0.754, 0.898, 0.584, 0.564, 0.556, 0.583, 0.705, 0.645, 0.374, 0.221, 0.148, 0.08, 0.115, 0.3, 0.594, 0.753, 0.82, 0.767, 0.769, 0.181, 0.711, 0.641, 0.893, 0.911, 0.984, 0.841, 0.65, 0.953, 0.915, 0.894, 0.809, 0.3, 0.605, 0.393, 0.608, 0.753, 0.451, 0.864, 0.853, 0.709, 0.579, 0.45, 0.439, 0.52, 0.591, 0.548, 0.366, 0.112, 0.076, 0.723, 0.956, 1.0, 0.864, 0.444, 0.229, 0.215, 0.79, 0.598, 0.33, 0.333, 0.916, 0.947, 0.422, 0.567, 0.634, 0.388, 0.312, 0.498, 0.606, 0.48, 0.391, 0.183, 0.079, 0.167, 0.241, 0.291, 0.201, 0.153, 0.069, 0.253, 0.827, 0.973, 0.848, 0.175, 0.119, 0.35, 0.446, 0.805, 0.849, 0.573, 0.976, 0.87, 0.392, 0.203, 0.426, 0.824, 0.818, 0.504, 0.463, 0.62, 0.551, 0.407, 0.211, 0.205, 0.334, 0.525, 0.826, 0.876, 0.867, 0.967, 0.827, 0.612, 0.317, 0.88, 0.927, 0.931, 0.729, 0.524, 0.444, 0.488, 0.806, 0.48, 0.463, 0.443, 0.367, 0.882, 0.804, 0.307, 0.412, 0.42, 0.491, 0.491, 0.4, 0.13, 0.025, 0.0, 0.0], "dur": 5.9, "lang": "Hindi", "text": "मम्मी, मैं थोड़ा late हो जाऊँगा, traffic बहुत है; आप खाना खा लो, मेरा wait मत करना।"}, {"audio": "audio/p2_ta_1.wav", "bars": [0.0, 0.0, 0.005, 0.246, 0.979, 0.936, 0.333, 0.191, 0.863, 0.638, 0.927, 0.874, 0.777, 0.648, 0.607, 0.347, 0.301, 0.531, 0.495, 0.431, 0.422, 0.628, 0.645, 0.462, 0.311, 0.229, 0.099, 0.04, 0.034, 0.087, 0.124, 0.136, 0.135, 0.117, 0.045, 0.034, 0.486, 0.623, 0.831, 0.802, 0.589, 0.651, 0.673, 0.761, 0.79, 0.561, 0.503, 0.602, 0.615, 0.603, 0.568, 0.769, 0.734, 0.659, 0.095, 0.609, 0.834, 0.822, 0.747, 0.418, 0.402, 0.525, 0.547, 0.589, 0.713, 0.678, 0.689, 0.63, 0.62, 0.668, 0.445, 0.442, 0.869, 0.793, 0.622, 0.479, 0.684, 0.947, 0.897, 0.79, 0.619, 0.462, 0.296, 0.137, 0.055, 0.06, 0.103, 0.129, 0.124, 0.098, 0.044, 0.037, 0.627, 0.556, 0.528, 0.669, 0.942, 1.0, 0.401, 0.689, 0.815, 0.791, 0.745, 0.384, 0.151, 0.782, 0.943, 0.731, 0.583, 0.563, 0.487, 0.412, 0.782, 0.748, 0.588, 0.224, 0.637, 0.784, 0.431, 0.487, 0.785, 0.714, 0.709, 0.721, 0.539, 0.39, 0.37, 0.458, 0.414, 0.642, 0.696, 0.723, 0.585, 0.391, 0.322, 0.272, 0.137, 0.062, 0.002, 0.0], "dur": 5.9, "lang": "Tamil", "text": "எப்படி இருக்கீங்க? ரொம்ப நாளா பேசவே இல்லையே, இந்த weekend வீட்டுக்கு வாங்களேன்."}], "p3": [{"audio": "audio/p3_f7_phone.wav", "bars": [0.0, 0.319, 0.765, 0.721, 0.612, 0.586, 0.691, 0.467, 0.372, 0.557, 0.585, 0.73, 0.385, 0.559, 0.698, 0.651, 0.401, 0.377, 0.612, 0.646, 0.335, 0.637, 0.63, 0.402, 0.531, 0.54, 0.518, 0.48, 0.614, 0.744, 0.606, 0.456, 0.677, 0.649, 0.5, 0.722, 0.689, 0.457, 0.445, 0.419, 0.435, 0.419, 0.404, 0.093, 0.132, 0.11, 0.098, 0.048, 0.541, 1.0, 0.497, 0.178, 0.956, 0.57, 0.612, 0.793, 0.653, 0.562, 0.875, 0.884, 0.342, 0.692, 0.483, 0.8, 0.651, 0.483, 0.753, 0.654, 0.719, 0.671, 0.666, 0.273, 0.142, 0.149, 0.072, 0.399, 0.827, 0.857, 0.106, 0.892, 0.865, 0.561, 0.535, 0.836, 0.827, 0.58, 0.479, 0.781, 0.72, 0.438, 0.66, 0.519, 0.442, 0.713, 0.414, 0.637, 0.588, 0.574, 0.277, 0.087, 0.077, 0.058, 0.025, 0.696, 0.761, 0.591, 0.591, 0.588, 0.558, 0.526, 0.449, 0.486, 0.587, 0.458, 0.422, 0.5, 0.406, 0.611, 0.609, 0.799, 0.929, 0.593, 0.36, 0.324, 0.317, 0.377, 0.642, 0.619, 0.555, 0.831, 0.536, 0.462, 0.467, 0.537, 0.472, 0.406, 0.433, 0.391, 0.097, 0.0], "dur": 12.1, "key": "f7_phone", "raw": "मैंने वो phone ₹18,999 में लिया, 10% card discount के बाद ₹17,099 पड़ा, और 6 महीने की no-cost EMI भी मिली।", "words": [{"w": "मैंने", "l2": "PLAIN", "l1": "PLAIN", "lang": "hi"}, {"w": "वो", "l2": "PLAIN", "l1": "PLAIN", "lang": "hi"}, {"w": "phone", "l2": "PLAIN", "l1": "PLAIN", "lang": "en"}, {"w": "₹18,999", "l2": "MONEY", "l1": "NUM", "lang": "hi"}, {"w": "में", "l2": "PLAIN", "l1": "PLAIN", "lang": "hi"}, {"w": "लिया,", "l2": "PLAIN", "l1": "PLAIN", "lang": "hi"}, {"w": "10%", "l2": "MEASURE", "l1": "NUM", "lang": "hi"}, {"w": "card", "l2": "PLAIN", "l1": "PLAIN", "lang": "en"}, {"w": "discount", "l2": "PLAIN", "l1": "PLAIN", "lang": "en"}, {"w": "के", "l2": "PLAIN", "l1": "PLAIN", "lang": "hi"}, {"w": "बाद", "l2": "PLAIN", "l1": "PLAIN", "lang": "hi"}, {"w": "₹17,099", "l2": "MONEY", "l1": "NUM", "lang": "hi"}, {"w": "पड़ा,", "l2": "PLAIN", "l1": "PLAIN", "lang": "hi"}, {"w": "और", "l2": "PLAIN", "l1": "PLAIN", "lang": "hi"}, {"w": "6", "l2": "MEASURE", "l1": "NUM", "lang": "hi"}, {"w": "महीने", "l2": "MEASURE", "l1": "NUM", "lang": "hi"}, {"w": "की", "l2": "PLAIN", "l1": "PLAIN", "lang": "hi"}, {"w": "no-cost", "l2": "PLAIN", "l1": "PLAIN", "lang": "en"}, {"w": "EMI", "l2": "LETTERS", "l1": "CODE", "lang": "en"}, {"w": "भी", "l2": "PLAIN", "l1": "PLAIN", "lang": "hi"}, {"w": "मिली।", "l2": "PLAIN", "l1": "PLAIN", "lang": "hi"}], "spans": [{"i": 3, "j": 4, "written": "₹18,999", "l1": "NUM", "l2": "MONEY", "lang": "hi", "link": "grammar", "rules": ["NUMBER.integer", "QUANTITY.number", "AMOUNT_WRITTEN.currency_first", "AMOUNT.written", "MONEY_FORM.amount", "MONEY_UNMARKED.bare", "MONEY.plain"], "value": {"kind": "amount", "n": 18999, "cur": "INR", "cur_written": "₹", "cur_first": true}, "text": "अठारह हज़ार नौ सौ निन्यानवे रुपये"}, {"i": 6, "j": 7, "written": "10%", "l1": "NUM", "l2": "MEASURE", "lang": "hi", "link": "grammar", "rules": ["NUMBER.integer", "QUANTITY.number", "UNIT.word", "QUANTITY_UNIT.quantity", "MEASURE_FORM.one", "MEASURE_UNMARKED.bare", "MEASURE.plain"], "value": {"kind": "measure", "n": 10, "unit": "percent", "unit_written": "%"}, "text": "दस प्रतिशत"}, {"i": 11, "j": 12, "written": "₹17,099", "l1": "NUM", "l2": "MONEY", "lang": "hi", "link": "grammar", "rules": ["NUMBER.integer", "QUANTITY.number", "AMOUNT_WRITTEN.currency_first", "AMOUNT.written", "MONEY_FORM.amount", "MONEY_UNMARKED.bare", "MONEY.plain"], "value": {"kind": "amount", "n": 17099, "cur": "INR", "cur_written": "₹", "cur_first": true}, "text": "सत्रह हज़ार निन्यानवे रुपये"}, {"i": 14, "j": 16, "written": "6 महीने", "l1": "NUM", "l2": "MEASURE", "lang": "hi", "link": "grammar", "rules": ["NUMBER.integer", "QUANTITY.number", "UNIT.word", "QUANTITY_UNIT.quantity", "MEASURE_FORM.one", "MEASURE_UNMARKED.bare", "MEASURE.plain"], "value": {"kind": "measure", "n": 6, "unit": "month", "unit_written": "महीने"}, "text": "छह महीने"}, {"i": 18, "j": 19, "written": "EMI", "l1": "CODE", "l2": "LETTERS", "lang": "en", "link": "grammar", "rules": ["LETTERS.letters"], "value": {"kind": "letters", "words": ["EMI"], "and": false}, "text": "E M I"}], "segs": [["hi", "मैंने वो"], ["en", "phone"], ["hi", "अठारह हज़ार नौ सौ निन्यानवे रुपये में लिया, दस प्रतिशत"], ["en", "card discount"], ["hi", "के बाद सत्रह हज़ार निन्यानवे रुपये पड़ा, और छह महीने की"], ["en", "no-cost E M I"], ["hi", "भी मिली।"]], "spoken": "मैंने वो phone अठारह हज़ार नौ सौ निन्यानवे रुपये में लिया, दस प्रतिशत card discount के बाद सत्रह हज़ार निन्यानवे रुपये पड़ा, और छह महीने की no-cost E M I भी मिली।", "ms": 22.6}, {"audio": "audio/p3_d1_bank.wav", "bars": [0.009, 0.89, 0.839, 0.931, 0.792, 0.451, 0.433, 0.127, 0.096, 0.657, 0.837, 0.232, 0.843, 0.926, 0.875, 0.842, 0.749, 0.419, 1.0, 0.555, 0.411, 0.909, 0.452, 0.429, 0.078, 0.36, 0.91, 0.719, 0.556, 0.474, 0.792, 0.635, 0.348, 0.561, 0.496, 0.579, 0.349, 0.659, 0.208, 0.627, 0.621, 0.738, 0.768, 0.594, 0.602, 0.483, 0.352, 0.791, 0.592, 0.879, 0.471, 0.799, 0.289, 0.617, 0.349, 0.642, 0.564, 0.797, 0.668, 0.62, 0.811, 0.665, 0.089, 0.838, 0.533, 0.58, 0.553, 0.815, 0.449, 0.864, 0.672, 0.803, 0.58, 0.456, 0.839, 0.87, 0.821, 0.649, 0.758, 0.862, 0.879, 0.845, 0.524, 0.534, 0.545, 0.046, 0.856, 0.92, 0.828, 0.579, 0.925, 0.433, 0.548, 0.437, 0.171, 0.133, 0.113, 0.932, 0.94, 0.725, 0.73, 0.618, 0.573, 0.823, 0.845, 0.572, 0.633, 0.459, 0.763, 0.88, 0.73, 0.838, 0.198, 0.608, 0.718, 0.722, 0.557, 0.607, 0.689, 0.379, 0.786, 0.473, 0.589, 0.535, 0.269, 0.577, 0.599, 0.666, 0.587, 0.693, 0.519, 0.409, 0.839, 0.413, 0.875, 0.646, 0.689, 0.736, 0.417, 0.013], "dur": 16.8, "key": "d1_bank", "raw": "Rahul ji, आपके A/c XX7731 से 03/01/2025 को ₹1,25,000.75 debit हुए; ये transaction आपने नहीं किया तो 1800-11-2211 पर call करें।", "words": [{"w": "Rahul", "l2": "NAME", "l1": "NAME", "lang": "hi"}, {"w": "ji,", "l2": "PLAIN", "l1": "PLAIN", "lang": "hi"}, {"w": "आपके", "l2": "PLAIN", "l1": "PLAIN", "lang": "hi"}, {"w": "A/c", "l2": "SHORT", "l1": "ABBR", "lang": "en"}, {"w": "XX7731", "l2": "ID", "l1": "CODE", "lang": "en"}, {"w": "से", "l2": "PLAIN", "l1": "PLAIN", "lang": "hi"}, {"w": "03/01/2025", "l2": "DATETIME", "l1": "NUM", "lang": "hi"}, {"w": "को", "l2": "PLAIN", "l1": "PLAIN", "lang": "hi"}, {"w": "₹1,25,000.75", "l2": "MONEY", "l1": "NUM", "lang": "hi"}, {"w": "debit", "l2": "PLAIN", "l1": "PLAIN", "lang": "en"}, {"w": "हुए;", "l2": "PLAIN", "l1": "PLAIN", "lang": "hi"}, {"w": "ये", "l2": "PLAIN", "l1": "PLAIN", "lang": "hi"}, {"w": "transaction", "l2": "PLAIN", "l1": "PLAIN", "lang": "en"}, {"w": "आपने", "l2": "PLAIN", "l1": "PLAIN", "lang": "hi"}, {"w": "नहीं", "l2": "PLAIN", "l1": "PLAIN", "lang": "hi"}, {"w": "किया", "l2": "PLAIN", "l1": "PLAIN", "lang": "hi"}, {"w": "तो", "l2": "PLAIN", "l1": "PLAIN", "lang": "hi"}, {"w": "1800-11-2211", "l2": "PHONE", "l1": "CODE", "lang": "en"}, {"w": "पर", "l2": "PLAIN", "l1": "PLAIN", "lang": "hi"}, {"w": "call", "l2": "PLAIN", "l1": "PLAIN", "lang": "en"}, {"w": "करें।", "l2": "PLAIN", "l1": "PLAIN", "lang": "hi"}], "spans": [{"i": 0, "j": 1, "written": "Rahul", "l1": "NAME", "l2": "NAME", "lang": "hi", "link": "resolver:name", "rules": [], "value": null, "text": "राहुल"}, {"i": 3, "j": 4, "written": "A/c", "l1": "ABBR", "l2": "SHORT", "lang": "en", "link": "resolver:short_form", "rules": [], "value": null, "text": "Account"}, {"i": 4, "j": 5, "written": "XX7731", "l1": "CODE", "l2": "ID", "lang": "en", "link": "grammar", "rules": ["CODE_PIECE.masked", "CODE.groups", "ID.code"], "value": {"kind": "code", "s": "XX7731", "groups": [6]}, "text": "X X seven seven three one"}, {"i": 6, "j": 7, "written": "03/01/2025", "l1": "NUM", "l2": "DATETIME", "lang": "hi", "link": "grammar", "rules": ["DSEP.sep", "DSEP.sep", "DATE.d_m_y", "DATETIME_ONE.date", "DATETIME.one"], "value": {"kind": "date", "d": 3, "mo": 1, "y": 2025, "numeric": true}, "text": "तीन जनवरी दो हज़ार पच्चीस"}, {"i": 8, "j": 9, "written": "₹1,25,000.75", "l1": "NUM", "l2": "MONEY", "lang": "hi", "link": "grammar", "rules": ["NUMBER.decimal", "QUANTITY.number", "AMOUNT_WRITTEN.currency_first", "AMOUNT.written", "MONEY_FORM.amount", "MONEY_UNMARKED.bare", "MONEY.plain"], "value": {"kind": "amount", "n": 125000.75, "cur": "INR", "cur_written": "₹", "cur_first": true}, "text": "एक लाख पच्चीस हज़ार रुपये पचहत्तर पैसे"}, {"i": 17, "j": 18, "written": "1800-11-2211", "l1": "CODE", "l2": "PHONE", "lang": "en", "link": "grammar", "rules": ["PHONE.groups"], "value": {"kind": "code", "s": "1800112211", "groups": [4, 2, 4], "phone": true}, "text": "one eight zero zero, one one, two two one one"}], "segs": [["hi", "राहुल जी, आपके"], ["en", "Account X X seven seven three one"], ["hi", "से तीन जनवरी दो हज़ार पच्चीस को एक लाख पच्चीस हज़ार रुपये पचहत्तर पैसे"], ["en", "debit"], ["hi", "हुए; ये"], ["en", "transaction"], ["hi", "आपने नहीं किया तो"], ["en", "one eight zero zero, one one, two two one one"], ["hi", "पर"], ["en", "call"], ["hi", "करें।"]], "spoken": "राहुल जी, आपके Account X X seven seven three one से तीन जनवरी दो हज़ार पच्चीस को एक लाख पच्चीस हज़ार रुपये पचहत्तर पैसे debit हुए; ये transaction आपने नहीं किया तो one eight zero zero, one one, two two one one पर call करें।", "ms": 140.2}]};
+const A = document.getElementById('A');
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+
+/* ---------- slides & states ---------- */
+const slides = [{kind:'enroll', a:D.enroll}];
+D.p2.forEach((a,i)=>slides.push({kind:'p2', a, i}));
+D.p3.forEach((a,i)=>slides.push({kind:'p3', a, i}));
+slides.push({kind:'thanks'});
+const stepsOf = s => s.kind==='p3' ? s.a.spans.length + 3 : 1;
+const states = [];
+slides.forEach((s,si)=>{ for(let k=0;k<stepsOf(s);k++) states.push([si,k]); });
+let cur = 0;
+try { const h = parseInt(location.hash.slice(1)); if(h>=0 && h<states.length) cur = h; } catch(e){}
+
+/* ---------- audio / waveform ---------- */
+let players = [];   // {canvas, bars}
+function drawWave(cv, bars, prog){
+  const dpr = 2, W = cv.clientWidth*dpr || 1500, H = cv.clientHeight*dpr || 260;
+  if(cv.width!==W) cv.width=W; if(cv.height!==H) cv.height=H;
+  const g = cv.getContext('2d'); g.clearRect(0,0,W,H);
+  const n = bars.length, gap = W/n, bw = Math.max(3, gap*.55);
+  for(let i=0;i<n;i++){
+    const on = (i/(n-1)) <= prog && prog>0;
+    const h = Math.max(8, bars[i]*H*.92);
+    g.fillStyle = on ? HUE() : '#B8B0A3';
+    g.beginPath(); g.roundRect(i*gap+(gap-bw)/2, (H-h)/2, bw, h, bw/2); g.fill();
+  }
+  if(prog>0 && prog<1){ g.fillStyle='#24211D'; g.fillRect(prog*W-2,4,4,H-8); }
+}
+const HUE = () => getComputedStyle($('stage')).getPropertyValue('--hue').trim() || '#24211D';
+function fmt(t){ t=Math.max(0,t||0); return Math.floor(t/60)+':'+String(Math.floor(t%60)).padStart(2,'0'); }
+function playerHTML(a){
+  return `<div class="player"><div class="pbtn" id="pbtn"><svg viewBox="0 0 24 24"><path id="pico" d="M7 4v16l13-8z"/></svg></div>
+    <canvas id="wave"></canvas><div class="time" id="time">0:00 / ${fmt(a.dur)}</div></div>`;
+}
+function bindPlayer(a){
+  const cv = $('wave'); if(!cv) return;
+  players = [{cv, bars:a.bars, a}];
+  $('pbtn').onclick = toggle;
+  cv.onclick = e => { if(A.duration){ A.currentTime = e.offsetX/cv.clientWidth*A.duration; } };
+  drawWave(cv, a.bars, 0);
+}
+function curAudio(){ return slides[states[cur][0]].a; }
+function setAudio(a){
+  const src = a.audio;
+  if(!A.src.endsWith(src)){ A.pause(); A.src = src; A.currentTime = 0; }
+}
+function toggle(){
+  if(!$('wave')) return;   // no player on screen (Thank you slide): Space does nothing
+  const a = curAudio(); setAudio(a);
+  if(A.paused){ A.play(); } else { A.pause(); }
+}
+function tick(){
+  const p = players[0];
+  if(p && $('wave')){
+    const same = A.src.endsWith(p.a.audio);
+    const pr = same && A.duration ? A.currentTime/A.duration : 0;
+    drawWave(p.cv, p.bars, pr);
+    const tm = $('time'); if(tm) tm.textContent = fmt(same?A.currentTime:0)+' / '+fmt(p.a.dur);
+    const b = $('pbtn'); if(b){ const pl = same && !A.paused; b.classList.toggle('playing', pl);
+      $('pico').setAttribute('d', pl ? 'M6 5h4v14H6zM14 5h4v14h-4z' : 'M7 4v16l13-8z'); }
+  }
+  requestAnimationFrame(tick);
+}
+A.addEventListener('ended', ()=>{ A.currentTime = 0; });
+
+/* ---------- renderers ---------- */
+function rEnroll(s){
+  return `<div class="p2 enroll">
+    <div><div class="chip">Enrollment</div><div class="bigtitle">Hindi</div></div>
+    ${playerHTML(s.a)}</div>`;
+}
+function rP2(s){
+  const hi = s.a.lang==='Hindi';
+  return `<div class="p2">
+    <div><div class="chip"><b>Hindi</b> enrollment &nbsp;→&nbsp; <b>${s.a.lang}</b></div></div>
+    <div class="sent">${esc(s.a.text)}</div>
+    ${playerHTML(s.a)}</div>`;
+}
+function wordsHTML(a, step){
+  const sp = a.spans;
+  const focus = step>=2 && step<=sp.length+1 ? step-2 : -1;
+  const out = [];
+  let i = 0;
+  while(i < a.words.length){
+    const si = sp.findIndex(x => i>=x.i && i<x.j);
+    let j = i+1, tag = a.words[i], isF = false;
+    if(si>=0){ j = sp[si].j; tag = sp[si]; isF = (si===focus); }
+    const txt = a.words.slice(i,j).map(w=>w.w).join(' ');
+    const tagged = tag.l1!=='PLAIN';
+    const cls = ['w', 'c-'+tag.l1, tagged?'t':'', isF?'f':''].join(' ');
+    const badge = tagged ? `<span class="badge"><span class="bt">${tag.l1} <i>›</i> ${tag.l2}<br>${tag.lang}</span></span>` : '<span class="badge"></span>';
+    out.push(`<span class="${cls}">${esc(txt)}<span class="ul"></span>${badge}</span>`);
+    i = j;
+  }
+  return out.join('');
+}
+function legendHTML(){
+  return `<div class="legend">${['NUM','CODE','ABBR','NAME'].map(c=>`<span class="c-${c}">${c}</span>`).join('')}</div>`;
+}
+function treeHTML(v){
+  if(v==null) return '<div class="tree"><span class="k">—</span></div>';
+  return '<div class="tree">'+Object.entries(v).map(([k,x])=>`<div><span class="k">${esc(k)}:</span> <span class="v">${esc(JSON.stringify(x))}</span></div>`).join('')+'</div>';
+}
+function panelHTML(sp){
+  let rules;
+  if(sp.rules.length){
+    rules = sp.rules.map((r,i)=>`<div class="rule ${i===sp.rules.length-1?'last':''}">${esc(r)}</div>`).join('');
+  } else {
+    rules = `<div class="rule res">${esc(sp.link)}</div>`;
+  }
+  return `<div class="panel">
+    <div class="card c1"><h4>RULES</h4><div class="rules">${rules}</div></div>
+    <div class="card c2"><h4>PARSE TREE</h4>${treeHTML(sp.value)}</div>
+    <div class="card c3"><h4>NORMALISED</h4><div class="written">${esc(sp.written)}</div><div class="spoken">${esc(sp.text)}</div></div>
+  </div>`;
+}
+function finalTextHTML(a){
+  // per-character language from the tagged segments, highlight where a span was rewritten
+  const chars = [];
+  a.segs.forEach(([lang, txt], k)=>{ if(k) chars.push([' ', 'hi']); for(const c of txt) chars.push([c, lang]); });
+  const hl = new Array(chars.length).fill(false);
+  const str = chars.map(c=>c[0]).join('');
+  let cursor = 0;
+  a.spans.forEach(sp=>{
+    const at = str.indexOf(sp.text, cursor);
+    if(at>=0){ for(let i=at;i<at+sp.text.length;i++) hl[i]=true; cursor = at+sp.text.length; }
+  });
+  let out = '', run = '', key = null;
+  const flush = ()=>{ if(run) out += `<span class="${key[0]}${key[1]?' hl':''}">${esc(run)}</span>`; run=''; };
+  chars.forEach(([c,l],i)=>{
+    const k = [l, hl[i]];
+    if(!key || key[0]!==k[0] || key[1]!==k[1]){ flush(); key = k; }
+    run += c;
+  });
+  flush();
+  return out;
+}
+const sz = a => a.raw.length>200 ? 'sm' : a.raw.length>115 ? 'md' : '';
+function rP3(s, step){
+  const a = s.a, k = a.spans.length;
+  if(step===k+2){
+    return `<div class="final ${sz(a)}">
+      <div class="rawline">${esc(a.raw)}</div>
+      <div class="txt">${finalTextHTML(a)}</div>
+      <div class="leg"><span><i class="sw" style="background:var(--yellow);box-shadow:inset 0 0 0 2px var(--gold)"></i>normalised</span><span style="color:var(--ink)"><i class="sw" style="background:var(--ink)"></i>hi</span><span style="color:var(--p3)"><i class="sw" style="background:var(--p3)"></i>en</span><span class="stat" style="margin-left:auto"><b>${a.ms.toFixed(0)} ms</b></span></div>
+      ${playerHTML(a)}</div>`;
+  }
+  const cls = step===0 ? 'raw' : step===1 ? 'tagged' : 'tagged focus';
+  let h = `<div class="p3 ${cls} ${sz(a)}"><div class="words">${wordsHTML(a, step)}</div>`;
+  if(step>=1) h += legendHTML();
+  if(step>=2) h += panelHTML(a.spans[step-2]);
+  return h + '</div>';
+}
+
+/* Tags hang to the right of their word. Push a word right only where its tag would run into the next tag on the same line. */
+function spaceBadges(){
+  const ws = [...$('body').querySelectorAll('.words .w')];
+  ws.forEach(w => w.style.marginRight = '');
+  if($('body').querySelector('.p3.raw')) return;   // raw text: tags are hidden, so no room is kept for them
+  const tagOf = w => w.querySelector('.bt');
+  for(let k=0; k<ws.length; k++){
+    const bt = tagOf(ws[k]); if(!bt) continue;
+    let n = k+1; while(n<ws.length && !tagOf(ws[n])) n++;
+    if(n>=ws.length) break;
+    if(ws[n].offsetTop !== ws[k].offsetTop) continue;          // next tag is on another line
+    const over = ws[k].offsetLeft + bt.offsetWidth + 22 - ws[n].offsetLeft;
+    if(over > 0) ws[k].style.marginRight = over + 'px';
+  }
+}
+if(document.fonts) document.fonts.ready.then(spaceBadges);
+
+/* ---------- main render ---------- */
+const partOf = s => s.kind==='thanks' ? '' : s.kind==='p3' ? 'Part 3 · text' : 'Part 2 · voice';
+function render(){
+  const [si, step] = states[cur], s = slides[si];
+  players = [];
+  const part = partOf(s);
+  const sub = s.kind==='p3' ? `${s.i+1} / ${D.p3.length}` : (s.kind==='enroll' || s.kind==='thanks' ? '' : `${s.i+1} / ${D.p2.length}`);
+  $('hl').innerHTML = part + `<span>${sub}</span>`;
+  $('stage').className = s.kind==='thanks' ? '' : s.kind==='p3' ? 'pt3' : 'pt2';   // the part's hue
+  $('fl').style.visibility = s.kind==='thanks' ? 'hidden' : 'visible';
+  let h;
+  if(s.kind==='enroll') h = rEnroll(s);
+  else if(s.kind==='p2') h = rP2(s);
+  else if(s.kind==='thanks') h = `<div class="thanks"><div class="ty">Thank you</div><div class="tyteam">Team 8511 · SONIS</div></div>`;
+  else h = rP3(s, step);
+  // within one Part 3 reply, remember where every word was so the words can glide to their new places
+  const sameReply = last && last[0]===si && s.kind==='p3';
+  const before = sameReply ? [...$('body').querySelectorAll('.words .w')].map(w => w.getBoundingClientRect()) : [];
+  $('body').innerHTML = h;
+  if(sameReply && last[1]===0 && step===1) $('body').querySelector('.p3').classList.add('enter');   // raw -> tags: tags fade in
+  if($('wave')) bindPlayer(s.a); else A.pause();
+  spaceBadges();
+  [...$('body').querySelectorAll('.words .w')].forEach((w,k) => {
+    const b = before[k]; if(!b) return;
+    const a = w.getBoundingClientRect(), dx = (b.left-a.left)/SC, dy = (b.top-a.top)/SC;
+    if(Math.abs(dx)+Math.abs(dy) > .5) w.animate([{transform:`translate(${dx}px,${dy}px)`},{transform:'none'}], {duration:550, easing:'cubic-bezier(.25,.8,.25,1)'});
+  });
+  last = [si, step];
+  $('sno').textContent = `${si+1} / ${slides.length}`;
+  $('dots').innerHTML = slides.map((x,i)=>`<div class="dot ${i===si?'on':(i<si?'done':'')}"></div>`).join('');
+  history.replaceState(null,'','#'+cur);
+}
+function go(d){
+  const n = Math.min(states.length-1, Math.max(0, cur+d));
+  if(n===cur){ if(d<0){ A.pause(); A.currentTime = 0; } return; }   // ← on the first slide: stop and rewind the clip
+  if(states[n][0]!==states[cur][0]) { A.pause(); A.currentTime = 0; }   // a slide you come back to plays from the start
+  cur = n; render();
+}
+document.addEventListener('keydown', e=>{
+  if(['ArrowRight','PageDown','Enter','ArrowDown'].includes(e.key)){ e.preventDefault(); go(1); }
+  else if(['ArrowLeft','PageUp','Backspace','ArrowUp'].includes(e.key)){ e.preventDefault(); go(-1); }
+  else if(e.key===' ' || e.key==='p' || e.key==='P'){ e.preventDefault(); toggle(); }
+  else if(e.key==='Home'){ A.pause(); A.currentTime = 0; cur=0; render(); }
+  else if(e.key==='End'){ A.pause(); A.currentTime = 0; cur=states.length-1; render(); }});
+let SC = 1, last = null;
+function fit(){ const s = Math.min(innerWidth/1920, innerHeight/1080); SC = s; const st=$('stage');
+  st.style.transform = `scale(${s}) translate(-50%,-50%)`; st.style.left='50%'; st.style.top='50%'; }
+addEventListener('resize', ()=>{ fit(); if(players[0]) drawWave(players[0].cv, players[0].bars, 0); });
+fit(); render(); requestAnimationFrame(tick);
+</script>
+</body>
+</html>

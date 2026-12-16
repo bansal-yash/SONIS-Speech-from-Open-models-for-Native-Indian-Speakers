@@ -1,0 +1,27 @@
+items: 167 (145 amount/date/time/ID/name, 22 other numbers)
+facts and names (PS kinds)       all    n=50  ours 98.3 [95.7, 100.0]  baseline 67.1 [57.5, 76.4]  diff 31.2 [21.8, 41.2]
+facts and names (PS kinds)       hi-en  n=25  ours 98.0 [94.0, 100.0]  baseline 81.3 [70.9, 90.3]  diff 16.7 [8.1, 26.5]
+facts and names (PS kinds)       ta-en  n=25  ours 98.7 [96.0, 100.0]  baseline 53.0 [37.0, 68.0]  diff 45.7 [29.3, 61.7]
+all items incl. other numbers    all    n=50  ours 97.3 [94.7, 99.3]  baseline 69.3 [60.4, 77.9]  diff 28.0 [19.6, 36.9]
+all items incl. other numbers    hi-en  n=25  ours 98.0 [94.7, 100.0]  baseline 83.7 [75.2, 90.8]  diff 14.3 [7.0, 22.4]
+all items incl. other numbers    ta-en  n=25  ours 96.5 [92.5, 100.0]  baseline 54.9 [40.5, 68.5]  diff 41.7 [27.3, 55.6]
+
+per kind (items correct / items):
+  amount  n= 37  ours  36  baseline  25
+  date    n= 28  ours  28  baseline  17
+  time    n= 17  ours  16  baseline   9
+  id      n= 41  ours  41  baseline  27
+  name    n= 22  ours  22  baseline  17
+  number  n= 22  ours  19  baseline  16
+  hi-en  n= 84  ours  82  baseline  67
+  ta-en  n= 83  ours  80  baseline  44
+
+replies with every item right:
+  all    ours 45/50  baseline 21/50
+  hi-en  ours 23/25  baseline 14/25
+  ta-en  ours 22/25  baseline 7/25
+
+language and script check (replies passed):
+  all    ours 48/50 96.0 [90.0, 100.0]  baseline 39/50 78.0 [66.0, 90.0]  diff 18.0 [6.0, 30.0]
+  hi-en  ours 23/25 92.0 [80.0, 100.0]  baseline 24/25 96.0 [88.0, 100.0]  diff -4.0 [-12.0, 0.0]
+  ta-en  ours 25/25 100.0 [100.0, 100.0]  baseline 15/25 60.0 [40.0, 80.0]  diff 40.0 [20.0, 60.0]

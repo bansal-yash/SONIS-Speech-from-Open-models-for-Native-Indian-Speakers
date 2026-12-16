@@ -1,0 +1,12 @@
+== 0. hashes 14:31:57
+all hashes match
+== 1. Whisper transcripts 14:32:00
+100 transcripts -> run/transcripts.jsonl
+== 2. Gemma 4 31B adjudicator 14:35:53
+host: one A100-SXM4-80GB GPU of the cluster (PBS)
+NVIDIA A100-SXM4-80GB, 81920 MiB
+judge server up 14:38:14
+schema check: '{"word": "zqxv-blorf-7"}'
+fact judge: 568 calls, model google/gemma-4-31B-it
+-> run/judge.jsonl (0 errors) in 303 s
+== done 14:43:20: judge exit 0

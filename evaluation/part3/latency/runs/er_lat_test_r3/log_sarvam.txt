@@ -1,0 +1,98 @@
+{
+ "environment": {
+  "gpu": "NVIDIA A100-SXM4-80GB",
+  "torch": "2.11.0+cu128"
+ },
+ "mode": "sarvam",
+ "model": "sarvam-m",
+ "n": 511,
+ "per_pair": 25,
+ "request": {
+  "chat_template_kwargs": {
+   "enable_thinking": false
+  },
+  "max_tokens": 1024,
+  "model": "sarvam-m",
+  "seed": 0,
+  "stream": true,
+  "stream_options": {
+   "include_usage": true
+  },
+  "temperature": 0
+ },
+ "same_as_scored": null,
+ "scored_compared": null,
+ "summary": {
+  "all": {
+   "first_token_ms": {
+    "max": 78.922,
+    "mean": 63.379,
+    "median": 62.044,
+    "min": 60.966,
+    "p90": 65.446
+   },
+   "tokens": {
+    "max": 349,
+    "mean": 100.147,
+    "median": 87,
+    "min": 14,
+    "p90": 160
+   },
+   "total_ms": {
+    "max": 10302.748,
+    "mean": 2978.385,
+    "median": 2590.238,
+    "min": 441.819,
+    "p90": 4741.52
+   }
+  },
+  "hi-en": {
+   "first_token_ms": {
+    "max": 66.433,
+    "mean": 62.714,
+    "median": 61.901,
+    "min": 60.966,
+    "p90": 65.155
+   },
+   "tokens": {
+    "max": 264,
+    "mean": 82.769,
+    "median": 73.0,
+    "min": 14,
+    "p90": 117
+   },
+   "total_ms": {
+    "max": 7795.897,
+    "mean": 2466.514,
+    "median": 2179.9,
+    "min": 441.819,
+    "p90": 3476.213
+   }
+  },
+  "ta-en": {
+   "first_token_ms": {
+    "max": 78.922,
+    "mean": 64.09,
+    "median": 65.071,
+    "min": 61.016,
+    "p90": 65.566
+   },
+   "tokens": {
+    "max": 349,
+    "mean": 118.721,
+    "median": 114,
+    "min": 19,
+    "p90": 184
+   },
+   "total_ms": {
+    "max": 10302.748,
+    "mean": 3525.486,
+    "median": 3384.284,
+    "min": 588.234,
+    "p90": 5447.363
+   }
+  }
+ },
+ "url": "http://127.0.0.1:18882/v1",
+ "warmup_per_pair": 5
+}

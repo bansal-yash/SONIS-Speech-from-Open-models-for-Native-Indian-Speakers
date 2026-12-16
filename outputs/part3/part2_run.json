@@ -1,0 +1,13 @@
+{
+ "clips": 100,
+ "part2": {
+  "found": true,
+  "p2_seed_base": 42,
+  "part2_commit": "",
+  "script": "scripts/run_inference.sh",
+  "seed_rule": "seed_for(key) = int(sha1(f'{P2_SEED}|{key}')[:8], 16), + the chunk index; key = part3|<seed>|<pair>|<pooled id>",
+  "system": "final"
+ },
+ "rc": 0,
+ "seconds": 782.9
+}

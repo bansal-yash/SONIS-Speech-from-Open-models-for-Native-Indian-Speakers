@@ -1,0 +1,12 @@
+{
+ "system": "baseline@e2e",
+ "n": 50,
+ "seconds": 9.24562406539917,
+ "ms_per_reply": 184.9124813079834,
+ "errors": 0,
+ "model": "sarvam-m",
+ "url": "http://127.0.0.1:19174/v1",
+ "revision": "01534a53c46f2788e392dbb3d994e0fa8f04d3fd",
+ "decode": "Appendix C: the prompt as the only user message, no system message, thinking off, greedy, at most 1024 new tokens; output = the completion with special tokens removed (vLLM), unchanged",
+ "notes_dropped": 0
+}

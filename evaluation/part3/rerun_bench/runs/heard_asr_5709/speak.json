@@ -1,0 +1,1008 @@
+{
+ "part2_rc": 0,
+ "part2_seconds": 841.3,
+ "ours_identical": 50,
+ "tasks": [
+  {
+   "system": "ours",
+   "pair": "hi-en",
+   "id": "6522/hi-en_10",
+   "text": "Sir, आपके card पर हर दस हज़ार रुपये खर्च पर एक air मिले मिलती है; जैसे ही points मिले, आपको S M S आ जाएगा।",
+   "wav": "clips/ours__hi-en__6522__hi-en_10.wav",
+   "want": "55fc1e2250961cc30da6bc92e7f9c5fc46ef64c91d04852ef40564a8916133a6",
+   "sha256": "55fc1e2250961cc30da6bc92e7f9c5fc46ef64c91d04852ef40564a8916133a6",
+   "transcript": "सर आपके कार्ड पर हर दस हज़ार रुपये खर्च पर एक एयर मिले मिलती है जैसे ही पॉइंट्स मिले आपको एस एम एस आ जाएगा"
+  },
+  {
+   "system": "rules",
+   "pair": "hi-en",
+   "id": "6522/hi-en_10",
+   "text": "Sir, आपके card पर हर दस हज़ार रुपये खर्च पर एक air मिले मिलती है; जैसे ही points मिले, आपको S M S आ जाएगा।",
+   "wav": "clips/rules__hi-en__6522__hi-en_10.wav",
+   "want": null,
+   "sha256": "55fc1e2250961cc30da6bc92e7f9c5fc46ef64c91d04852ef40564a8916133a6",
+   "transcript": "सर आपके कार्ड पर हर दस हज़ार रुपये खर्च पर एक एयर मिले मिलती है जैसे ही पॉइंट्स मिले आपको एस एम एस आ जाएगा"
+  },
+  {
+   "system": "ours",
+   "pair": "hi-en",
+   "id": "9984/hi_017",
+   "text": "प्रिया बेहें, S R N one zero two nine three eight का document query resolve हो गया है, portal पर four P M के बाद check करो।",
+   "wav": "clips/ours__hi-en__9984__hi_017.wav",
+   "want": "ed926b95585bbe6f21b0225d774f29b20ffbbefcf86a9d37e3618eed981f4e7e",
+   "sha256": "ed926b95585bbe6f21b0225d774f29b20ffbbefcf86a9d37e3618eed981f4e7e",
+   "transcript": "प्रिया बेहें एस आर एन वन ज़ीरो टू नाइन थ्री एट का डॉक्यूमेंट क्वेरी रिसॉल्व हो गया है पोर्टल पर फोर पी एम के बाद चेक करो"
+  },
+  {
+   "system": "rules",
+   "pair": "hi-en",
+   "id": "9984/hi_017",
+   "text": "प्रिया बहन, S R N one zero two nine three eight का document query resolve हो गया है, portal पर four P M के बाद check करो।",
+   "wav": "clips/rules__hi-en__9984__hi_017.wav",
+   "want": null,
+   "sha256": "7dc531c41abe1e42f4edce38c3e1ac561f569f1b1bcd6414a000f634fcab2e46",
+   "transcript": "प्रिया बहन एस आर एन वन ज़ीरो टू नाइन थ्री एट का डॉक्यूमेंट क्वेरी रिज़ॉल्व हो गया है पोर्टल पर फोर पी एम के बाद चेक करो"
+  },
+  {
+   "system": "ours",
+   "pair": "hi-en",
+   "id": "4860/hi_en_019",
+   "text": "आपका F D तीन लाख रुपये का है और पंद्रह अगस्त दो हज़ार सत्ताईस को mature होगा, उसके बाद auto-renew नहीं होगा।",
+   "wav": "clips/ours__hi-en__4860__hi_en_019.wav",
+   "want": "42027e9bf08e47dffd0e497800a84f556265ef06d416c28c71e94699dc039e2f",
+   "sha256": "42027e9bf08e47dffd0e497800a84f556265ef06d416c28c71e94699dc039e2f",
+   "transcript": "आपका एफडी तीन लाख रुपये का है और पंद्रह अगस्त दो हज़ार सत्ताईस को मैच्योर होगा उसके बाद ऑटो रिन्यू नहीं होगा"
+  },
+  {
+   "system": "rules",
+   "pair": "hi-en",
+   "id": "4860/hi_en_019",
+   "text": "आपका F D तीन लाख रुपये का है और पंद्रह अगस्त दो हज़ार सत्ताईस को mature होगा, उसके बाद auto-renew नहीं होगा।",
+   "wav": "clips/rules__hi-en__4860__hi_en_019.wav",
+   "want": null,
+   "sha256": "42027e9bf08e47dffd0e497800a84f556265ef06d416c28c71e94699dc039e2f",
+   "transcript": "आपका एफडी तीन लाख रुपये का है और पंद्रह अगस्त दो हज़ार सत्ताईस को मैच्योर होगा उसके बाद ऑटो रिन्यू नहीं होगा"
+  },
+  {
+   "system": "ours",
+   "pair": "hi-en",
+   "id": "1960/HI065",
+   "text": "आपने zero zero zero zero zero zero zero zero zero nine PIN set किया है; security के लिए use repeat ना करें, और नौ लाख नौ हज़ार नब्बे रुपये नौ पैसे का transfer reference X F E R, zero nine A, zero zero zero nine check करें।",
+   "wav": "clips/ours__hi-en__1960__HI065.wav",
+   "want": "a68fb7ba1e2946e38275a2277e29793618100a829e147ade85be0fad5f2ecce9",
+   "sha256": "a68fb7ba1e2946e38275a2277e29793618100a829e147ade85be0fad5f2ecce9",
+   "transcript": "आपने ज़ीरो ज़ीरो ज़ीरो ज़ीरो ज़ीरो ज़ीरो ज़ीरो ज़ीरो नाइन पिन सेट किया है  सिक्योरिटी के लिए यूज़ रिपीट ना करें और नौ लाख नौ हज़ार नब्बे रुपये पैसे का ट्रांसफर रेफरेंस एक्स एफ ई आर ज़ीरो नाइन ए ज़ीरो ज़ीरो ज़ीरो नाइन चेक करें"
+  },
+  {
+   "system": "rules",
+   "pair": "hi-en",
+   "id": "1960/HI065",
+   "text": "आपने zero zero zero zero zero zero zero zero zero nine PIN set किया है; security के लिए उसे repeat ना करें, और नौ लाख नौ हज़ार नब्बे रुपये नौ पैसे का transfer reference X F E R, zero nine A, zero zero zero nine check करें।",
+   "wav": "clips/rules__hi-en__1960__HI065.wav",
+   "want": null,
+   "sha256": "16217adc89349a008698155d547f445d0302b4e97c02bcc676c8d2f99d34d572",
+   "transcript": "आपने ज़ीरो ज़ीरो ज़ीरो ज़ीरो ज़ीरो ज़ीरो ज़ीरो ज़ीरो ज़ीरो इक्कीस नाइन पिन सेट किया है  सिक्योरिटी के नौ हज़ार नब्बे रुपये नौ पैसे का ट्रांसफर रेफरेंस एक्स एफ ई आर ज़ीरो नाइन ए ज़ीरो ज़ीरो ज़ीरो नाइन चेक करें"
+  },
+  {
+   "system": "ours",
+   "pair": "hi-en",
+   "id": "6522/hi-en_39",
+   "text": "Missus जहांवी जांगीर, आपका Financial year दो हज़ार पच्चीस छब्बीस का property tax दो लाख चार हज़ार आठ सौ निन्यानवे रुपये बाकी है; बीस अप्रैल तक भरने पर पाँच प्रतिशत rebate मिलेगा।",
+   "wav": "clips/ours__hi-en__6522__hi-en_39.wav",
+   "want": "4455ce125d078e2d297558307da28e4d8133e7036f29f26befe3aba11d95c7cf",
+   "sha256": "4455ce125d078e2d297558307da28e4d8133e7036f29f26befe3aba11d95c7cf",
+   "transcript": "मिसुस जहांवी जहांगीर आपका फाइनेंशियल ईयर दो हज़ार पच्चीस छब्बीस का प्रॉपर्टी टैक्स दो लाख चार हज़ार आठ सौ निन्यानवे रुपये बाकी है बीस अप्रैल तक भरने पर पाँच प्रतिशत रिबेट मिलेगा"
+  },
+  {
+   "system": "rules",
+   "pair": "hi-en",
+   "id": "6522/hi-en_39",
+   "text": "Missus जहांवी जांगीर, आपका F Y दो हज़ार पच्चीस छब्बीस का property tax दो लाख चार हज़ार आठ सौ निन्यानवे रुपये बाकी है; बीस अप्रैल तक भरने पर पाँच प्रतिशत rebate मिलेगा।",
+   "wav": "clips/rules__hi-en__6522__hi-en_39.wav",
+   "want": null,
+   "sha256": "2b57a2add414573333efeecbee322a2d2ae12345ea83fff1b8f0547ace06b695",
+   "transcript": "मिसुस जहांवी जांगीर आपका एफआई दो हज़ार पच्चीस छब्बीस का प्रॉपर्टी टैक्स दो लाख चार हज़ार आठ सौ निन्यानवे रुपये बाकी है बीस अप्रैल तक भरने पर पाँच प्रतिशत रीबेट मिलेगा"
+  },
+  {
+   "system": "ours",
+   "pair": "hi-en",
+   "id": "5709/hi-en-003",
+   "text": "आपके account से चार सौ निन्यानवे रुपये का U P I collect request रोहित मल्होत्रा ने भेजा है। अगर ये आपने नहीं किया, तो तुरंत fraud helpline one nine three zero पर call कीजिए और card ending six zero four nine को block करवा दीजिए।",
+   "wav": "clips/ours__hi-en__5709__hi-en-003.wav",
+   "want": "a7c9ffe479b14b40e498dbc44d71574a9d6a3f4cd58d7e4de97cb20a5c0d2928",
+   "sha256": "a7c9ffe479b14b40e498dbc44d71574a9d6a3f4cd58d7e4de97cb20a5c0d2928",
+   "transcript": "आपके अकाउंट से चार सौ निन्यानवे रुपये का यू पी आई कलेक्ट रिक्वेस्ट रोहित मल्होत्रा ने भेजा है अगर ये आपने नहीं किया तो तुरंत फ्रॉड हेल्पलाइन वन नाइन थ्री ज़ीरो पर कॉल कीजिए और कार्ड एंडिंग सिक्स ज़ीरो फोर नाइन को ब्लॉक करवा दीजिए"
+  },
+  {
+   "system": "rules",
+   "pair": "hi-en",
+   "id": "5709/hi-en-003",
+   "text": "आपके account से चार सौ निन्यानवे रुपये का U P I collect request रोहित मल्होत्रा ने भेजा है। अगर ये आपने नहीं किया, तो तुरंत fraud helpline one nine three zero पर call कीजिए और card ending six thousand forty nine को block करवा दीजिए।",
+   "wav": "clips/rules__hi-en__5709__hi-en-003.wav",
+   "want": null,
+   "sha256": "b277991e65a9118312165477000b843d10921efa8b678ee5b0fd633f32b4f9ab",
+   "transcript": "आपके अकाउंट से चार सौ निन्यानवे रुपये का यू पी आई कलेक्ट रिक्वेस्ट रोहित मल्होत्रा ने भेजा है अगर ये आपने नहीं किया तो तुरंत फ्रॉड हेल्पलाइन वन नाइन थ्री ज़ीरो पर कॉल कीजिए और कार्ड एंडिंग सिक्स थाउज़ेंड फ़ॉर्टीनाइन को ब्लॉक करवा दीजिए"
+  },
+  {
+   "system": "ours",
+   "pair": "hi-en",
+   "id": "7669/hi-en-027",
+   "text": "आपको help चाहिए तो customer dot care at airtel dot in पर mail करें। आप लोग app में log-in करके अपना plan check कर सकते हैं।",
+   "wav": "clips/ours__hi-en__7669__hi-en-027.wav",
+   "want": "975ae3ee814724c123b99476b7aa6dbd81d062638deba367763049cf2fc4cfdf",
+   "sha256": "975ae3ee814724c123b99476b7aa6dbd81d062638deba367763049cf2fc4cfdf",
+   "transcript": "आपको हेल्प चाहिए तो कस्टमर डॉट केयर ऐट एयरटेल डॉट इन पर मेल करें आप लोग ऐप में लॉगिन करके अपना प्लान चेक कर सकते हैं"
+  },
+  {
+   "system": "rules",
+   "pair": "hi-en",
+   "id": "7669/hi-en-027",
+   "text": "आपको help चाहिए तो customer dot care at airtel dot in पर mail करें। आप लोग ऐप में log-in करके अपना plan check कर सकते हैं।",
+   "wav": "clips/rules__hi-en__7669__hi-en-027.wav",
+   "want": null,
+   "sha256": "7d2ffbf2986a0985c6571b1b1f5c0b77fb06091662e39bcf39014712779ecaa7",
+   "transcript": "आपको हेल्प चाहिए तो कस्टमर डॉट केयर ऐट एयरटेल डॉट इन पर मेल करें आप लोग ऐप में लॉगिन करके अपना प्लान चेक कर सकते हैं"
+  },
+  {
+   "system": "ours",
+   "pair": "hi-en",
+   "id": "5624/hien-008",
+   "text": "Locker rent तीन हज़ार चार सौ पचास रुपये पाँच दिसंबर दो हज़ार सत्ताईस तक due है। Branch नौ अक्टूबर को बंद रहेगी, इसलिए payment karthik dot nair eight zero at ok axis पर रात बारह बजकर पाँच मिनट से पहले ही कर दीजिए।",
+   "wav": "clips/ours__hi-en__5624__hien-008.wav",
+   "want": "37587f7f9be059ba3014f7b5f8e2b20f9da4271eb1da730f1091f971e5fbf96b",
+   "sha256": "37587f7f9be059ba3014f7b5f8e2b20f9da4271eb1da730f1091f971e5fbf96b",
+   "transcript": "लॉकर रेंट तीन हज़ार चार सौ पचास रुपये पाँच दिसंबर दो हज़ार सत्ताईस तक डू है ब्रांच नौ अक्टूबर को बंद रहेगी इसलिए पेमेंट कार्तिक डॉट नैर एट ज़ीरो ऐट ओके ऐक्सिस पर रात बारह बजकर पाँच मिनट से पहले ही कर दीजिए"
+  },
+  {
+   "system": "rules",
+   "pair": "hi-en",
+   "id": "5624/hien-008",
+   "text": "Locker rent three thousand four hundred fifty rupees fifth December twenty twenty seven तक due है। Branch नौ अक्टूबर को बंद रहेगी, इसलिए payment karthik dot nair eight zero at ok axis पर रात बारह बजकर पाँच मिनट से पहले ही कर दीजिए।",
+   "wav": "clips/rules__hi-en__5624__hien-008.wav",
+   "want": null,
+   "sha256": "61e42a6789a2bc007941e7fa1d72f42da4de6b94ba718a287100a4c8c16b0b8f",
+   "transcript": "लॉकर रेंट थ्री थाउज़ेंड फोर हंड्रेड फिफ्टी रुपीस फिफ्थ डिसम्बर ट्वेंटी ट्वेंटी सेवन तक डू है ब्रांच नौ अक्टूबर को बंद रहेगी इसलिए पेमेंट कार्तिक डॉट नैर एट ज़ीरो ऐट ओके ऐक्सिस पर रात बारह बजकर पाँच मिनट से पहले ही कर दीजिए"
+  },
+  {
+   "system": "ours",
+   "pair": "hi-en",
+   "id": "2152/h_49",
+   "text": "अंकुर का अनुदान आठ रुपये एक तिहाई लाख के रूप में दर्ज है और इसे round नहीं किया गया है जबकि अनुपात एक अनुपात तीन अलग column में है।",
+   "wav": "clips/ours__hi-en__2152__h_49.wav",
+   "want": "c2034aea26ac9dac978f6470df866f6c0d243018eba91e1c302481e4a91a0011",
+   "sha256": "c2034aea26ac9dac978f6470df866f6c0d243018eba91e1c302481e4a91a0011",
+   "transcript": "अंकुर का अनुदान आठ रुपये एक तिहाई लाख के रूप में दर्ज है और इसे राउंड नहीं किया गया है जबकि अनुपात एक अनुपात तीन अलग कॉलम में है"
+  },
+  {
+   "system": "rules",
+   "pair": "hi-en",
+   "id": "2152/h_49",
+   "text": "अंकुर का अनुदान आठ रुपये और लाख के रूप में दर्ज है और इसे round नहीं किया गया है जबकि अनुपात एक अनुपात तीन अलग column में है।",
+   "wav": "clips/rules__hi-en__2152__h_49.wav",
+   "want": null,
+   "sha256": "533ddddace09c1cebc34b32a69ac35701cd3018cb962f8026ebbc3d5586e96e3",
+   "transcript": "अंकुर का अनुदान आठ रुपये और लाख के रूप में दर्ज है और इसे राउंड नहीं किया गया है जबकि अनुपात एक अनुपात तीन अलग कॉलम में है"
+  },
+  {
+   "system": "ours",
+   "pair": "hi-en",
+   "id": "2259/hien_045",
+   "text": "Order तीस नवंबर तक one one zero zero two four pin code पर deliver हो जाएगा। Address में House number two by fourteen सही लिखा है ना?",
+   "wav": "clips/ours__hi-en__2259__hien_045.wav",
+   "want": "aeeaafb7fc087fbd45bd96adbc85633837d3ee7a6a46e0ccdc1aa15da42c4ef1",
+   "sha256": "aeeaafb7fc087fbd45bd96adbc85633837d3ee7a6a46e0ccdc1aa15da42c4ef1",
+   "transcript": "ऑर्डर तीस नवंबर तक वन वन ज़ीरो ज़ीरो टू फोर पिन कोड पर डिलीवर हो जाएगा एड्रेस में हाउस नंबर टू बाय फोर्टीन सही लिखा है ना"
+  },
+  {
+   "system": "rules",
+   "pair": "hi-en",
+   "id": "2259/hien_045",
+   "text": "Order thirtieth November तक one one zero zero two four pin code पर deliver हो जाएगा। Address में House number दो बटा चौदह सही लिखा है ना?",
+   "wav": "clips/rules__hi-en__2259__hien_045.wav",
+   "want": null,
+   "sha256": "470346f745bc58c94949a8413ab0c3e07589c4cd5437db6b5083cbcaad21c90c",
+   "transcript": "ऑर्डर थर्टीएथ नवंबर तक वन वन ज़ीरो ज़ीरो टू फोर पिन कोड पर डिलीवर हो जाएगा  एड्रेस में हाउस नंबर दो बटा चौदह सही लिखा है ना"
+  },
+  {
+   "system": "ours",
+   "pair": "hi-en",
+   "id": "5709/hi-en-024",
+   "text": "Missus पद्मिनी कृष्णमूर्ति, आपके credit card ending five zero six three का outstanding एक लाख तेईस हज़ार चार सौ छप्पन रुपये अठहत्तर पैसे है, जिसमें से minimum due छह हज़ार एक सौ तिहत्तर रुपये है, जो अठारह दिसंबर दो हज़ार छब्बीस तक भरना होगा। Late fee सात सौ पचास रुपये लगेगी, इसलिए कृपया time पर payment कर दीजिए।",
+   "wav": "clips/ours__hi-en__5709__hi-en-024.wav",
+   "want": "35a8ff4d6d2ac5bf25459ab7188596c971e6d9845049e2a46bd146f845d316bd",
+   "sha256": "35a8ff4d6d2ac5bf25459ab7188596c971e6d9845049e2a46bd146f845d316bd",
+   "transcript": "मिसुस पद्मिनी कृष्णमूर्ति आपके क्रेडिट कार्ड एंडिंग फाइव ज़ीरो सिक्स थ्री का आउटस्टैंडिंग एक लाख तेईस हज़ार चार सौ छप्पन रुपये अठहत्तर पैसे है जिसमें से मिनिमम ड्यू छह हज़ार एक सौ तिहत्तर रुपये है जो अठारह दिसंबर दो हज़ार छब्बीस तक भरना होगा लेट फ़ी सात सौ पचास रुपये लगेगी इसलिए कृपया टाइम पर पेमेंट कर दीजिए"
+  },
+  {
+   "system": "rules",
+   "pair": "hi-en",
+   "id": "5709/hi-en-024",
+   "text": "Missus पद्मिनी कृष्णमूर्ति, आपके credit card ending five thousand sixty three का outstanding एक लाख तेईस हज़ार चार सौ छप्पन रुपये अठहत्तर पैसे है, जिसमें से minimum due छह हज़ार एक सौ तिहत्तर रुपये है, जो अठारह दिसंबर दो हज़ार छब्बीस तक भरना होगा। Late fee सात सौ पचास रुपये लगेगी, इसलिए कृपया टाइम पर payment कर दीजिए।",
+   "wav": "clips/rules__hi-en__5709__hi-en-024.wav",
+   "want": null,
+   "sha256": "a2964f784b521856f2f1633fc8f83e20f28abfa9645ce3f67defce441f576f6c",
+   "transcript": "मिसुस पद्मिनी कृष्णमूर्ति आपके क्रेडिट कार्ड एंडिंग फाइव थाउज़ेंड सिक्सटी थ्री का आउटस्टैंडिंग एक लाख तेईस हज़ार चार सौ छप्पन रुपये अठहत्तर पैसे है जिसमें से मिनिमम ड्यू छह हज़ार एक सौ तिहत्तर रुपये है जो अठारह दिसंबर दो हज़ार छब्बीस तक भरना होगा लेट फ़ी सात सौ पचास रुपये लगेगी इसलिए कृपया टाइम पर पेमेंट कर दीजिए"
+  },
+  {
+   "system": "ours",
+   "pair": "hi-en",
+   "id": "7669/hi-en-022",
+   "text": "मैं gate के पास baggage counter पर अपना bag drop कर दीजिए। आपका flight P N R B seven K nine W two है और booking confirm हो गई है।",
+   "wav": "clips/ours__hi-en__7669__hi-en-022.wav",
+   "want": "b90cdae49c4f3220c0e1f38c554f84de95c395ac6fed0b79c9fbca7890fb3e2d",
+   "sha256": "b90cdae49c4f3220c0e1f38c554f84de95c395ac6fed0b79c9fbca7890fb3e2d",
+   "transcript": "मैं गेट के पास बैगेज काउंटर पर अपना बैग ड्रॉप कर दीजिए आपका फ्लाइट पी एन आर बी सेवन के नाइन डब्ल्यू टू है और बुकिंग कन्फर्म हो गई है"
+  },
+  {
+   "system": "rules",
+   "pair": "hi-en",
+   "id": "7669/hi-en-022",
+   "text": "Main gate के पास baggage counter पर अपना bag drop कर दीजिए। आपका flight P N R B seven K nine W two है और booking confirm हो गई है।",
+   "wav": "clips/rules__hi-en__7669__hi-en-022.wav",
+   "want": null,
+   "sha256": "ebd61ba6195369740f6241ea450e822db4a1ef3e727bdaedd8b8a264fdb79c31",
+   "transcript": "मेन गेट के पास बैगेज काउंटर पर अपना बैग ड्रॉप कर दीजिए आपका फ्लाइट पी एन आर बी सेवेन के नाइन डब्ल्यू टू है और बुकिंग कन्फर्म हो गई है"
+  },
+  {
+   "system": "ours",
+   "pair": "hi-en",
+   "id": "8914/HE_019",
+   "text": "Blood report L A B, A eight zero four code से portal पर upload हो गई है; login करके देख लीजिए।",
+   "wav": "clips/ours__hi-en__8914__HE_019.wav",
+   "want": "638bbd3a215a6c14c80f2a0b46d5148c53991abe90ffdc16df472b23c80bcb62",
+   "sha256": "638bbd3a215a6c14c80f2a0b46d5148c53991abe90ffdc16df472b23c80bcb62",
+   "transcript": "ब्लड रिपोर्ट एल ए बी ए एट ज़ीरो फोर कोड से पोर्टल पर अपलोड हो गई है लॉगिन करके देख लीजिए"
+  },
+  {
+   "system": "rules",
+   "pair": "hi-en",
+   "id": "8914/HE_019",
+   "text": "Blood report L A B, A eight zero four code से portal पर upload हो गई है; login करके देख लीजिए।",
+   "wav": "clips/rules__hi-en__8914__HE_019.wav",
+   "want": null,
+   "sha256": "638bbd3a215a6c14c80f2a0b46d5148c53991abe90ffdc16df472b23c80bcb62",
+   "transcript": "ब्लड रिपोर्ट एल ए बी ए एट ज़ीरो फोर कोड से पोर्टल पर अपलोड हो गई है लॉगिन करके देख लीजिए"
+  },
+  {
+   "system": "ours",
+   "pair": "hi-en",
+   "id": "5709/hi-en-015",
+   "text": "Mister राघवेंद्र राव, आपका visa application दो हफ़्ते में process होगा। Fees छह हज़ार आठ सौ रुपये और V F S charges एक हज़ार पाँच सौ रुपये लगेंगे, और passport Z seven three eight four nine one five के साथ दो photos बीस दिसंबर दो हज़ार छब्बीस तक submit कीजिए।",
+   "wav": "clips/ours__hi-en__5709__hi-en-015.wav",
+   "want": "fead336870d2360eccc5f5fee4e5de2ea98840fbb0508d036a9a26b79ceef4a0",
+   "sha256": "fead336870d2360eccc5f5fee4e5de2ea98840fbb0508d036a9a26b79ceef4a0",
+   "transcript": "मिस्टर राघवेंद्र राव आपका वीज़ा एप्लीकेशन दो हफ़्ते में प्रोसेस होगा फ़ीस छह हज़ार आठ सौ रुपये और वी एफ एस चार्जेस एक हज़ार पाँच सौ रुपये लगेंगे और पासपोर्ट ज़ेड सेवन थ्री एट फोर नाइन वन फाइव के साथ दो फ़ोटोज़ बीस दिसंबर दो हज़ार छब्बीस तक सबमिट कीजिए"
+  },
+  {
+   "system": "rules",
+   "pair": "hi-en",
+   "id": "5709/hi-en-015",
+   "text": "Mister राघवेंद्र राव, आपका visa application two weeks में process होगा। Fees छह हज़ार आठ सौ रुपये और V F S charges एक हज़ार पाँच सौ रुपये लगेंगे, और passport Z seven three eight four nine one five के साथ दो photos बीस दिसंबर दो हज़ार छब्बीस तक submit कीजिए।",
+   "wav": "clips/rules__hi-en__5709__hi-en-015.wav",
+   "want": null,
+   "sha256": "36701853af2dabd811f7c7d80ae0be86d5c25ff419497214b56d1b4904ba6ad6",
+   "transcript": "मिस्टर राघवेंद्र राव आपका वीज़ा अप्लीकेशन टू वीक्स में प्रोसेस होगा फीस छह हज़ार आठ सौ रुपये और वी एफ एस चार्जेस एक हज़ार पाँच सौ रुपये लगेंगे और पासपोर्ट ज़ेड सेवेन थ्री एट फोर नाइन वन फाइव के साथ दो फोटोज़ बीस दिसंबर दो हज़ार छब्बीस तक सबमिट कीजिए"
+  },
+  {
+   "system": "ours",
+   "pair": "hi-en",
+   "id": "5624/hien-043",
+   "text": "Aadhaar update सत्रह मार्च दो हज़ार छब्बीस को accept हुआ। नया card सात से बारह हफ़्ते में pincode four zero zero zero six two पर आएगा; status के लिए one eight zero zero, one zero two, seven five eight eight पर दस से छह बजे तक call कीजिए।",
+   "wav": "clips/ours__hi-en__5624__hien-043.wav",
+   "want": "a3021fbfdf423f5768a26eba6c5092b1357a615bba7cd62df62213eb7fede897",
+   "sha256": "a3021fbfdf423f5768a26eba6c5092b1357a615bba7cd62df62213eb7fede897",
+   "transcript": "आधार अपडेट सत्रह मार्च दो हज़ार छब्बीस को एक्सेप्ट हुआ नया कार्ड सात से बारह हफ़्ते में पिनकोड फोर ज़ीरो ज़ीरो ज़ीरो सिक्स टू पर आएगा स्टेटस के लिए वन एट ज़ीरो ज़ीरो वन ज़ीरो टू सेवन फाइव एट एट पर दस से छह बजे तक कॉल कीजिए"
+  },
+  {
+   "system": "rules",
+   "pair": "hi-en",
+   "id": "5624/hien-043",
+   "text": "आधार update सत्रह मार्च दो हज़ार छब्बीस को accept हुआ। नया card सात से बारह हफ़्ते में पिनकोड four zero zero zero six two पर आएगा; status के लिए one eight zero zero, one zero two, seven five eight eight पर दस से छह बजे तक call कीजिए।",
+   "wav": "clips/rules__hi-en__5624__hien-043.wav",
+   "want": null,
+   "sha256": "081b00fe64a4b91db5a8b184b63586c48ca2ed5e0d2306e97b4dbcd65c39d414",
+   "transcript": "आधार अपडेट सत्रह मार्च दो हज़ार छब्बीस को अक्सेप्ट हुआ नया कार्ड सात से बारह हफ़्ते में पिनकोड फोर ज़ीरो ज़ीरो ज़ीरो सिक्स टू पर आएगा  स्टेटस के लिए वन एट ज़ीरो ज़ीरो वन ज़ीरो टू सेवन फाइव एट एट पर दस से छह बजे तक कॉल कीजिए"
+  },
+  {
+   "system": "ours",
+   "pair": "hi-en",
+   "id": "7669/hi-en-041",
+   "text": "नमस्ते Mister वेंकटेश, आप मत घबराइये, मैंने आपका policy renewal process कर दिया है। आपका U T R number nine eight two three, seven four six one, zero five nine two है और customer I D R A J four one zero two record में update हो गया है।",
+   "wav": "clips/ours__hi-en__7669__hi-en-041.wav",
+   "want": "7bc72e6fd16cdb7b88b1b4ab5c1412a332ef866a7581c30cb10dfb79c8019ff1",
+   "sha256": "7bc72e6fd16cdb7b88b1b4ab5c1412a332ef866a7581c30cb10dfb79c8019ff1",
+   "transcript": "नमस्ते मिस्टर वेंकटेश आप मत घबराइए मैंने आपका पॉलिसी रिन्यूअल प्रोसेस कर दिया है आपका यू टी आर नंबर नाइन एट टू थ्री सेवेन फोर सिक्स वन ज़ीरो फाइव नाइन टू है और कस्टमर आई डी आर ए जे फोर वन ज़ीरो टू रेकॉर्ड में अपडेट हो गया है"
+  },
+  {
+   "system": "rules",
+   "pair": "hi-en",
+   "id": "7669/hi-en-041",
+   "text": "नमस्ते Mister वेंकटेश, आप मत घबराइये, मैंने आपका policy renewal process कर दिया है। आपका U T R नंबर nine eight two three, seven four six one, zero five nine two है और customer I D R A J four one zero two record में update हो गया है।",
+   "wav": "clips/rules__hi-en__7669__hi-en-041.wav",
+   "want": null,
+   "sha256": "3aa1050816a9e56342bf8b632bcc88bfad72386af7a51ce43c3b90efe08efe1a",
+   "transcript": "नमस्ते मिस्टर वेंकटेश आप मत घबराइए मैंने आपका पॉलिसी रिन्यूअल प्रोसेस कर दिया है आपका यू टी आर नंबर नाइन एट टू थ्री सेवेन फोर सिक्स वन ज़ीरो फाइव नाइन टू है और कस्टमर आई डी आर ए जे फोर वन ज़ीरो टू रेकॉर्ड में अपडेट हो गया है"
+  },
+  {
+   "system": "ours",
+   "pair": "hi-en",
+   "id": "1960/HI091",
+   "text": "छह दशमलव शून्य दो दो करोड़ रुपये का exposure report हुआ; approved limit छह करोड़ बाईस लाख रुपये नहीं बल्कि छह दशमलव शून्य दो दो करोड़, case E X P, six zero two two, zero nine.",
+   "wav": "clips/ours__hi-en__1960__HI091.wav",
+   "want": "0b79a4f002dd1fa4fd373938d709a17b20a18b9cfa63e3cb04876e7e3f4f04c0",
+   "sha256": "0b79a4f002dd1fa4fd373938d709a17b20a18b9cfa63e3cb04876e7e3f4f04c0",
+   "transcript": "छह दशमलव शून्य दो दो करोड़ रुपये का एक्सपोजर रिपोर्ट हुआ अप्रूव्ड लिमिट छह करोड़ बाईस लाख रुपये नहीं बल्कि छह दशमलव शून्य दो दो करोड़ केस ई एक्स पी सिक्स ज़ीरो टू टू ज़ीरो नाइन"
+  },
+  {
+   "system": "rules",
+   "pair": "hi-en",
+   "id": "1960/HI091",
+   "text": "छह दशमलव शून्य दो दो करोड़ रुपये का exposure report हुआ; approved limit छह करोड़ बाईस लाख रुपये नहीं बल्कि six point zero two two crore, case E X P, six zero two two, zero nine.",
+   "wav": "clips/rules__hi-en__1960__HI091.wav",
+   "want": null,
+   "sha256": "297c7cad6048fa235445e8a95e72c3d3e5a44254a20880690e2e096577ad205b",
+   "transcript": "छह दशमलव शून्य दो दो करोड़ रुपये का एक्सपोजर रिपोर्ट हुआ अप्रूव्ड लिमिट छह करोड़ बाईस लाख रुपये नहीं बल्कि सिक्स पॉइंट ज़ीरो टू टू क्रॉर केस ई एक्स पी सिक्स ज़ीरो टू टू ज़ीरो नाइन"
+  },
+  {
+   "system": "ours",
+   "pair": "hi-en",
+   "id": "3089/hi-026",
+   "text": "Gas subsidy के दो सौ रुपये पचहत्तर पैसे आपके account में तीन नवंबर को credit हुए हैं।",
+   "wav": "clips/ours__hi-en__3089__hi-026.wav",
+   "want": "bd9d4584b3dd00a74981efa70a2cff207718bac883f8fce5c3a27b84856319e0",
+   "sha256": "bd9d4584b3dd00a74981efa70a2cff207718bac883f8fce5c3a27b84856319e0",
+   "transcript": "गैस सब्सिडी के दो सौ रुपये पचहत्तर पैसे आपके अकाउंट में तीन नवंबर को क्रेडिट हुए हैं"
+  },
+  {
+   "system": "rules",
+   "pair": "hi-en",
+   "id": "3089/hi-026",
+   "text": "Gas subsidy के दो सौ रुपये पचहत्तर पैसे आपके account में तीन नवंबर को credit हुए हैं।",
+   "wav": "clips/rules__hi-en__3089__hi-026.wav",
+   "want": null,
+   "sha256": "bd9d4584b3dd00a74981efa70a2cff207718bac883f8fce5c3a27b84856319e0",
+   "transcript": "गैस सब्सिडी के दो सौ रुपये पचहत्तर पैसे आपके अकाउंट में तीन नवंबर को क्रेडिट हुए हैं"
+  },
+  {
+   "system": "ours",
+   "pair": "hi-en",
+   "id": "9309/R012",
+   "text": "Situation ये है की पुष्पलता देशपांडे जी की surgery बारह से उन्नीस दिसंबर shift हो गई, क्योंकि platelet count कम आया; revised estimate तीन लाख सैंतालीस हज़ार आठ सौ रुपये है, जिसमें पैंतालीस हज़ार रुपये implant का भी है।",
+   "wav": "clips/ours__hi-en__9309__R012.wav",
+   "want": "906a6154edda3a932bd65d6c23859b302af25f122ecc8ec4d1587fe103003102",
+   "sha256": "906a6154edda3a932bd65d6c23859b302af25f122ecc8ec4d1587fe103003102",
+   "transcript": "सिटुएशन ये है कि पुष्पलता देशपांडे जी की सर्जरी बारह से उन्नीस दिसंबर शिफ्ट हो गई क्योंकि प्लेटलेट काउंट कम आया रिवाइज्ड एस्टिमेट तीन लाख सैंतालीस हज़ार आठ सौ रुपये है जिसमें पैंतालीस हज़ार रुपये इम्प्लांट का भी है"
+  },
+  {
+   "system": "rules",
+   "pair": "hi-en",
+   "id": "9309/R012",
+   "text": "Situation ये है की पुष्पलता देशपांडे जी की surgery बारह दिसंबर से nineteenth December shift हो गई, क्योंकि platelet count kam आया; revised estimate तीन लाख सैंतालीस हज़ार आठ सौ रुपये है, जिसमें पैंतालीस हज़ार रुपये implant का भी है।",
+   "wav": "clips/rules__hi-en__9309__R012.wav",
+   "want": null,
+   "sha256": "992d6f4a4ce9df4747d0c969ba51d4e83fb97fc07b77ef1138d95b6326a0e93a",
+   "transcript": "सिटुएशन ये है कि पुष्पलता देशपांडे जी की सर्जरी बारह दिसंबर से नाइन्टीन्थ डिसेंबर शिफ्ट हो गई क्योंकि प्लेटलेट काउंट काम आया रिवाइज्ड एस्टिमेट तीन लाख सैंतालीस हज़ार आठ सौ रुपये है जिसमें पैंतालीस हज़ार रुपये इम्प्लांट का भी है"
+  },
+  {
+   "system": "ours",
+   "pair": "hi-en",
+   "id": "7669/hi-en-010",
+   "text": "आप हमारी app download करके vehicle M H, one five, D K, four zero seven two का registration status check कर सकते हैं। ये service कल सुबह दस बजे से available होगी।",
+   "wav": "clips/ours__hi-en__7669__hi-en-010.wav",
+   "want": "207f9e0768ae8805f3b6ce6b3a70310c0fdf0ccc11fc7fa351c1bdd8cb8e78a5",
+   "sha256": "207f9e0768ae8805f3b6ce6b3a70310c0fdf0ccc11fc7fa351c1bdd8cb8e78a5",
+   "transcript": "आप हमारी ऐप डाउनलोड करके वेहिकल एम एच वन फाइव डी के फोर ज़ीरो सेवन टू का रेजिस्ट्रेशन स्टेटस चेक कर सकते हैं ये सर्विस कल सुबह दस बजे से अवेलेबल होगी"
+  },
+  {
+   "system": "rules",
+   "pair": "hi-en",
+   "id": "7669/hi-en-010",
+   "text": "आप हमारी ऐप download करके vehicle M H, one five, D K, four zero seven two का registration status check कर सकते हैं। ये service कल सुबह दस बजे से available होगी।",
+   "wav": "clips/rules__hi-en__7669__hi-en-010.wav",
+   "want": null,
+   "sha256": "c4a35f864ba089bb3586b9cc9968a0ed073f3fe4bb2bed9df5ad9a4bd4f6c6f9",
+   "transcript": "आप हमारी ऐप डाउनलोड करके वेहिकल एम हैच वन फाइव डी के फोर ज़ीरो सेवन टू का रेजिस्ट्रेशन स्टेटस चेक कर सकते हैं ये सर्विस कल सुबह दस बजे से अवेलेबल होगी"
+  },
+  {
+   "system": "ours",
+   "pair": "hi-en",
+   "id": "3089/hi-003",
+   "text": "Ma'am, आपकी तीन लाख पचहत्तर हज़ार रुपये की F D पंद्रह फरवरी दो हज़ार सत्ताईस को mature होगी, interest छह दशमलव आठ प्रतिशत मिलेगा।",
+   "wav": "clips/ours__hi-en__3089__hi-003.wav",
+   "want": "fd6c4958486d260fbd7cd6a85f2f93e6f02e9100a3412fd1e48ad8d568b2de26",
+   "sha256": "fd6c4958486d260fbd7cd6a85f2f93e6f02e9100a3412fd1e48ad8d568b2de26",
+   "transcript": "मैम आपकी तीन लाख पचहत्तर हज़ार रुपये की एफ डी पंद्रह फरवरी दो हज़ार सत्ताईस को मैच्योर होगी इंटरेस्ट छह दशमलव आठ प्रतिशत मिलेगा"
+  },
+  {
+   "system": "rules",
+   "pair": "hi-en",
+   "id": "3089/hi-003",
+   "text": "माँ, आपकी तीन लाख पचहत्तर हज़ार रुपये की F D पंद्रह फरवरी दो हज़ार सत्ताईस को mature होगी, interest छह दशमलव आठ प्रतिशत मिलेगा।",
+   "wav": "clips/rules__hi-en__3089__hi-003.wav",
+   "want": null,
+   "sha256": "1313e2b8679c72cdfcfac58a5d692e2c22095c3d317a8678faa82b9be6ecfa86",
+   "transcript": "माँ आपकी तीन लाख पचहत्तर हज़ार रुपये की एफ डी पंद्रह फरवरी दो हज़ार सत्ताईस को मैच्योर होगी इंटरेस्ट छह दशमलव आठ प्रतिशत मिलेगा"
+  },
+  {
+   "system": "ours",
+   "pair": "hi-en",
+   "id": "5624/hien-049",
+   "text": "Passport appointment तीन नवंबर दो हज़ार छब्बीस को पौने दो बजे है, A R N two eight nine zero four three nine nine six five. Form में height चार और दस भरिये; officer तमिज़सेल्वी सात से आठ minute ही रुकेंगे।",
+   "wav": "clips/ours__hi-en__5624__hien-049.wav",
+   "want": "d677bb42816748a644f749a7433d1bba3cc59714db36eabc937ef5ec95a13fc8",
+   "sha256": "d677bb42816748a644f749a7433d1bba3cc59714db36eabc937ef5ec95a13fc8",
+   "transcript": "पासपोर्ट अपॉइंटमेंट तीन नवंबर दो हज़ार छब्बीस को पौने दो बजे है ए आर एन टू एट नाइन ज़ीरो फोर थ्री नाइन नाइन सिक्स फाइव फॉर्म में हाइट चार और दस भरिए ऑफिसर तमिलसेल्वी सात से आठ मिनुट ही रुकेंगे"
+  },
+  {
+   "system": "rules",
+   "pair": "hi-en",
+   "id": "5624/hien-049",
+   "text": "Passport appointment तीन से छब्बीस नवंबर को पौने दो बजे है, A R N two eight nine zero four three nine nine six five. Form में height चार और दस\" भरिये; officer तमझसेल्वी सात से आठ minute ही रुकेंगे।",
+   "wav": "clips/rules__hi-en__5624__hien-049.wav",
+   "want": null,
+   "sha256": "f919eb62000e7777580c24e964e81fd22e39eef4e8a660c489ef15b14f099eb7",
+   "transcript": "पासपोर्ट अपॉइंटमेंट तीन से छब्बीस नवंबर को पौने दो बजे है ए आर एन टू एट नाइन ज़ीरो फोर थ्री नाइन नाइन सिक्स फाइव फॉर्म में हाइट चार और दस भरिए ऑफिसर तमस सेल्वी सात से आठ मिनट ही रुकेंगे"
+  },
+  {
+   "system": "ours",
+   "pair": "hi-en",
+   "id": "9309/R055",
+   "text": "Madam, B E S C O M bill तीन हज़ार दो सौ बीस रुपये पचास पैसे छब्बीस अक्टूबर दो हज़ार छब्बीस को pay हुआ, U P I reference nine nine eight eight, seven seven six six, five five four four; auto-pay mandate B E S C, A P, zero zero nine nine भी active हो गया, अगला debit छब्बीस नवंबर को होगा।",
+   "wav": "clips/ours__hi-en__9309__R055.wav",
+   "want": "3f1dc0a66b71bc39265a748fb095dd7fe55dd667e131bbad1e268d1cc07ea31e",
+   "sha256": "3f1dc0a66b71bc39265a748fb095dd7fe55dd667e131bbad1e268d1cc07ea31e",
+   "transcript": "मैडम बी ई एस सी ओ एम बिल तीन हज़ार दो सौ बीस रुपये पचास पैसे छब्बीस अक्टूबर दो हज़ार छब्बीस को पे हुआ  यू पी आई रेफरेंस नाइन नाइन एट एट सेवन सेवन सिक्स सिक्स फाइव फाइव फोर फोर ऑटोपे मैंडेट बी ई एस सी ए पी ज़ीरो ज़ीरो नाइन नाइन भी ऐक्टिव हो गया  अगला डेबिट छब्बीस नवंबर को होगा"
+  },
+  {
+   "system": "rules",
+   "pair": "hi-en",
+   "id": "9309/R055",
+   "text": "Madam, B E S C O M bill three thousand two hundred twenty rupees fifty पैसे twenty sixth October twenty twenty six को pay हुआ, U P I reference nine nine eight eight, seven seven six six, five five four four; auto-pay mandate B E S C, A P, zero zero nine nine भी active हो गया, अगला debit छब्बीस नवंबर को होगा।",
+   "wav": "clips/rules__hi-en__9309__R055.wav",
+   "want": null,
+   "sha256": "f882ceba8bfe6a514dc628e0b400d4f70edc378eacc3d22c9e0949fbba68975c",
+   "transcript": "मैडम बी ई एस सी ओ एम बिल थ्री थाउज़ेंड टू हंड्रेड ट्वेंटी रुपीस फिफ्टी पैसे ट्वेंटी सिक्स्थ ऑक्टोबर ट्वेंटी ट्वेंटी सिक्स को पे हुआ  यू पी आई रेफरेंस नाइन नाइन एट एट सेवन सेवन सिक्स सिक्स फाइव फाइव फोर फोर ऑटो पे मैंडेट बी ई एस सी ए पी ज़ीरो ज़ीरो नाइन नाइन बी ऐक्टिव हो गया  अगला डेबिट छब्बीस नवंबर को होगा"
+  },
+  {
+   "system": "ours",
+   "pair": "hi-en",
+   "id": "3962/rep_hi_026",
+   "text": "आपके electricity bill का ढाई लाख रुपये payment pending है। आज four thirty P M से पहले pay कर दें। आप bill status online भी check कर सकते हैं।",
+   "wav": "clips/ours__hi-en__3962__rep_hi_026.wav",
+   "want": "4fc6890ddb96d6aca6a542ee8d651d08e9fedfc751575b48eec6eedac35a15ff",
+   "sha256": "4fc6890ddb96d6aca6a542ee8d651d08e9fedfc751575b48eec6eedac35a15ff",
+   "transcript": "आपके इलेक्ट्रिसिटी बिल का ढाई लाख रुपये पेमेंट पेंडिंग है आज फोर थर्टी पी एम से पहले पे कर दें आप बिल स्टेटस ऑनलाइन भी चेक कर सकते हैं"
+  },
+  {
+   "system": "rules",
+   "pair": "hi-en",
+   "id": "3962/rep_hi_026",
+   "text": "आपके electricity bill का two point five lakh rupees payment pending है। आज four thirty P M से पहले pay कर दें। आप bill status online भी check कर सकते हैं।",
+   "wav": "clips/rules__hi-en__3962__rep_hi_026.wav",
+   "want": null,
+   "sha256": "e5ee1ee6a76c7f28a8ae0149280aa3cbf71745802a6c8201c119ecc65413bc67",
+   "transcript": "आपके इलेक्ट्रिसिटी बिल का टू पॉइंट फाइव लाख रुपीस पेमेंट पेंडिंग है आज फोर थर्टी पीएम से पहले पे कर दें आप बिल स्टेटस ऑनलाइन भी चेक कर सकते हैं"
+  },
+  {
+   "system": "ours",
+   "pair": "hi-en",
+   "id": "9984/hi_044",
+   "text": "कार्तिक जी, आपका L P G connection D L one nine two eight three seven पर चार सौ पचास रुपये की subsidy पच्चीस नवंबर दो हज़ार छब्बीस को account में credit होगी।",
+   "wav": "clips/ours__hi-en__9984__hi_044.wav",
+   "want": "8755e11e6b2b510918d435201f3a0f2f03a02fd70ad4da59477e82f0fbadbedf",
+   "sha256": "8755e11e6b2b510918d435201f3a0f2f03a02fd70ad4da59477e82f0fbadbedf",
+   "transcript": "कार्तिक जी आपका एल पी जी कनेक्शन डी एल वन नाइन टू एट थ्री सेवन पर चार सौ पचास रुपये की सब्सिडी पच्चीस नवंबर दो हज़ार छब्बीस को अकाउंट में क्रेडिट होगी"
+  },
+  {
+   "system": "rules",
+   "pair": "hi-en",
+   "id": "9984/hi_044",
+   "text": "कार्तिक जी, आपका L P G connection D L one nine two eight three seven पर चार सौ पचास रुपये की subsidy पच्चीस नवंबर दो हज़ार छब्बीस को account में credit होगी।",
+   "wav": "clips/rules__hi-en__9984__hi_044.wav",
+   "want": null,
+   "sha256": "8755e11e6b2b510918d435201f3a0f2f03a02fd70ad4da59477e82f0fbadbedf",
+   "transcript": "कार्तिक जी आपका एल पी जी कनेक्शन डी एल वन नाइन टू एट थ्री सेवन पर चार सौ पचास रुपये की सब्सिडी पच्चीस नवंबर दो हज़ार छब्बीस को अकाउंट में क्रेडिट होगी"
+  },
+  {
+   "system": "ours",
+   "pair": "ta-en",
+   "id": "9984/ta_019",
+   "text": "மீரா, I M P S T X N eight four seven five six one payment டிசம்பர் இரண்டாம் தேதி இரண்டாயிரத்து இருபத்தாறு அன்று seven thirty P M க்கு success ஆச்சு, statement check பண்ணுங்க.",
+   "wav": "clips/ours__ta-en__9984__ta_019.wav",
+   "want": "dec52d4ec17434288bbd98d4f38b6f17c97056a3bef3fdab1e6dcb215618123f",
+   "sha256": "dec52d4ec17434288bbd98d4f38b6f17c97056a3bef3fdab1e6dcb215618123f",
+   "transcript": "மீரா ஐஎம்பிஎஸ்டி எக்ஸ்என் எய்ட் ஃபோர் செவன் ஃபைவ் சிக்ஸ் ஒன் பேமெண்ட் டிசம்பர் இரண்டாம் தேதி இரண்டாயிரத்தி இருபத்தாறு அன்று செவன் தேர்ட்டி பிஎம்க்கு சக்சஸ் ஆச்சு ஸ்டேட்மெண்ட் செக் பண்ணுங்க"
+  },
+  {
+   "system": "rules",
+   "pair": "ta-en",
+   "id": "9984/ta_019",
+   "text": "மீரா, I M P S T X N eight four seven five six one payment டிசம்பர் இரண்டாம் தேதி இரண்டாயிரத்து இருபத்தாறு அன்று seven thirty P M க்கு success ஆச்சு, statement check பண்ணுங்க.",
+   "wav": "clips/rules__ta-en__9984__ta_019.wav",
+   "want": null,
+   "sha256": "dec52d4ec17434288bbd98d4f38b6f17c97056a3bef3fdab1e6dcb215618123f",
+   "transcript": "மீரா ஐஎம்பிஎஸ்டி எக்ஸ்என் எய்ட் ஃபோர் செவன் ஃபைவ் சிக்ஸ் ஒன் பேமெண்ட் டிசம்பர் இரண்டாம் தேதி இரண்டாயிரத்தி இருபத்தாறு அன்று செவன் தேர்ட்டி பிஎம்க்கு சக்சஸ் ஆச்சு ஸ்டேட்மெண்ட் செக் பண்ணுங்க"
+  },
+  {
+   "system": "ours",
+   "pair": "ta-en",
+   "id": "3089/ta-040",
+   "text": "உங்க exam மார்ச் பதினான்காம் தேதி காலை ஒன்பதரை மணிக்கு, centre code T N, zero four one two, admit card download பண்ணிக்கோங்க.",
+   "wav": "clips/ours__ta-en__3089__ta-040.wav",
+   "want": "8fb7f53c8ad72569623ba2c190c3a1b559b2a1f497c000a8e3a07720e1fa409b",
+   "sha256": "8fb7f53c8ad72569623ba2c190c3a1b559b2a1f497c000a8e3a07720e1fa409b",
+   "transcript": "உங்க எக்ஸாம் மார்ச் பதினான்காம் தேதி காலை ஒன்பதரை மணிக்கு சென்டர்கோட் டிஎன் ஜீரோ ஃபோர் ஒன் டூ அட்மிட் கார்ட் டவுன்லோட் பண்ணிக்கோங்க"
+  },
+  {
+   "system": "rules",
+   "pair": "ta-en",
+   "id": "3089/ta-040",
+   "text": "உங்க exam மார்ச் பதினான்காம் தேதி காலை ஒன்பதரை மணிக்கு, centre code T N, zero four one two, admit card download பண்ணிக்கோங்க.",
+   "wav": "clips/rules__ta-en__3089__ta-040.wav",
+   "want": null,
+   "sha256": "8fb7f53c8ad72569623ba2c190c3a1b559b2a1f497c000a8e3a07720e1fa409b",
+   "transcript": "உங்க எக்ஸாம் மார்ச் பதினான்காம் தேதி காலை ஒன்பதரை மணிக்கு சென்டர்கோட் டிஎன் ஜீரோ ஃபோர் ஒன் டூ அட்மிட் கார்ட் டவுன்லோட் பண்ணிக்கோங்க"
+  },
+  {
+   "system": "ours",
+   "pair": "ta-en",
+   "id": "6522/ta-en_06",
+   "text": "உங்க parcel, tracking number D L, four four seven one, zero nine two eight, three three six five, நேத்து மதியம் இரண்டு மணி நாற்பது நிமிடத்துக்கு deliver ஆயிடுச்சு. அதை வாங்கினது திருநாவுக்கரசுனு எங்க system காட்டுது, அவரோட signature வும் photo வும் இருக்கு. அவர் உங்களுக்கு தெரியாதவர்னா, நாற்பத்தெட்டு மணி நேரத்துக்குள்ள complaint raise பண்ணுங்க.",
+   "wav": "clips/ours__ta-en__6522__ta-en_06.wav",
+   "want": "e3dfe8130d26c97038f82f1f0674102f97f52ef6303f914ba1cdfc6434c6f7ce",
+   "sha256": "e3dfe8130d26c97038f82f1f0674102f97f52ef6303f914ba1cdfc6434c6f7ce",
+   "transcript": "உங்க பார்சல் ட்ராக்கிங் நம்பர் டி எல் ஃபோர் ஃபோர் செவன் ஒன் ஜீரோ நைன் டூ எயிட் த்ரீ த்ரீ சிக்ஸ் ஃபைவ் நேத்து மதியம் இரண்டு மணி நாற்பது நிமிடத்துக்கு டெலிவர் ஆயிடுச்சு அதை வாங்கினது திருநாவுக்கரசுன்னு எங்க சிஸ்டம் காட்டுது அவரோட சிக்னிச்சர்வும் ஃபோட்டோவும் இருக்கு அவர் உங்களுக்கு தெரியாதவர்னா நாப்பத்தெட்டு மணி நேரத்துக்குள்ள கம்ப்ளைண்ட் ரேஸ் பண்ணுங்க"
+  },
+  {
+   "system": "rules",
+   "pair": "ta-en",
+   "id": "6522/ta-en_06",
+   "text": "உங்க parcel, tracking no. D L four four seven one, zero nine two eight, three three six five, நேத்து மதியம் இரண்டு மணி நாற்பது நிமிடத்துக்கு deliver ஆயிடுச்சு. அதை வாங்கினது Thirunavukkarasu னு எங்க system காட்டுது, அவரோட signature வும் photo வும் இருக்கு. அவர் உங்களுக்கு தெரியாதவர்னா, நாற்பத்தெட்டு மணி நேரத்துக்குள்ள complaint raise பண்ணுங்க.",
+   "wav": "clips/rules__ta-en__6522__ta-en_06.wav",
+   "want": null,
+   "sha256": "5bbe56838659c22a6ca0b2be7f111d098edaa0cfed755dcb0351513d4eac6033",
+   "transcript": "உங்க பார்சல் ட்ராக்கிங் நோட் டி எல் ஃபோர் ஃபோர் செவன் ஒன் ஜீரோ நைன் டூ எயிட் த்ரீ த்ரீ சிக்ஸ் ஃபைவ் நேத்து மதியம் இரண்டு மணி நாற்பது நிமிடத்துக்கு டெலிவர் ஆயிடுச்சு அதை வாங்கினது திருணாவுக்கரசு நு எங்க சிஸ்டம் காட்டுது அவரோட சிக்னேச்சர் உம் ஃபோட்டோவும் இருக்கு அவர் உங்களுக்கு தெரியாதவர்னா நாப்பத்தெட்டு மணி நேரத்துக்குள்ள கம்ப்ளைண்ட் ரேஸ் பண்ணுங்க"
+  },
+  {
+   "system": "ours",
+   "pair": "ta-en",
+   "id": "9984/ta_039",
+   "text": "ராஜேஷ், T O K E N eight four seven two nine one reference ல driving licence நவம்பர் பன்னிரண்டாம் தேதி இரண்டாயிரத்து இருபத்தாறு அன்று dispatch ஆச்சு.",
+   "wav": "clips/ours__ta-en__9984__ta_039.wav",
+   "want": "4f6dd1f1371128546c84c6dd27de2e8083f0316073d1a024fd8a586f94e5c171",
+   "sha256": "4f6dd1f1371128546c84c6dd27de2e8083f0316073d1a024fd8a586f94e5c171",
+   "transcript": "ராஜேஷ் டி ஓ கே இ என் எய்ட் ஃபோர் செவன் டூ நைன் ஒன் ரெஃபரன்ஸ்ல டிரைவிங் லைசென்ஸ் நவம்பர் பன்னிரெண்டாம் தேதி இரண்டாயிரத்து இருபத்தாறு அன்று டிஸ்பேட்ச் ஆச்சு"
+  },
+  {
+   "system": "rules",
+   "pair": "ta-en",
+   "id": "9984/ta_039",
+   "text": "ராஜேஷ், T O K E N eight four seven two nine one reference ல driving licence twelfth November twenty twenty six அன்று dispatch ஆச்சு.",
+   "wav": "clips/rules__ta-en__9984__ta_039.wav",
+   "want": null,
+   "sha256": "0721e4a14c6cb9bd7ebd8689a7d8f277fafe29658c3b7bd5c236428f87cea304",
+   "transcript": "ராஜேஷ் டி ஓ கே ஈ என் எயிட் ஃபோர் செவன் டூ நைன் ஒன் ரெஃபரன்ஸ்ல டிரைவிங் லைசென்ஸ் டுவெல்ஃப் நவம்பர் ட்வென்டி ட்வென்டி சிக்ஸ் அன்று டிஸ்பேட்ச் ஆச்சு"
+  },
+  {
+   "system": "ours",
+   "pair": "ta-en",
+   "id": "5624/taen-018",
+   "text": "Physiotherapy package one thousand nine hundred ninety nine rupees, ஐந்து முதல் ஆறு sessions. முதல் session டிசம்பர் ஆறாம் தேதி அன்னிக்கு நான்கு மணி நாற்பது நிமிடத்துக்கு; form ல height five two எழுதுங்க.",
+   "wav": "clips/ours__ta-en__5624__taen-018.wav",
+   "want": "93197181b0721bf72a60393f3abe31a1ccc80e8b4b5a8aff9aaba655c8b43ca3",
+   "sha256": "93197181b0721bf72a60393f3abe31a1ccc80e8b4b5a8aff9aaba655c8b43ca3",
+   "transcript": "ஃபிசியோ தெரபி பேக்கேஜ் ஒன் தௌசண்ட் நைன் ஹண்ட்ரட் நைன்டி நைன் ருபீஸ் ஐந்து முதல் ஆறு செஷன்ஸ் முதல் செஷன் டிசம்பர் ஆறாம் தேதி அன்னிக்கு நான்கு மணி நாற்பது நிமிடத்துக்கு ஃபார்ம்ல ஹைட் ஃபைவ் டூ எழுதுங்க"
+  },
+  {
+   "system": "rules",
+   "pair": "ta-en",
+   "id": "5624/taen-018",
+   "text": "Physiotherapy package one thousand nine hundred ninety nine rupees, five to six sessions. முதல் session டிசம்பர் ஆறாம் தேதி அன்னிக்கு நான்கு புள்ளி நான்குக்கு; form ல height five two\" எழுதுங்க.",
+   "wav": "clips/rules__ta-en__5624__taen-018.wav",
+   "want": null,
+   "sha256": "7cb07bef941dc4c6e776141f2901518c3cd7527cd43af95694012678ce1dabda",
+   "transcript": "ஃபிசியோதெரபி பேக்கேஜ் ஒன் தௌசண்ட் நைன் நைன்டி நைன் ருபீஸ் ஃபைவ் டு சிக்ஸ் செஷன்ஸ் முதல் செஷன் டிசம்பர் ஆறாம் தேதி அன்னிக்கு நான்கு புள்ளி நான்குக்கு ஃபோம்ல ஹைட் ஃபைவ் டூ எழுதுங்க"
+  },
+  {
+   "system": "ours",
+   "pair": "ta-en",
+   "id": "2152/t_35",
+   "text": "சீர்கழி சுற்றுலா ஒன்று நான்கில் மூன்று மணி நேரம் நீள்கிறது என்றும் தொடக்கம் ஒரு நாற்பத்தைந்து மணி என்றும் உள்ளது.",
+   "wav": "clips/ours__ta-en__2152__t_35.wav",
+   "want": "433d13452d68aafb9ab27206fd30273844ccc5327debc1e0785d89302dca1479",
+   "sha256": "433d13452d68aafb9ab27206fd30273844ccc5327debc1e0785d89302dca1479",
+   "transcript": "சீர்கேழி சுற்றுலா ஒன்று நான்கில் மூன்று மணி நேரம் நீள்கிறது என்றும் தொடக்கம் ஒரு நாற்பத்தைந்து மணி என்றும் உள்ளது"
+  },
+  {
+   "system": "rules",
+   "pair": "ta-en",
+   "id": "2152/t_35",
+   "text": "சீர்காழி சுற்றுலா ஒன்று முக்கால் மணி நேரம் நீள்கிறது என்றும் தொடக்கம் ஒரு நாற்பத்தைந்து மணி என்றும் உள்ளது.",
+   "wav": "clips/rules__ta-en__2152__t_35.wav",
+   "want": null,
+   "sha256": "942165b2ad3ea2c8913e8def47e7d1b7f47a3f3499a021a580ea7ebb3d2ff57f",
+   "transcript": "சீர்காழி சுற்றுலா ஒன்னு முக்கால் மணி நேரம் நீள்கிறது என்றும் தொடக்கம் ஒரு நாற்பத்தைந்து மணி என்றும் உள்ளது"
+  },
+  {
+   "system": "ours",
+   "pair": "ta-en",
+   "id": "4860/ta_en_035",
+   "text": "Bus ராத்திரி ஒன்பது மணி இருபது நிமிடத்துக்கு கிளம்பும், seat twenty two, twenty three உங்களுக்கு book ஆயிருக்கு, total ஆயிரத்து நூற்று எண்பது ரூபாய்.",
+   "wav": "clips/ours__ta-en__4860__ta_en_035.wav",
+   "want": "c96dda09d88a659b0164ebe678f0fc35e83ad95272f1fe4b22cd0b9c0745dd93",
+   "sha256": "c96dda09d88a659b0164ebe678f0fc35e83ad95272f1fe4b22cd0b9c0745dd93",
+   "transcript": "பஸ் ராத்திரி ஒன்பது மணி இருபது நிமிடத்துக்கு கிளம்பும் சீட் ட்வென்டி டூ ட்வென்டி த்ரீ உங்களுக்கு புக்கா இருக்கு டோட்டல் ஆயிரத்து நூற்று எண்பது ரூபாய்"
+  },
+  {
+   "system": "rules",
+   "pair": "ta-en",
+   "id": "4860/ta_en_035",
+   "text": "Bus ராத்திரி ஒன்பது மணி இருபது நிமிடத்துக்கு கிளம்பும், seat இருபத்திரண்டு, இருபத்துமூன்று உங்களுக்கு book ஆயிருக்கு, total ஆயிரத்து நூற்று எண்பது ரூபாய்.",
+   "wav": "clips/rules__ta-en__4860__ta_en_035.wav",
+   "want": null,
+   "sha256": "88e74d98d247419a910340772560ed3982197c98fb768ee9604c136f105176af",
+   "transcript": "பஸ் ராத்திரி ஒன்பது மணி இருபது நிமிடத்துக்கு கிளம்பும் சீட்டு இருபத்திரெண்டு இருபத்துமூன்று உங்களுக்கு புக் ஆயிருக்கு டோட்டல் ஆயிரத்து நூற்றி எண்பது ரூபாய்"
+  },
+  {
+   "system": "ours",
+   "pair": "ta-en",
+   "id": "1960/TA062",
+   "text": "seven lakh seven thousand seven hundred seven rupees seven paise R T G S seven oh seven P M க்கு queued; U T R R T G S, zero seven zero seven, zero zero zero seven zero seven, beneficiary B E N, zero zero seven seven verify பண்ணுங்க.",
+   "wav": "clips/ours__ta-en__1960__TA062.wav",
+   "want": "b0794e0e8137d12ea4feee62a8bc4f12f79f9133644617229148177206f52f97",
+   "sha256": "b0794e0e8137d12ea4feee62a8bc4f12f79f9133644617229148177206f52f97",
+   "transcript": "செவன் லேக்க செவன் தௌசண்ட் செவன் ஹண்ட்ரட் செவன் ருபீஸ் செவன் பேஸ் ஆர்டிஜிஎஸ் செவன் ஓ செவன் பிஎம்கி க்யூட் யூ டி ஆர் ஆர்டிஜிஎஸ் ஜீரோ செவன் ஜீரோ செவன் ஜீரோ ஜீரோ ஜீரோ செவன் ஜீரோ செவன் பெனிஃபிட் என் ஜீரோ ஜீரோ செவன் செவன் வெரிஃபை பண்ணுங்க"
+  },
+  {
+   "system": "rules",
+   "pair": "ta-en",
+   "id": "1960/TA062",
+   "text": "seven lakh seven thousand seven hundred seven rupees seven paise R T G S seven oh seven P M க்கு queued; U T R R T G S, zero seven zero seven, zero zero zero seven zero seven, beneficiary B E N, zero zero seven seven verify பண்ணுங்க.",
+   "wav": "clips/rules__ta-en__1960__TA062.wav",
+   "want": null,
+   "sha256": "b0794e0e8137d12ea4feee62a8bc4f12f79f9133644617229148177206f52f97",
+   "transcript": "செவன் லேக்க செவன் தௌசண்ட் செவன் ஹண்ட்ரட் செவன் ருபீஸ் செவன் பேஸ் ஆர்டிஜிஎஸ் செவன் ஓ செவன் பிஎம்கி க்யூட் யூ டி ஆர் ஆர்டிஜிஎஸ் ஜீரோ செவன் ஜீரோ செவன் ஜீரோ ஜீரோ ஜீரோ செவன் ஜீரோ செவன் பெனிஃபிட் என் ஜீரோ ஜீரோ செவன் செவன் வெரிஃபை பண்ணுங்க"
+  },
+  {
+   "system": "ours",
+   "pair": "ta-en",
+   "id": "1960/TA078",
+   "text": "இந்த தொண்ணூற்றொன்பது பைசா test credit தொண்ணூற்று ஒன்பது பைசா; P A, zero zero nine nine, I N R, timestamp zero zero colon zero zero colon nine point nine.",
+   "wav": "clips/ours__ta-en__1960__TA078.wav",
+   "want": "786d89934e62bc7e23748e09531b6d3a21d0cea46ad64f4e8e2de0dbbb06856f",
+   "sha256": "786d89934e62bc7e23748e09531b6d3a21d0cea46ad64f4e8e2de0dbbb06856f",
+   "transcript": "இந்த தொண்ணூற்றொன்பது பைசா டெஸ்ட் கிரெடிட் தொண்ணூற்றொன்பது பைசா பி ஏ ஜீரோ ஜீரோ நைன் நைன் ஐஎன்ஆர் டைம்ஸ்டேம்ப் ஜீரோ ஜீரோ கோலன் ஜீரோ ஜீரோ கோலன் நைன் பாயிண்ட் நைன்"
+  },
+  {
+   "system": "rules",
+   "pair": "ta-en",
+   "id": "1960/TA078",
+   "text": "இந்த ninety nine paise test credit ninety nine பாயிஸ்; P A, zero zero nine nine, I N R, timestamp பூஜ்யம் பூஜ்யம் பூஜ்யம் பூஜ்யம் ஒன்பது புள்ளி ஒன்பது.",
+   "wav": "clips/rules__ta-en__1960__TA078.wav",
+   "want": null,
+   "sha256": "75ddc89ab7bf2a91477872886ef5cd3e90127232a9148688474f1e469c704624",
+   "transcript": "இந்த நைன்டிநைன் பேஸ் டெஸ்ட் கிரெடிட் நைன்டிநைன் பாய்ஸ் பி ஏ ஜீரோ ஜீரோ நைன் நைன் ஐஎன்ஆர் டைம்ஸ்டேம்ப் பூஜ்ஜியம் பூஜ்ஜியம் பூஜ்ஜியம் ஒன்பது புள்ளி ஒன்பது"
+  },
+  {
+   "system": "ours",
+   "pair": "ta-en",
+   "id": "2152/t_30",
+   "text": "குற்றளம் வண்டியின் சராசரி வேகம் நாற்பது கிலோமீட்டர் ஒரு மணி நேரத்துக்கு என்றும் வாகனம் T N seven two A zero zero zero eight என்றும் உள்ளது.",
+   "wav": "clips/ours__ta-en__2152__t_30.wav",
+   "want": "6d7925ac911c4aa6dbcb054b3cc738b8d2fbb909b9759cc1de49a0ea7a1c494e",
+   "sha256": "6d7925ac911c4aa6dbcb054b3cc738b8d2fbb909b9759cc1de49a0ea7a1c494e",
+   "transcript": "குற்றலம் வண்டியின் சராசரி வேகம் நாற்பது கிலோமீட்டர் ஒரு மணி நேரத்துக்கு என்றும் வாகனம் டி என் செவன் டூ ஏ ஜீரோ ஜீரோ ஜீரோ எய்ட் என்றும் உள்ளது"
+  },
+  {
+   "system": "rules",
+   "pair": "ta-en",
+   "id": "2152/t_30",
+   "text": "குற்றாலம் வண்டியின் சராசரி வேகம் நாற்பது கிலோமீட்டர் ஒரு மணி நேரத்துக்கு என்றும் வாகனம் T N seven two A zero zero zero eight என்றும் உள்ளது.",
+   "wav": "clips/rules__ta-en__2152__t_30.wav",
+   "want": null,
+   "sha256": "d8788482afccde06609457735de3807999838ca8e63a22196215cd5aa77b7669",
+   "transcript": "குற்றாலம் வண்டியின் சராசரி வேகம் நாற்பது கிலோமீட்டர் ஒரு மணி நேரத்துக்கு என்றும் வாகனம் டி என் செவன் டூ ஏ ஜீரோ ஜீரோ ஜீரோ எய்ட் என்றும் உள்ளது"
+  },
+  {
+   "system": "ours",
+   "pair": "ta-en",
+   "id": "1960/TA106",
+   "text": "யாழினி U P I handle க்கு seven thousand ninety nine rupees fifty paise refund initiate பண்ணியாச்சு; U T R Q P seven A, zero two six four nine one இன்னும் pending.",
+   "wav": "clips/ours__ta-en__1960__TA106.wav",
+   "want": "00618219c9e4dd9e45005a337a6bd568a807a20737420232c61f8baf3ac52fab",
+   "sha256": "00618219c9e4dd9e45005a337a6bd568a807a20737420232c61f8baf3ac52fab",
+   "transcript": "ஜாலினி யுபிஐ ஹேண்டல்க்கு செவன் தௌசண்ட் நைன்டி நைன் ருபீஸ் ஃபிஃப்டி பேஸ் ரிஃபண்ட் இனிஷியேட் பண்ணியாச்சு யூ டி ஆர் க்யூ பி செவன் ஏ ஜீரோ டூ சிக்ஸ் ஃபோர் நைன் ஒன் இன்னும் பெண்டிங்"
+  },
+  {
+   "system": "rules",
+   "pair": "ta-en",
+   "id": "1960/TA106",
+   "text": "யாழினி U P I handle க்கு seven thousand ninety nine rupees fifty paise refund initiate பண்ணியாச்சு; U T R Q P seven A, zero two six four nine one இன்னும் pending.",
+   "wav": "clips/rules__ta-en__1960__TA106.wav",
+   "want": null,
+   "sha256": "00618219c9e4dd9e45005a337a6bd568a807a20737420232c61f8baf3ac52fab",
+   "transcript": "ஜாலினி யுபிஐ ஹேண்டல்க்கு செவன் தௌசண்ட் நைன்டி நைன் ருபீஸ் ஃபிஃப்டி பேஸ் ரிஃபண்ட் இனிஷியேட் பண்ணியாச்சு யூ டி ஆர் க்யூ பி செவன் ஏ ஜீரோ டூ சிக்ஸ் ஃபோர் நைன் ஒன் இன்னும் பெண்டிங்"
+  },
+  {
+   "system": "ours",
+   "pair": "ta-en",
+   "id": "2259/taen_004",
+   "text": "இன்னைக்கு இருபத்திரண்டு carat ஒரு பவுன் ஐம்பத்தெட்டாயிரத்துத் தொள்ளாயிரத்து அறுபது ரூபாய், நேத்தைவிட முந்நூற்று இருபது ரூபாய் ஏறியிருக்கு. இரண்டு புள்ளி ஐந்து பவுன் chain க்கு சேதாரத்தோட ஒரு லட்சத்து அறுபத்திரண்டாயிரத்து நூற்று நாற்பது ரூபாய் ஆகும்.",
+   "wav": "clips/ours__ta-en__2259__taen_004.wav",
+   "want": "04e9207e34731575ff486d74b401e8c7d516332948e76f1862e37d46c911d5ef",
+   "sha256": "04e9207e34731575ff486d74b401e8c7d516332948e76f1862e37d46c911d5ef",
+   "transcript": "இன்னைக்கு இருபத்திரெண்டு கேரட் ஒரு பவுன் ஐம்பத்தெட்டாயிரத்து தொள்ளாயிரத்து அறுபது ரூபாய் நேத்தே விட முன்னூற்று இருபது ரூபாய் ஏறி இருக்கு இரண்டு புள்ளி ஐந்து பவுன் செயின்க்கு சேதாரத்தோட ஒரு லட்சத்து அறுபத்திரெண்டாயிரத்து நூற்று நாற்பது ரூபாய் ஆகும்"
+  },
+  {
+   "system": "rules",
+   "pair": "ta-en",
+   "id": "2259/taen_004",
+   "text": "இன்னைக்கு இருபத்திரண்டு carat ஒரு பவுன் ஐம்பத்தெட்டாயிரத்துத் தொள்ளாயிரத்து அறுபது ரூபாய், நேத்தைவிட முந்நூற்று இருபது ரூபாய் ஏறியிருக்கு. இரண்டு புள்ளி ஐந்து பவுன் chain க்கு சேதாரத்தோட ஒரு லட்சத்து அறுபத்திரண்டாயிரத்து நூற்று நாற்பது ரூபாய் ஆகும்.",
+   "wav": "clips/rules__ta-en__2259__taen_004.wav",
+   "want": null,
+   "sha256": "04e9207e34731575ff486d74b401e8c7d516332948e76f1862e37d46c911d5ef",
+   "transcript": "இன்னைக்கு இருபத்திரெண்டு கேரட் ஒரு பவுன் ஐம்பத்தெட்டாயிரத்து தொள்ளாயிரத்து அறுபது ரூபாய் நேத்தே விட முன்னூற்று இருபது ரூபாய் ஏறி இருக்கு இரண்டு புள்ளி ஐந்து பவுன் செயின்க்கு சேதாரத்தோட ஒரு லட்சத்து அறுபத்திரெண்டாயிரத்து நூற்று நாற்பது ரூபாய் ஆகும்"
+  },
+  {
+   "system": "ours",
+   "pair": "ta-en",
+   "id": "7114/P3-T027",
+   "text": "Report collection counter four thirty P M க்கு close ஆகும், அதற்குள் வாங்கிக்கொள்ளுங்கள்.",
+   "wav": "clips/ours__ta-en__7114__P3-T027.wav",
+   "want": "c23cb887e348b3f41932e365660f3d6961930fab4e66040e9a62b77a485c5b89",
+   "sha256": "c23cb887e348b3f41932e365660f3d6961930fab4e66040e9a62b77a485c5b89",
+   "transcript": "ரிப்போர்ட் கலெக்ஷன் கவுண்டர் ஃபோர் தேர்ட்டி பி எம் க்கு க்ளோஸ் ஆகும் அதற்குள் வாங்கிக் கொள்ளுங்கள்"
+  },
+  {
+   "system": "rules",
+   "pair": "ta-en",
+   "id": "7114/P3-T027",
+   "text": "Report collection counter four thirty P M க்கு close ஆகும், அதற்குள் வாங்கிக்கொள்ளுங்கள்.",
+   "wav": "clips/rules__ta-en__7114__P3-T027.wav",
+   "want": null,
+   "sha256": "c23cb887e348b3f41932e365660f3d6961930fab4e66040e9a62b77a485c5b89",
+   "transcript": "ரிப்போர்ட் கலெக்ஷன் கவுண்டர் ஃபோர் தேர்ட்டி பி எம் க்கு க்ளோஸ் ஆகும் அதற்குள் வாங்கிக் கொள்ளுங்கள்"
+  },
+  {
+   "system": "ours",
+   "pair": "ta-en",
+   "id": "2152/t_07",
+   "text": "மணிவண்ணன் ரசீதில் ஒரு லட்சத்து ஒன்பது ரூபாய் ஒன்பது பைசா மற்றும் தேதி அக்டோபர் ஒன்பதாம் தேதி இரண்டாயிரத்து இருபத்தேழு உள்ளன.",
+   "wav": "clips/ours__ta-en__2152__t_07.wav",
+   "want": "aca69dc585bcdb911b66c819f72d47f65d19fc1dc495469a3ac9bac1e7329002",
+   "sha256": "aca69dc585bcdb911b66c819f72d47f65d19fc1dc495469a3ac9bac1e7329002",
+   "transcript": "மணிவண்ணன் ரசீதில் ஒரு லட்சத்து ஒன்பது ரூபாய் ஒன்பது பைசா மற்றும் தேதி அக்டோபர் ஒன்பதாம் தேதி இரண்டாயிரத்து இருபத்தேழு உள்ளன"
+  },
+  {
+   "system": "rules",
+   "pair": "ta-en",
+   "id": "2152/t_07",
+   "text": "மணிவண்ணன் ரசீதில் ஒரு லட்சத்து ஒன்பது ரூபாய் ஒன்பது பைசா மற்றும் தேதி அக்டோபர் ஒன்பதாம் தேதி இரண்டாயிரத்து இருபத்தேழு உள்ளன.",
+   "wav": "clips/rules__ta-en__2152__t_07.wav",
+   "want": null,
+   "sha256": "aca69dc585bcdb911b66c819f72d47f65d19fc1dc495469a3ac9bac1e7329002",
+   "transcript": "மணிவண்ணன் ரசீதில் ஒரு லட்சத்து ஒன்பது ரூபாய் ஒன்பது பைசா மற்றும் தேதி அக்டோபர் ஒன்பதாம் தேதி இரண்டாயிரத்து இருபத்தேழு உள்ளன"
+  },
+  {
+   "system": "ours",
+   "pair": "ta-en",
+   "id": "5709/ta-en-029",
+   "text": "திருமதி மீனாட்சி சுந்தரம், உங்க PAN B K X P S two nine one three L Aadhaar four seven three one, eight two six five, nine zero one four ஓட link ஆகியிருக்கு, I T R A Y two zero two six, two seven க்கான refund பதினெட்டாயிரத்து முந்நூற்று நாற்பத்திரண்டு ரூபாய் E C S மூலமா டிசம்பர் முப்பத்தொன்றாம் தேதி இரண்டாயிரத்து இருபத்தாறு அன்னிக்குள்ள உங்க bank account ல credit ஆகிடும், status ஐ income tax site ல check பண்ணிக்கலாம்.",
+   "wav": "clips/ours__ta-en__5709__ta-en-029.wav",
+   "want": "23189874562cfea32aaac6c6bbafba1f5f869b0127c12acddc15e105d078b908",
+   "sha256": "23189874562cfea32aaac6c6bbafba1f5f869b0127c12acddc15e105d078b908",
+   "transcript": "திருமதி மீனாட்சி சுந்தரம் உங்க பேன் பிகேஎக்ஸ்பிஎஸ் டூ நைன் ஒன் த்ரீ லாதார் ஃபோர் செவன் த்ரீ ஒன் எயிட் டூ சிக்ஸ் ஃபைவ் நைன் ஜீரோ ஒன் ஃபோர் ஓட லிங்க் ஆகியிருக்கு ஐடிஆர்ஏஒய் டூ ஜீரோ டூ சிக்ஸ் டூ செவன் க்கான ரிஃபண்ட் பதினெட்டாயிரத்து முன்னூற்று நாற்பத்தி ரெண்டு ரூபாய் ஈசிஎஸ் மூலமா டிசம்பர் முப்பத்தொன்றாம் தேதி இரண்டாயிரத்து இருபத்தாறு அன்னிக்குள்ள உங்க பேங்க் அக்கவுண்ட் ல கிரெடிட் ஆகிடும் ஸ்டேட்டஸை இன்கம் டேக்ஸ் சைட் ல செக் பண்ணிக்கலாம்"
+  },
+  {
+   "system": "rules",
+   "pair": "ta-en",
+   "id": "5709/ta-en-029",
+   "text": "திருமதி மீனாட்சி சுந்தரம், உங்க PAN B K X P S two nine one three L ஆதார் four seven three one, eight two six five, nine zero one four ஓட link ஆகியிருக்கு, I T R A Y இரண்டாயிரத்து இருபத்தாறு இருபத்தேழுக்கான refund பதினெட்டாயிரத்து முந்நூற்று நாற்பத்திரண்டு ரூபாய் E C S மூலமா டிசம்பர் முப்பத்தொன்றாம் தேதி இரண்டாயிரத்து இருபத்தாறு அன்னிக்குள்ள உங்க bank account ல credit ஆகிடும், status ஐ income tax site ல check பண்ணிக்கலாம்.",
+   "wav": "clips/rules__ta-en__5709__ta-en-029.wav",
+   "want": null,
+   "sha256": "66eb200747a300e1be1ba0e6732c6c4bafab1f8246229c0ea1b54167361404af",
+   "transcript": "திருமதி மீனாட்சி சுந்தரம் உங்க பேன் பிகேஎக்ஸ்பிஎஸ் டூ நைன் ஒன் த்ரீ எல் ஆதார் ஃபோர் செவன் த்ரீ ஒன் எய்ட் டூ சிக்ஸ் ஃபைவ் நைன் ஜீரோ ஒன் ஃபோர் ஓடே லிங்க் ஆகியிருக்கு ஐ டி ஆர் ஏ வை இரண்டாயிரத்தி இருபத்தாறு இருபத்தேழுக்கான ரிஃபண்ட் பதினெட்டாயிரத்தி முன்னூற்றி நாற்பத்தி ரெண்டு ரூபாய் ஈ சி எஸ் மூலமா டிசம்பர் முப்பத்தொன்றாம் தேதி இரண்டாயிரத்தி இருபத்தாறு அன்னிக்குள்ள உங்க பேங்க் அக்கவுண்ட் ல கிரெடிட் ஆகிடும் எஸ்டேட்டஸ் ஐ இன்கம் டேக்ஸ் சைட் ல செக் பண்ணிக்கலாம்"
+  },
+  {
+   "system": "ours",
+   "pair": "ta-en",
+   "id": "6522/ta-en_04",
+   "text": "அறிவு sir, இந்த மாச ration ல அரிசி இருபது கிலோஉம், சர்க்கரை இரண்டு கிலோஉம் ready ஆ இருக்கு. Card number zero one, G, zero four one two seven eight nine காட்டி இருபத்தைந்தாம் தேதிக்குள்ள வாங்கிக்கோங்க.",
+   "wav": "clips/ours__ta-en__6522__ta-en_04.wav",
+   "want": "e7a7804da49dadc58744897c26c327ace17b510046546dd1e7be9af42929a922",
+   "sha256": "e7a7804da49dadc58744897c26c327ace17b510046546dd1e7be9af42929a922",
+   "transcript": "அறிவுசார் இந்த மாசம் ராஷன்ல அசிசி இருபது கிலோம் சர்க்கரை இரண்டு கிலோம் ரெடி ஆ இருக்கு கார்ட் நம்பர் ஜீரோ ஒன் ஜி ஜீரோ ஃபோர் ஒன் டூ செவன் எயிட் நைன் காட்டி இருபத்தைந்தாம் தேதிக்குள்ள வாங்கிக்கோங்க"
+  },
+  {
+   "system": "rules",
+   "pair": "ta-en",
+   "id": "6522/ta-en_04",
+   "text": "அறிவு sir, இந்த மாச ration ல அரிசி இருபது கிலோஉம், சர்க்கரை இரண்டு கிலோஉம் ready ஆ இருக்கு. Card number zero one, G, zero four one two seven eight nine காட்டி இருபத்தைந்துஆம் தேதிக்குள்ள வாங்கிக்கோங்க.",
+   "wav": "clips/rules__ta-en__6522__ta-en_04.wav",
+   "want": null,
+   "sha256": "80af3a281d7c933b89b2adb2421ef754ddd1f42fd8938ddae7bbb575155d6226",
+   "transcript": "அறிவுசார் இந்த மாசம் ராஷன்ல அசிசி இருபது கிலோம் சர்க்கரை இரண்டு கிலோம் ரெடி ஆ இருக்கு கார்ட் நம்பர் ஜீரோ ஒன் ஜி ஜீரோ ஃபோர் ஒன் டூ செவன் எயிட் நைன் காட்டி இருபத்தைந்தாம் தேதிக்குள்ள வாங்கிக்கோங்க"
+  },
+  {
+   "system": "ours",
+   "pair": "ta-en",
+   "id": "7669/ta-en-005",
+   "text": "வணக்கம், உங்க request மார்ச் இருபத்தேழாம் தேதி இரண்டாயிரத்து இருபத்தாறு அன்று மாலை நான்கரை மணிக்கு process ஆகும். ஏதாவது சந்தேகம்னா support at telecare dot in க்கு mail பண்ணுங்க. குழந்தைவேல் உங்க request ஐ handle பண்ணுவார்.",
+   "wav": "clips/ours__ta-en__7669__ta-en-005.wav",
+   "want": "0bd69b49ff97f54d0c043bcaaecf98ccfe37f790e2ddeeae3627bfbff68b22ad",
+   "sha256": "0bd69b49ff97f54d0c043bcaaecf98ccfe37f790e2ddeeae3627bfbff68b22ad",
+   "transcript": "வணக்கம் உங்க ரிக்வெஸ்ட் மார்ச் இருபத்தேழாம் தேதி இரண்டாயிரத்து இருபத்தாறு அன்று மாலை நான்கரை மணிக்கு ப்ராசஸ் ஆகும் ஏதாவது சந்தேகம்னா சப்போர்ட் அட் டெலிகேர் டாட் இன்க்கு மெயில் பண்ணுங்க குழந்தைவேல் உங்க ரிக்வெஸ்ட் ஐ ஹேண்டில் பண்ணுவார்"
+  },
+  {
+   "system": "rules",
+   "pair": "ta-en",
+   "id": "7669/ta-en-005",
+   "text": "வணக்கம், உங்க request மார்ச் இருபத்தேழாம் தேதி இரண்டாயிரத்து இருபத்தாறு அன்று மாலை நான்கரை மணிக்கு process ஆகும். ஏதாவது சந்தேகம்னா support at telecare dot in க்கு mail பண்ணுங்க. குழந்தைவேல் உங்க request ஐ handle பண்ணுவார்.",
+   "wav": "clips/rules__ta-en__7669__ta-en-005.wav",
+   "want": null,
+   "sha256": "0bd69b49ff97f54d0c043bcaaecf98ccfe37f790e2ddeeae3627bfbff68b22ad",
+   "transcript": "வணக்கம் உங்க ரிக்வெஸ்ட் மார்ச் இருபத்தேழாம் தேதி இரண்டாயிரத்து இருபத்தாறு அன்று மாலை நான்கரை மணிக்கு ப்ராசஸ் ஆகும் ஏதாவது சந்தேகம்னா சப்போர்ட் அட் டெலிகேர் டாட் இன்க்கு மெயில் பண்ணுங்க குழந்தைவேல் உங்க ரிக்வெஸ்ட் ஐ ஹேண்டில் பண்ணுவார்"
+  },
+  {
+   "system": "ours",
+   "pair": "ta-en",
+   "id": "9309/R046",
+   "text": "Platform change update: train one six seven two three Ananthapuri Express இப்போ platform ஏழு இல்ல, platform இரண்டுல வரும்; departure nineteen fifty five மாறல, ஐந்து நிமிஷம் தான் நிக்கும்.",
+   "wav": "clips/ours__ta-en__9309__R046.wav",
+   "want": "15cc792284e39f768f48a718658b5c98e6c638f14d9b00e1d30a6b0925f2d0dd",
+   "sha256": "15cc792284e39f768f48a718658b5c98e6c638f14d9b00e1d30a6b0925f2d0dd",
+   "transcript": "பிளாட்ஃபார்ம் சேஞ்ச் அப்டேட் ட்ரெயின் ஒன் சிக்ஸ் செவன் டூ த்ரீ அனந்தபுரி எக்ஸ்பிரஸ் இப்போ பிளாட்ஃபார்ம் ஏழு இல்ல பிளாட்ஃபார்ம் இரண்டுல வரும் டிபார்ச்சர் நைன்டீன் ஃபிஃப்டிஃபைவ் மாறல் ஐந்து நிமிஷம் தான் நிக்கும்"
+  },
+  {
+   "system": "rules",
+   "pair": "ta-en",
+   "id": "9309/R046",
+   "text": "Platform change update: train one six seven two three ஆனந்தபுரி Express இப்போ platform ஏழு இல்ல, platform இரண்டுல வரும்; departure மாலை ஏழு மணி ஐம்பத்தைந்து நிமிடம் மாறல, ஐந்து நிமிஷம் தான் நிக்கும்.",
+   "wav": "clips/rules__ta-en__9309__R046.wav",
+   "want": null,
+   "sha256": "40655f3fbba2dfef7f4802b9e0df8178d89f68ec221fa8b4a765704e301eb815",
+   "transcript": "பிளாட்ஃபார்ம் சேஞ்ச் அப்டேட் ட்ரெயின் ஒன் சிக்ஸ் செவன் டூ த்ரீ ஆனந்தபுரி எக்ஸ்பிரஸ் இப்போ பிளாட்ஃபார்ம் ஏழு இல்ல பிளாட்ஃபார்ம் இரண்டுல வரும் டிபார்ச்சர் மாலை ஏழு மணி ஐம்பத்தைந்து நிமிடம் மாறல ஐந்து நிமிஷம் தான் நிக்கும்"
+  },
+  {
+   "system": "ours",
+   "pair": "ta-en",
+   "id": "7669/ta-en-029",
+   "text": "வணக்கம், நீங்க apply பண்ண ஏழு லட்சம் ரூபாய் personal loan process ஆயிட்டு இருக்கு. அதுக்கு முன்னாடி உங்க E K Y C ஐ update பண்ணணும்.",
+   "wav": "clips/ours__ta-en__7669__ta-en-029.wav",
+   "want": "5361003afa0d3c3a2e890e7c07f45ff125443ba475847809f4986e7be974c92d",
+   "sha256": "5361003afa0d3c3a2e890e7c07f45ff125443ba475847809f4986e7be974c92d",
+   "transcript": "வணக்கம் நீங்க அப்ளை பண்ண ஏழு லட்சம் ரூபாய் பர்சனல் லோன் ப்ராசஸ் ஆயிட்டுருக்கு அதுக்கு முன்னாடி உங்க ஈகேஒய்சி ஐ அப்டேட் பண்ணனும்"
+  },
+  {
+   "system": "rules",
+   "pair": "ta-en",
+   "id": "7669/ta-en-029",
+   "text": "வணக்கம், நீங்க apply பண்ண ஏழு லட்சம் ரூபாய் personal loan process ஆயிட்டு இருக்கு. அதுக்கு முன்னாடி உங்க e-KYC-ஐ update பண்ணணும்.",
+   "wav": "clips/rules__ta-en__7669__ta-en-029.wav",
+   "want": null,
+   "sha256": "0d0ab517f9abf5a931b6158b7bbe1866b74034b9d307e62696c47fd8c7a84e09",
+   "transcript": "வணக்கம் நீங்க அப்ளை பண்ண ஏழு லட்சம் ரூபாய் பர்சனல் லோன் ப்ராசஸ் ஆயிட்டு இருக்கு அதுக்கு முன்னாடி உங்க ஈ கேஒய்சி ஐ அப்டேட் பண்ணனும்"
+  },
+  {
+   "system": "ours",
+   "pair": "ta-en",
+   "id": "4860/ta_en_049",
+   "text": "Ration card வைஷ்ணவி பேர்ல update ஆயிடுச்சு, பதினைந்தாம் தேதியிலிருந்து ரேஷன் வாங்கலாம்.",
+   "wav": "clips/ours__ta-en__4860__ta_en_049.wav",
+   "want": "b9f73e5ab4b6b063ad6dd882124918dedfcf8b40fdc04a41ae4f02421cf162da",
+   "sha256": "b9f73e5ab4b6b063ad6dd882124918dedfcf8b40fdc04a41ae4f02421cf162da",
+   "transcript": "ரேஷன் கார்ட் வைஷ்ணவி பேர்ல அப்டேட் ஆயிடுச்சு பதினைந்தாம் தேதியிலிருந்து ரேஷன் வாங்கலாம்"
+  },
+  {
+   "system": "rules",
+   "pair": "ta-en",
+   "id": "4860/ta_en_049",
+   "text": "Ration card வைஷ்ணவி பேர்ல update ஆயிடுச்சு, பதினைந்துஆம் தேதியிலிருந்து ரேஷன் வாங்கலாம்.",
+   "wav": "clips/rules__ta-en__4860__ta_en_049.wav",
+   "want": null,
+   "sha256": "c609fdb92364a9fcf093e70a95fa0b9a662eab2b96269332c73646ce697684cb",
+   "transcript": "ரேஷன் கார்ட் வைஷ்ணவி பேர்ல அப்டேட் ஆயிடுச்சு பதினைந்து ஆம் தேதியிலிருந்து ரேஷன் வாங்கலாம்"
+  },
+  {
+   "system": "ours",
+   "pair": "ta-en",
+   "id": "3962/rep_ta_008",
+   "text": "உங்கள் மின்சார விநியோக complaint number one two seven register ஆகிவிட்டது. Update அக்டோபர் முப்பதாம் தேதி இரண்டாயிரத்து இருபத்தாறுக்குள் கிடைக்கும்.",
+   "wav": "clips/ours__ta-en__3962__rep_ta_008.wav",
+   "want": "280c0df88dfa24ff9f2651f8124b529c74c9064c0275ff92b6006121743ffcef",
+   "sha256": "280c0df88dfa24ff9f2651f8124b529c74c9064c0275ff92b6006121743ffcef",
+   "transcript": "உங்கள் மின்சார விநியோக கம்ப்ளைன்ட் நம்பர் ஒன் டூ செவன் ரெஜிஸ்டர் ஆகிவிட்டது அப்டேட் அக்டோபர் முப்பதாம் தேதி இரண்டாயிரத்து இருபத்தாறுக்குள் கிடைக்கும்"
+  },
+  {
+   "system": "rules",
+   "pair": "ta-en",
+   "id": "3962/rep_ta_008",
+   "text": "உங்கள் மின்சார விநியோக complaint number one two seven register ஆகிவிட்டது. Update முப்பதுக்கு இரண்டாயிரத்து இருபத்தாறுக்கு பத்துக்குள் கிடைக்கும்.",
+   "wav": "clips/rules__ta-en__3962__rep_ta_008.wav",
+   "want": null,
+   "sha256": "743f356b5ee33f698d5e17e5bfa7f9e668558957c866748797f0629e36c6db4e",
+   "transcript": "உங்கள் மின்சார விநியோக கம்ப்ளைன்ட் நம்பர் ஒன் டூ செவன் ரெஜிஸ்டர் ஆகிவிட்டது அப்டேட் முப்பதுக்கு இரண்டாயிரத்து இருபத்தாறுக்கு பத்துக்குள் கிடைக்கும்"
+  },
+  {
+   "system": "ours",
+   "pair": "ta-en",
+   "id": "5624/taen-047",
+   "text": "Property tax ஆயிரத்துத் தொள்ளாயிரத்துத் தொண்ணூற்றொன்பது ரூபாய், கடைசி தேதி நவம்பர் இருபத்தொன்றாம் தேதி இரண்டாயிரத்து இருபத்தேழு. நவம்பர் பதினொன்றாம் தேதிக்குள்ள கட்டினா பூஜ்யம் புள்ளி ஏழு ஐந்து சதவீதம் rebate; Financial year twenty twenty five twenty six பாக்கி பதினைந்தாயிரம் ரூபாய்.",
+   "wav": "clips/ours__ta-en__5624__taen-047.wav",
+   "want": "0a3c34ddaf58cebcede55b5a8463d1926aff9095a9bd3a5c8ea8f21b3b04a80f",
+   "sha256": "0a3c34ddaf58cebcede55b5a8463d1926aff9095a9bd3a5c8ea8f21b3b04a80f",
+   "transcript": "ப்ராப்பர்ட்டி டேக்ஸ் ஆயிரத்து தொள்ளாயிரத்து தொண்ணூற்றொன்பது ரூபாய் கடைசி தேதி நவம்பர் இருபத்தொன்றாம் தேதி இரண்டாயிரத்து இருபத்தேழு நவம்பர் பதினொன்றாம் தேதிக்குள்ள கட்டினா பூஜ்ஜியம் புள்ளி ஏழு ஐந்து சதவீதம் ரீபேட் ஃபைனான்ஷியல் இயர் ட்வென்டி ட்வென்டி ஃபைவ் ட்வென்டி சிக்ஸ் பாக்கி பதினைந்தாயிரம் ரூபாய்"
+  },
+  {
+   "system": "rules",
+   "pair": "ta-en",
+   "id": "5624/taen-047",
+   "text": "Property tax ஆயிரத்துத் தொள்ளாயிரத்துத் தொண்ணூற்றொன்பது ரூபாய், கடைசி தேதி நவம்பர் இருபத்தொன்றாம் தேதி இரண்டாயிரத்து இருபத்தேழு. நவம்பர் பதினொன்றாம் தேதிக்குள்ள கட்டினா பூஜ்யம் புள்ளி ஏழு ஐந்து சதவீதம் rebate; F Y இரண்டாயிரத்து இருபத்தைந்து இருபத்தாறு பாக்கி பதினைந்தாயிரம் ரூபாய்.",
+   "wav": "clips/rules__ta-en__5624__taen-047.wav",
+   "want": null,
+   "sha256": "2bf851a2f0cf82808a826420fcdcdd536146a7390ce16e7c6cde4293eb18a21b",
+   "transcript": "ப்ராப்பர்ட்டி டேக்ஸ் ஆயிரத்து தொள்ளாயிரத்து தொண்ணூற்றொன்பது ரூபாய் கடைசி தேதி நவம்பர் இருபத்தொன்றாம் தேதி இரண்டாயிரத்து இருபத்தேழு நவம்பர் பதினொன்றாம் தேதிக்குள்ள கட்டினா பூஜ்ஜியம் புள்ளி ஏழு ஐந்து சதவீதம் ரீபெய்ட் எஃப்ஒய் இரண்டாயிரத்து இருபத்தைந்து இருபத்தாறு பாக்கி பதினைந்தாயிரம் ரூபாய்"
+  },
+  {
+   "system": "ours",
+   "pair": "ta-en",
+   "id": "4860/ta_en_012",
+   "text": "உங்க card ல ninety nine rupees fifty paise auto-debit ஆயிருக்கு, அது subscription charge தான், fraud இல்ல.",
+   "wav": "clips/ours__ta-en__4860__ta_en_012.wav",
+   "want": "0abe691a3a8c69702607d0f445527a756b76a6633aaaef94b460def3d3dc15fc",
+   "sha256": "0abe691a3a8c69702607d0f445527a756b76a6633aaaef94b460def3d3dc15fc",
+   "transcript": "உங்க கார்ட்ல நைன்டி நைன் ருபீஸ் ஃபிஃப்டி பேஸ் ஆட்டோ டெபிட் ஆயிருக்கு அது சப்ஸ்கிரிப்ஷன் சார்ஜ் தான் ஃப்ராடு இல்ல"
+  },
+  {
+   "system": "rules",
+   "pair": "ta-en",
+   "id": "4860/ta_en_012",
+   "text": "உங்க card ல தொண்ணூற்றொன்பது ரூபாய் ஐம்பது பைசா auto-debit ஆயிருக்கு, அது subscription charge தான், fraud இல்ல.",
+   "wav": "clips/rules__ta-en__4860__ta_en_012.wav",
+   "want": null,
+   "sha256": "87dbb1362d4457a75f6433578fab88883ddcc148536bb5c79804ea7dbb99d848",
+   "transcript": "உங்க கார்ட்ல தொண்ணூற்றொன்பது ரூபாய் ஐம்பது பைசா ஆட்டோ டெபிட் ஆயிருக்கு அது சப்ஸ்கிரிப்ஷன் சார்ஜ் தான் ஃப்ராட் இல்ல"
+  },
+  {
+   "system": "ours",
+   "pair": "ta-en",
+   "id": "4860/ta_en_003",
+   "text": "உங்க E M I பதினெட்டாயிரத்து எழுநூற்று ஐம்பது ரூபாய், due date மாசம் ஐந்தாம் தேதி, அதுக்குள்ள balance maintain பண்ணுங்க.",
+   "wav": "clips/ours__ta-en__4860__ta_en_003.wav",
+   "want": "30fe2c9d04847b6b51c6afa80b74665e898045084fffaefffcf1d713c9cb3763",
+   "sha256": "30fe2c9d04847b6b51c6afa80b74665e898045084fffaefffcf1d713c9cb3763",
+   "transcript": "உங்க ஈஎம்ஐ பதினெட்டாயிரத்தி எழுநூற்று ஐம்பது ரூபாய் டு டேட் மாசம் ஐந்தாம் தேதி அதுக்குள்ள பேலன்ஸ் மெயின்டெயின் பண்ணுங்க"
+  },
+  {
+   "system": "rules",
+   "pair": "ta-en",
+   "id": "4860/ta_en_003",
+   "text": "உங்க E M I eighteen thousand seven hundred fifty rupees, due date மாசம் ஐந்துஆம் தேதி, அதுக்குள்ள balance maintain பண்ணுங்க.",
+   "wav": "clips/rules__ta-en__4860__ta_en_003.wav",
+   "want": null,
+   "sha256": "c97b59d090cba79fcb5d9c3302434416354332a0cea03771bb03da0f5ea19669",
+   "transcript": "உங்க இ எம் ஐ எய்ட்டீன் தௌசண்ட் செவன் ஹன்ட்ரட் ஃபிஃப்டி ருபீஸ் டியூ டேட் மாசம் ஐந்தாம் தேதி அதுக்குள்ள பேலன்ஸ் மெயின்டெயின் பண்ணுங்க"
+  },
+  {
+   "system": "ours",
+   "pair": "ta-en",
+   "id": "7114/P3-T012",
+   "text": "உங்கள் insurance premium estimate ஒன்றரை லட்சம் ரூபாய் என்று portal ல் save ஆகிவிட்டது.",
+   "wav": "clips/ours__ta-en__7114__P3-T012.wav",
+   "want": "a05c19149a240e34f2eb60d0c9eeee61f9da405dfbd364379f6eba3a7b7973c6",
+   "sha256": "a05c19149a240e34f2eb60d0c9eeee61f9da405dfbd364379f6eba3a7b7973c6",
+   "transcript": "உங்கள் இன்ஷுரன்ஸ் பிரீமியம் எஸ்டிமேட் ஒன்றரை லட்சம் ரூபாய் என்று போர்ட்டல்ல சேவ் ஆகிவிட்டது"
+  },
+  {
+   "system": "rules",
+   "pair": "ta-en",
+   "id": "7114/P3-T012",
+   "text": "உங்கள் insurance premium estimate one point five lakh rupees என்று portal ல் save ஆகிவிட்டது.",
+   "wav": "clips/rules__ta-en__7114__P3-T012.wav",
+   "want": null,
+   "sha256": "d4464530b256fab545fe7fa8564f1da8928db6f62e1129545d652fe88e8c3e2b",
+   "transcript": "உங்கள் இன்ஷுரன்ஸ் பிரீமியம் எஸ்டிமேட் ஒன் பாயிண்ட் ஃபைவ் லேக் ருபீஸ் என்று போர்ட்டலில் சேவ் ஆகிவிட்டது"
+  }
+ ],
+ "failed": {}
+}

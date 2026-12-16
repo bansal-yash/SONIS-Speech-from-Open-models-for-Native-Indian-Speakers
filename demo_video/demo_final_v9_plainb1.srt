@@ -1,0 +1,257 @@
+1
+00:00:00,237 --> 00:00:03,463
+Imagine you have just 9 seconds
+of someone speaking Hindi.
+
+2
+00:00:03,503 --> 00:00:06,543
+Can you make that exact voice
+speak Bhojpuri like a native,
+
+3
+00:00:06,583 --> 00:00:10,748
+and read messy, bilingual phone replies
+without ever messing up a number?
+
+4
+00:00:11,205 --> 00:00:14,329
+Before a model can speak Bhojpuri,
+it needs training data.
+
+5
+00:00:14,369 --> 00:00:19,087
+Vaani has nearly 500 hours of Bhojpuri
+audio, but 95% is untranscribed.
+
+6
+00:00:19,127 --> 00:00:22,082
+The baseline recipe only cleans
+the human-transcribed clips,
+
+7
+00:00:22,122 --> 00:00:23,807
+leaving just 24 hours.
+
+8
+00:00:24,028 --> 00:00:26,288
+Our Part 1 pipeline
+unlocks the whole pool.
+
+9
+00:00:26,328 --> 00:00:29,418
+A language filter strips
+71 hours of Hindi bleed-through.
+
+10
+00:00:29,458 --> 00:00:31,017
+A speech gate drops dead air.
+
+11
+00:00:31,057 --> 00:00:35,428
+Automatic speech recognition with a trained
+ByT5 corrector cleans the transcripts,
+
+12
+00:00:35,468 --> 00:00:38,158
+and a lexicon restores English
+loanwords to Latin script,
+
+13
+00:00:38,198 --> 00:00:41,801
+giving us 374 hours, 15 times more data.
+
+14
+00:00:42,017 --> 00:00:44,838
+That cuts severe Bhojpuri
+breakdown clips nearly fourfold,
+
+15
+00:00:44,878 --> 00:00:47,465
+and gives us a rich native
+speaker bank for Part 2.
+
+16
+00:00:48,261 --> 00:00:50,671
+In Part 2, we want one
+short clip to speak Hindi,
+
+17
+00:00:50,711 --> 00:00:53,371
+Tamil, English and Bhojpuri
+in that same person's voice.
+
+18
+00:00:53,411 --> 00:00:57,098
+The baseline, zero-shot OmniVoice,
+clones the enrollment directly,
+
+19
+00:00:57,138 --> 00:01:00,705
+keeping the voice but carrying over
+the source accent and room noise.
+
+20
+00:01:00,962 --> 00:01:04,138
+So we cascade. We denoise the clip,
+pick the nearest native donor,
+
+21
+00:01:04,178 --> 00:01:06,592
+convert their speech into our
+speaker's voice with Seed-VC,
+
+22
+00:01:06,632 --> 00:01:09,573
+and feed both halves to
+our LoRA-adapted OmniVoice.
+
+23
+00:01:09,613 --> 00:01:14,508
+Character errors drop across languages,
+from 22.4 to 19.9% in Bhojpuri,
+
+24
+00:01:14,548 --> 00:01:18,214
+and 11.7 to 9.3% in Hindi.
+
+25
+00:01:18,484 --> 00:01:21,300
+Here is our speaker's
+9-second Hindi recording.
+
+26
+00:01:30,898 --> 00:01:33,628
+Now the same voice reading
+a Bhojpuri flood warning.
+
+27
+00:01:33,762 --> 00:01:34,898
+Baseline first.
+
+28
+00:01:43,334 --> 00:01:44,753
+And now ours.
+
+29
+00:01:55,244 --> 00:01:57,795
+Now that the voice can
+speak 4 languages cleanly,
+
+30
+00:01:57,835 --> 00:02:01,153
+what happens when it has to read
+a live, code-mixed agent reply?
+
+31
+00:02:01,573 --> 00:02:05,480
+The Part 3 baseline asks a
+24-billion-parameter language model,
+
+32
+00:02:05,520 --> 00:02:08,657
+Sarvam-M, to rewrite the
+whole reply as spoken words.
+
+33
+00:02:08,697 --> 00:02:11,107
+The caller waits two and a
+half seconds of dead air,
+
+34
+00:02:11,147 --> 00:02:14,208
+and because a language model
+generates text token by token,
+
+35
+00:02:14,248 --> 00:02:16,267
+it still silently drops digits.
+
+36
+00:02:16,484 --> 00:02:19,089
+Instead, we separate
+context from arithmetic.
+
+37
+00:02:19,129 --> 00:02:23,075
+A lightweight MuRIL tagger marks each word's
+language and span type without writing
+
+38
+00:02:23,115 --> 00:02:26,276
+a single digit. Deterministic
+rules expand every number and code,
+
+39
+00:02:26,316 --> 00:02:29,235
+with a grammar-locked
+fallback only if no rule fits.
+
+40
+00:02:29,275 --> 00:02:30,505
+20 milliseconds.
+
+41
+00:02:30,674 --> 00:02:32,741
+Listen to a real
+Hindi-English prescription.
+
+42
+00:02:32,781 --> 00:02:33,982
+Watch the fever temperature.
+
+43
+00:02:34,022 --> 00:02:35,435
+Sarvam-M first.
+
+44
+00:02:49,590 --> 00:02:51,451
+Now our frontend, same voice.
+
+45
+00:03:04,270 --> 00:03:06,805
+Now a Tamil bank alert with
+a 12-digit account number.
+
+46
+00:03:06,845 --> 00:03:08,251
+Sarvam-M first.
+
+47
+00:03:17,975 --> 00:03:19,594
+Now ours, chunked in groups of 4.
+
+48
+00:03:29,367 --> 00:03:30,520
+We rarely fail,
+
+49
+00:03:30,706 --> 00:03:31,959
+but here is one case.
+
+50
+00:03:31,999 --> 00:03:35,492
+4 foot 10 is read as "4 and 10",
+so the feet and inches are lost.
+
+51
+00:03:38,697 --> 00:03:44,111
+Across 500 test replies, we score
+93% versus 66.8% for Sarvam-M,
+
+52
+00:03:44,151 --> 00:03:47,036
+and 90.8% on hand-written replies.
+
+53
+00:03:47,987 --> 00:03:49,567
+Oh, and one fun fact:
+
+54
+00:03:49,607 --> 00:03:53,044
+this entire narration was generated
+using our voice cloning system,
+
+55
+00:03:53,084 --> 00:03:55,698
+from a 20-second clip of
+the original narrator.

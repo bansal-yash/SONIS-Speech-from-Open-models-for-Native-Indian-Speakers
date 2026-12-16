@@ -1,0 +1,168 @@
+n,kind,item,ours,baseline,note
+1,amount,"₹10,000",1,1,
+1,number,1 (air mile),1,1,ours: the word mile is written मिले (Hindi 'mile' = received)
+2,name,Priya,1,1,
+2,id,SRN102938,1,1,
+2,time,4:00 PM,1,0,baseline: चार बजे drops PM
+3,amount,"₹3,00,000",1,1,
+3,date,15/08/2027,1,1,
+4,id,0000000009 (PIN),1,0,baseline: eight zeros instead of nine
+4,amount,"₹9,09,090.09",1,1,
+4,id,XFER-09A/0009,1,0,baseline: XFER said as a word (एक्सफर); ours drops the - and / separators
+5,name,Jahanvi Jangir,1,1,baseline spells जहनवी जंगीर (sound close)
+5,id,FY 2025-26,1,1,
+5,amount,"₹2,04,899",1,1,
+5,date,20th Apr,1,1,
+5,number,5%,1,1,
+6,amount,₹499,1,1,
+6,name,Rohit Malhotra,1,1,
+6,id,1930 (helpline),1,0,baseline: उन्नीस सौ तीस (as a year)
+6,id,6049 (card ending),1,1,
+7,id,customer.care@airtel.in,1,1,
+8,amount,"Rs. 3,450",1,1,
+8,date,05-12-2027,1,1,
+8,date,9th Oct,1,1,
+8,id,karthik.nair80@okaxis,1,0,baseline: करतिक नायर एट्टी ऑट (dot and okaxis lost)
+8,time,00:05,1,0,baseline: शून्य शून्य पाँच
+9,name,Ankur,1,1,
+9,amount,₹8⅓ lakh,0,0,ours: आठ रुपये एक तिहाई लाख (rupees inside the number); baseline: आठ तिहाई लाख (eight thirds)
+9,number,1:3,1,1,ours एक अनुपात तीन; baseline वन इज टू थ्री
+10,date,30 November,1,1,
+10,id,110024 (pin code),1,0,baseline: एक लाख दस हज़ार चौबीस (as an amount)
+10,id,H.No. 2/14,1,1,
+11,name,Padmini Krishnamurthy,1,1,
+11,id,5063 (card ending),1,1,
+11,amount,"₹1,23,456.78",1,0,baseline: ... रुपये पॉइंट सात आठ (point after the currency word)
+11,amount,"₹6,173",1,1,
+11,date,18/12/2026,1,1,
+11,amount,₹750,1,1,
+12,id,B7K9W2 (PNR),1,1,ours: 'Main gate' written मैं gate (Hindi 'I')
+13,id,LAB-A804,1,1,
+14,name,Raghavendra Rao,1,1,
+14,number,2 hafte,1,1,
+14,amount,"₹6,800",1,1,
+14,amount,"₹1,500",1,1,
+14,id,Z7384915 (passport),1,1,
+14,date,20/12/2026,1,0,baseline: ट्वेंटी दिर्द बारो ट्वेंटी सिक्स (garbled)
+15,date,17.03.2026,1,0,baseline: सत्रह दशमलव शून्य तीन ...
+15,number,7-12 hafte,1,1,
+15,id,400062 (pincode),1,0,baseline: one zero missing
+15,id,1800 102 7588,1,0,baseline: inserts at the rate after 'one eight'
+15,time,10–6 baje,1,1,
+16,name,Venkatesh,1,1,
+16,id,982374610592 (UTR),1,1,
+16,id,RAJ4102,1,1,
+17,amount,₹6.022 crore,1,1,
+17,amount,₹6 crore 22 lakh,1,0,baseline drops the currency word
+17,id,EXP-6022/09,1,1,
+18,amount,₹200.75,1,1,baseline: दो सौ दशमलव पचहत्तर रुपये
+18,date,3 November,1,1,
+19,name,Pushpalata Deshpande,1,1,
+19,date,12/12 se 19/12,1,1,ours: बारह से उन्नीस दिसंबर
+19,amount,"₹3,47,800",1,1,
+19,amount,"₹45,000",1,1,
+20,id,MH 15 DK 4072,1,1,
+20,time,10 baje,1,1,
+21,amount,₹3.75 lakh,1,1,ours: तीन लाख पचहत्तर हज़ार रुपये
+21,date,15/02/2027,1,1,
+21,number,6.8%,1,1,
+22,date,03-Nov-26,1,0,baseline: तीरतीस नवंबर छब्बीस
+22,time,1.45 baje,1,1,ours पौने दो बजे; baseline एक पैंतालीस बजे
+22,id,2890439965 (ARN),1,0,baseline: one nine missing
+22,number,"4'10"" (height)",0,1,ours: चार और दस (feet and inches lost)
+22,name,Tamizhselvi,1,0,baseline: तमिऴशेली
+22,number,7–8 minute,1,1,
+23,amount,"₹3,220.50",1,1,
+23,date,26-10-26,1,1,
+23,id,998877665544 (UPI ref),1,1,
+23,id,BESC/AP/0099,1,1,
+23,date,26/11,1,1,
+24,amount,₹2.5 lakh,1,1,
+24,time,4:30 PM,1,1,
+25,name,Karthik,1,1,
+25,id,DL192837,1,1,
+25,amount,₹450,1,1,
+25,date,25/11/2026,1,1,
+26,name,Meera,1,0,baseline: மீरा (Tamil and Devanagari letters in one word)
+26,id,TXN847561,1,1,
+26,date,02/12/2026,1,0,baseline: பன்னிரண்டு பூஜ்ஜியம் இரண்டு ...
+26,time,7:30 PM,1,1,
+27,date,14/03,1,1,
+27,time,9:30,1,1,
+27,id,TN/0412,1,1,
+28,id,DL 4471 0928 3365,1,1,
+28,time,2:40,1,1,
+28,name,Thirunavukkarasu,1,1,baseline: திருநாவுக்கராசு (long a; sound close)
+28,number,48 மணி,1,1,
+29,name,Rajesh,1,1,
+29,id,TOKEN847291,1,1,baseline says TOKEN as the word
+29,date,12/11/2026,1,1,
+30,amount,"₹1,999/-",1,0,baseline: Hindi (उन्नीस सौ निन्यानवे रुपये) and reads the slash
+30,number,5–6 sessions,1,0,baseline: Hindi
+30,date,06/12,1,0,baseline: छह दसमांश एक दो
+30,time,4.40,1,0,baseline: चार दसमांश चालीस
+30,number,"5'2"" (height)",0,1,ours: five two (feet and inches lost)
+31,name,Seerkazhi,1,1,
+31,number,1¾ மணி நேரம்,0,0,ours: ஒன்று நான்கில் மூன்று (not ஒன்றே முக்கால்); baseline: ஒன் ஆன் தி ஃபோர்
+31,time,1:45,1,0,baseline: ஒன் ஃபோர் ஃபைவ் மணி
+32,time,9:20,1,0,baseline: Hindi
+32,number,"seat 22, 23",1,0,baseline: Hindi
+32,amount,"₹1,180",1,0,baseline: Hindi
+33,amount,"₹7,07,707.07",1,0,baseline: Hindi
+33,time,07:07 PM,1,0,baseline: Hindi
+33,id,RTGS/0707/000707,1,0,baseline: Hindi digits
+33,id,BEN-0077,1,0,baseline: Hindi digits
+34,amount,₹0.99,1,0,baseline: பூஜ்ஜியம் புள்ளி ஒன்பது ஒன்பது (no currency word)
+34,id,PA/0099/INR,1,1,
+34,time,00:00:09.900,0,1,ours: zero zero colon zero zero colon nine point nine (reads the colons and drops digits); baseline reads every character
+35,name,Kuttralam,1,0,ours குற்றளம் (close); baseline குட்டிரலம்
+35,number,40 km/h,1,1,
+35,id,TN72A0008,1,0,baseline: two zeros instead of three
+36,name,Yazhini,1,0,baseline: याज़िनी
+36,amount,"₹7,099.50",1,0,baseline: Hindi
+36,id,QP7A/026491,1,1,
+37,number,22 carat,1,1,
+37,amount,"₹58,960",1,1,
+37,amount,₹320,1,1,
+37,number,2.5 பவுன்,1,0,baseline: பவுண்ட் (pound instead of sovereign)
+37,amount,"₹1,62,140",1,1,
+38,time,4:30 PM,1,0,baseline: Hindi
+39,name,Manivannan,1,1,
+39,amount,"₹1,00,009.09",1,0,baseline: एक लाख नौ हज़ार नौ रुपये (wrong value; Hindi)
+39,date,09/10/2027,1,0,baseline: Hindi
+40,name,Meenakshi Sundaram,1,1,
+40,id,BKXPS2913L (PAN),1,1,
+40,id,4731 8265 9014 (Aadhaar),1,1,
+40,id,AY 2026-27,1,0,baseline: டூ பி டூ சிக்ஸ் டு செவன்
+40,amount,"₹18,342",1,1,
+40,date,31/12/2026,1,0,baseline: முப்பத்தி ஒன்று பனிரெண்டு டூ பி டூ சிக்ஸ்
+41,name,Arivu,1,1,
+41,number,20 kg,1,1,
+41,number,2 kg,1,1,
+41,id,01-G-0412789,1,0,baseline: G lost (ஹபன்)
+41,date,25-ஆம் தேதி,1,1,
+42,date,27/03/2026,1,0,baseline: Tamil and Devanagari letters inside words
+42,time,மாலை 4.30,1,1,
+42,id,support@telecare.in,1,1,
+42,name,Kuzhanthaivel,1,1,
+43,id,16723 (train),1,1,
+43,name,Ananthapuri Express,1,0,baseline: Malayalam letters inside a Devanagari word
+43,number,platform 7,1,0,baseline: सेவன் (mixed letters)
+43,number,platform 2,1,1,
+43,time,19:55,1,0,baseline: mixed letters
+43,number,5 நிமிஷம்,1,0,baseline: फाइव் (mixed letters)
+44,amount,7 லட்சம்,1,1,
+45,name,Vaishnavi,1,1,
+45,date,15-ஆம் தேதி,1,1,
+46,id,127 (complaint no.),1,1,
+46,date,30/10/2026,1,0,baseline: மத்திtiyum பத்து ... (garbled)
+47,amount,"₹1,999/-",1,0,baseline: Hindi
+47,date,21.11.2027,1,0,baseline: इक्कीस दसम्बर (wrong month; Hindi)
+47,date,11/11,1,0,baseline: ग्यारह दसम्बर (wrong month)
+47,number,0.75%,1,1,
+47,id,FY 2025-26,1,0,baseline: Hindi numbers
+47,amount,₹15K,1,0,baseline: Hindi
+48,amount,₹99.50,1,0,baseline: நைன்டி நைன் பாயிண்ட் ஃபைவ் ஜீரோ (no currency word)
+49,amount,"₹18,750",1,1,
+49,date,5-ஆம் தேதி,1,1,
+50,amount,₹1.5 lakh,1,1,

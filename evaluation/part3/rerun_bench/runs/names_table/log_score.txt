@@ -1,0 +1,1 @@
+15:53:39 score: 495 span rows, 150 reply rows -> names_table/REPORT.md

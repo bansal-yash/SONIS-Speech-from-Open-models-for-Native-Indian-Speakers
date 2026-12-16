@@ -1,0 +1,76 @@
+source,item_id,lang,path,missing,hyp,cer,sim,dur
+real,1960/t01_english_s2,en,answers/references/1960_t01_english_s2.wav,0,I didn't have breakfast this morning because I was running late. Now I am feeling very hungry.,0.0224719101123595,0.9627026319503784,5.899931972789116
+real,1960/t01_english_s9,en,answers/references/1960_t01_english_s9.wav,0,I am going to meet an old friend tomorrow. We haven't seen each other in a long time so we have a lot to talk about.,0.018018018018018,0.9653008580207824,7.259954648526077
+real,1960/t01_tamil_s5,ta,answers/references/1960_t01_tamil_s5.wav,0,இன்று வாணிலை மிகமும் அர்மையாக இருக்கிறது. காலையிலிருந்து குளிருந்த காற்று வீசிக்கிறது. வானத்தில் மேகங்கள் காணப்படிகின்றன.,0.0847457627118644,0.961276650428772,8.719931972789116
+real,1960/t02_tamil_s13,ta,answers/references/1960_t02_tamil_s13.wav,0,"என் கைப் பேசியன் மின்கலம் தீரப் போகிறது, உன்னிடம் மின்னேற்றி இருக்கிறதாம்.",0.072463768115942,0.9771475791931152,6.699954648526077
+real,1960/t03_english_s12,en,answers/references/1960_t03_english_s12.wav,0,I've been waiting for you a long time. Why haven't you arrived yet?,0.0597014925373134,0.9027368426322936,5.0199546485260775
+real,1960/t03_hindi_s11,hi,answers/references/1960_t03_hindi_s11.wav,0,मुझे बहुत भूख लगी है। सुबह से मैंने कुछ भी नहीं खाया है।,0.0,0.8994724750518799,5.619931972789115
+real,2152/sent_01,ta,answers/references/2152_sent_01.wav,0,பழக்கடையில் பசுதப்பலம் கேட்ட பஜ்ணிக்கி பலுக்காத பலத்தை பசுதப்பலம் என்று கொடுத்தார்கள்.,0.2441860465116279,0.9700796604156494,6.7626875
+real,2152/sent_48,hi,answers/references/2152_sent_48.wav,0,दर्जी ने फिरोजी कुर्ते की सिल्वटे सवार कर उसकी डीली सिलाई फिर से ठीक है।,0.1351351351351351,0.9638547897338868,9.0026875
+real,2152/sent_53,ta,answers/references/2152_sent_53.wav,0,பள்ளிக்குச் செல்லும் பிள்ளைகளுக்காக வல்லி பல்லமான பாதையை தவித்து வேறொரு வழியைத் தென்றெடுத்தாள்.,0.13,0.9702197909355164,8.2346875
+real,2152/sent_56,ta,answers/references/2152_sent_56.wav,0,"அண்ணன் என்னையில் பொறித்த பணியாரங்களை எண்ணிக் கொண்டிருந்த தங்கை, எண்ணிகையை மறந்து மீண்டும் என்ன தொடங்கினாள்.",0.1018518518518518,0.964695692062378,9.3226875
+real,2259/spk02_en_003,en,answers/references/2259_spk02_en_003.wav,0,Measure 1 cup of white flour before adding the dry lavender flower petals.,0.0779220779220779,0.9470142722129822,5.546666666666667
+real,2259/spk02_en_006,en,answers/references/2259_spk02_en_006.wav,0,Can you see the sea that is calm and blue?,0.0,0.9140334725379944,3.306666666666666
+real,2259/spk03_ta_005,ta,answers/references/2259_spk03_ta_005.wav,0,"ஆமாம் மேம் பாங்க உடா இமைல் அடிரேஸ் exampleattheratebank.com, அப்புறோ வெப்சைட்டே www.examplebank.com தான்",0.2808988764044944,0.963420033454895,11.349333333333334
+real,2259/spk03_ta_008,ta,answers/references/2259_spk03_ta_008.wav,0,இந்த பிரச்சனையா இல்லே நா இங்க ரூம்ப பத்துக்காப்ப இருக்கே,0.2542372881355932,0.963070809841156,7.168
+real,3089/A_ta_06,ta,answers/references/3089_A_ta_06.wav,0,நான் கேமராவை பயன்படுத்தும் போதெல்லாம் என் கைபேசியின் பேட்டிரி மிக விரைவாக தீர்ந்து விடுகிறது. அதனால் சார்ஜரை எப்போதும் எடுத்து செல்வேன்.,0.0075187969924812,0.9866290092468262,14.314666666666668
+real,3089/B_hi_06,hi,answers/references/3089_B_hi_06.wav,0,आज काना बहुत स्वाधिष्ट बनाया है अगर दाल बच्ची हो तो मुझे तोड़ी और दे दो,0.072463768115942,0.9683061838150024,6.549333333333333
+real,3089/C_hi_09,hi,answers/references/3089_C_hi_09.wav,0,यात्रा के दोरन कृपया अपना सामन ध्यान से रखे और टिकेट सांज होने तक संबाल कर रखे।,0.1234567901234567,0.958601713180542,9.536
+real,3962/spk1_en_10,en,answers/references/3962_spk1_en_10.wav,0,The invoice read total due Rs. 1250 including GST payable by 36.,0.0806451612903225,0.938191533088684,13.824
+real,3962/spk1_ta_3,ta,answers/references/3962_spk1_ta_3.wav,0,நூலகத்திலிருந்து எடுத்த புத்தகத்தை படித்து முடித்பதற்குள் அதற்கான கடைசி தேதியும் நெருங்கி விட்டது என்பதை அவள் கவனிக்க வில்லை.,0.0555555555555555,0.9429444074630736,15.624
+real,3962/spk1_ta_7,ta,answers/references/3962_spk1_ta_7.wav,0,பேருந்து வருவதற்குள் கடைக்குச் சென்று தேவையான புருட்களை வாங்கி விடலாம் என்று நினைத்தோம். ஆனால் எதிர்பாராத விதமாக மழை பேய தொடங்கியது.,0.0526315789473684,0.9452575445175172,14.496
+real,3962/spk1_ta_8,ta,answers/references/3962_spk1_ta_8.wav,0,ரயில் நிலையத்தில் அறிவிக்கப்பட்ட நேரத்தை நம்பி வந்த பயனிகள் ரயில் தாமதமாக வருவதை கேட்டு ஒருவருக்கு ஒருவர் பேசிக் கொண்டிருந்தார்கள்.,0.0542635658914728,0.9520595073699952,13.176
+real,3962/spk1_ta_9,ta,answers/references/3962_spk1_ta_9.wav,0,என்னுடைய தேர்வு 18.11.2026 என்று காலை 9.30 மணிக்கு தொடங்கி மதியம் 12.30 மணிக்கு முடிவடைகிறது.,0.1222222222222222,0.9425482749938964,12.456
+real,3962/spk2_hi_2,hi,answers/references/3962_spk2_hi_2.wav,0,दुकान ने 2 प्लस 3 बराबर 5 की विशेश पेशकेश रगी है लेकिन एक सामान की कीमत 249 रुटे है,0.2535211267605634,0.9675297737121582,14.58
+real,3962/spk2_ta_6,ta,answers/references/3962_spk2_ta_6.wav,0,தத்தீத்து தத்தீச்சென்ற தத்தான் திடீர்த்துன் தால்வன தண்ணீர் தோத்துயின் விலும்பில் வந்து அமர்ந்தது.,0.2291666666666666,0.9608035683631896,14.52
+real,3962/spk2_ta_7,ta,answers/references/3962_spk2_ta_7.wav,0,அலவான அலவில் அலகான அலகை அரங்களை அமைத்ததால் அந்த அரை இன்னும் அலகாகதா தெரியும்.,0.1466666666666666,0.9467419981956482,13.86
+real,3962/spk3_en_10,en,answers/references/3962_spk3_en_10.wav,0,"The vegetable vendor insisted the tomatoes were fresher than yesterday's, which was clearly untrue.",0.0,0.97943514585495,6.805375
+real,3962/spk3_en_3,en,answers/references/3962_spk3_en_3.wav,0,"Kaleidoscopic lighting, rhythmic drumming, and an unexpectedly quiet crowd made the festival's opening ceremony memorable.",0.0,0.9687771797180176,7.68
+real,3962/spk3_hi_1,hi,answers/references/3962_spk3_hi_1.wav,0,द्यान से सुनो उसने कहा था पत्ता पता नहीं दोनों शब्दों का अर्थ अलग है,0.0147058823529411,0.9470143914222716,6.431927437641724
+real,3962/spk3_hi_9,hi,answers/references/3962_spk3_hi_9.wav,0,"मा ने गबरा कर पूछा, यदि बाहर का तापमन 45 दिगरी सल्चेस हो और पानी केवल 10 दिगरी सल्चेस पर हो, तो क्या करना चाहिए?",0.3409090909090909,0.9773077368736268,10.072267573696143
+real,4860/SP1_EN7,en,answers/references/4860_SP1_EN7.wav,0,Please submit the completed application form along with the required support documents.,0.0,0.9535666108131408,5.118625
+real,4860/SP2_HI1,hi,answers/references/4860_SP2_HI1.wav,0,मैच शुरू होने से पहले मैदान पहुंचाएं वरना अच्छी जगए नहीं मिलेगी,0.0769230769230769,0.979195475578308,5.198625
+real,4860/SP2_HI10,hi,answers/references/4860_SP2_HI10.wav,0,सार्वजनिक उद्धान में प्रवेश केवल निर्दारित समय के दोरान ही अनुमत है।,0.044776119402985,0.9647648334503174,5.758625
+real,4860/SP2_HI4,hi,answers/references/4860_SP2_HI4.wav,0,मेरी बस दस मिनिट देर से आई इसलिए पहली कक्षा चूट गई।,0.0408163265306122,0.9787821769714355,4.638625
+real,5624/spk_en_ta_06,ta,answers/references/5624_spk_en_ta_06.wav,0,நேற்றிரவு வீட்டில் வைப்ஐ சரியாக வேலை செய்யாததால் மகன் பக்கத்து வீட்டின் பாஸ்வடை கேட்டு வாங்கி விடியும் வரை படம் பார்த்துக்கொண்டு இருந்தான்.,0.0780141843971631,0.977500319480896,9.624
+real,5624/spk_en_ta_09,ta,answers/references/5624_spk_en_ta_09.wav,0,அலுவகத்தில் நேற்று கூட்டம் நீண்ட நேரம் நடந்ததால் உளியர்கள் மாலை தாமதமாகத்தான் வீடு திருமினார்கள்.,0.0505050505050505,0.974674105644226,8.016
+real,5624/spk_ta_en_04,en,answers/references/5624_spk_ta_en_04.wav,0,The Vathal Kuzhambu we read about online took the whole afternoon to prepare.,0.0,0.8336920738220215,6.264
+real,5624/spk_ta_hi_10,hi,answers/references/5624_spk_ta_hi_10.wav,0,गरीब जमीनदार ने खाली खजाने का राज छिपा कर खुशी खुशी फकीर को जेवर दे दिये।,0.2,0.945285975933075,12.096
+real,5709/en3_6,en,answers/references/5709_en3_6.wav,0,The pharmacy is open on Sundays but the pharmacist usually leaves before sunset. So come in the afternoon.,0.0,0.9552963972091676,6.67625
+real,5709/hi2_7,hi,answers/references/5709_hi2_7.wav,0,मौसम विबाग ने चेतावनी दी है कि अगले सब्ता पहारी इलाकों में बारी हिम्पत की संबावना है।,0.1149425287356321,0.9455195069313048,10.094
+real,5709/hi3_3,hi,answers/references/5709_hi3_3.wav,0,उसने अपनी गलती मानी और भविश्य में हमेशा साफधान रहने का पक्का वादा सबके सामने किया,0.0365853658536585,0.9670932292938232,6.125
+real,5709/ta1_7,ta,answers/references/5709_ta1_7.wav,0,குமரிகண்டம் என்ற பெரிய நிலப்பற்பு கடலுக்குள் மூல்கி விட்டது என்று பலங்காதகில் சொல்லுகின்றன,0.146067415730337,0.8801473379135132,8.07275
+real,6522/spk1_ref_hi_04,hi,answers/references/6522_spk1_ref_hi_04.wav,0,मिश्रन का अनुपात धाई के अनुपात में एक रखने के बाद सवा ग्यारा बजे मशीन में आधा लीटर घोल मिलाया गया।,0.2705882352941176,0.9528833627700806,11.008
+real,6522/spk1_ref_ta_04,ta,answers/references/6522_spk1_ref_ta_04.wav,0,"நீ நேற்ற இறவு பத்தை முக்காலுக்கு தான் வீட்டுக்கு வந்தாயா, இல்லை பதினுண்ணைகாலுக்கா?",0.4603174603174603,0.9732500314712524,9.045333333333334
+real,6522/spk1_ref_ta_06,ta,answers/references/6522_spk1_ref_ta_06.wav,0,"மீன் கட்டணம் 3,407 ரூபாய் 50 பைசாய் அதில் 12.5 சதவீதம் வரிக் சேர்த்து மொத்தம் 3,833 ரூபாய் 41 பைசாய் கட்ட வேண்டும்.",0.6027397260273972,0.9502748250961304,15.104
+real,6522/spk1_ref_ta_09,ta,answers/references/6522_spk1_ref_ta_09.wav,0,ரையில் 11.58 கு புரப்பட்டு மறு நாள் 12.07 கு அடுத்த நிலையத்தை அடைந்தது.,0.1857142857142857,0.958809733390808,10.24
+real,6522/spk3_ref_hi_03,hi,answers/references/6522_spk3_ref_hi_03.wav,0,हवा का दबाव 25.5 पासकल दज करने के बाद 12.15 बजे माउसम वुलटिन जारी किया गया,0.1549295774647887,0.9203420877456664,7.035646258503402
+real,6522/spk3_ref_hi_06,hi,answers/references/6522_spk3_ref_hi_06.wav,0,वित्तिय गाटा 1250.75 US Dollar होने पर बोर्ड ने 4.15 बजे अपातकालिन वैटक बुलाए।,0.1884057971014492,0.9385586977005004,10.797278911564623
+real,6522/spk3_ref_hi_07,hi,answers/references/6522_spk3_ref_hi_07.wav,0,गोल का पीएच मान 7.5 मिलने पर वाइनानिक ने पौने दो बजे माप लिया,0.2909090909090909,0.9371541738510132,6.199727891156463
+real,7114/spk01_en_04,en,answers/references/7114_spk01_en_04.wav,0,"One day, he meets a mysterious person who completely changes the way he thinks.",0.0,0.9150878190994264,5.256
+real,7114/spk01_en_08,en,answers/references/7114_spk01_en_08.wav,0,"It teaches us that money, expensive things and a comfortable life cannot always make us happy.",0.0,0.969931185245514,6.624
+real,7114/spk01_ta_01,ta,answers/references/7114_spk01_ta_01.wav,0,தமில் எனக்கு ரொம்ப பிடித்த ஒரு அழகான முளி,0.073170731707317,0.9762908220291138,4.536
+real,7114/spk02_hi_08,hi,answers/references/7114_spk02_hi_08.wav,0,बारिश में चाय कीना अच्छा लगता है।,0.03125,0.930559515953064,4.31891156462585
+real,7114/spk02_hi_09,hi,answers/references/7114_spk02_hi_09.wav,0,कभी कभी बहुत तेज बारिश होती था।,0.0967741935483871,0.9605379104614258,4.2260317460317465
+real,7114/spk03_hi_02,hi,answers/references/7114_spk03_hi_02.wav,0,आस्मान में काले बादल आते हैं,0.037037037037037,0.9765265583992004,3.7535
+real,7669/spk1_en_07,en,answers/references/7669_spk1_en_07.wav,0,The parrot next door has learned to imitate the doorbell perfectly.,0.0,0.9661018252372742,5.53690625
+real,7669/spk1_en_10,en,answers/references/7669_spk1_en_10.wav,0,The mangoes this season are smaller but much sweeter than last year's.,0.0,0.9573002457618712,5.234875
+real,7669/spk1_ta_08,ta,answers/references/7669_spk1_ta_08.wav,0,உண்மையைச் சொன்னால் பெரிய கடையை விட தெருமணிச் சிறு கடையில் காய்கரி வாங்குவை எனக்கு பிடிக்கும்.,0.0851063829787234,0.9669336676597596,6.34234375
+real,7669/spk2_en_05,en,answers/references/7669_spk2_en_05.wav,0,The library extended its hours during exam week so the students are thrilled.,0.0,0.9739961624145508,5.383625
+real,7669/spk2_hi_03,hi,answers/references/7669_spk2_hi_03.wav,0,आकरकार बरसात आ गई पूरे शहर में गीली मिठी की कुष्बू फैल गई है,0.1290322580645161,0.952484130859375,7.1309375
+real,8914/S01_EN_006,en,answers/references/8914_S01_EN_006.wav,0,The auto RJ19CA4037 wanted 50 rupees but we agreed on 40.,0.2,0.9713923931121826,8.952
+real,8914/S02_EN_001,en,answers/references/8914_S02_EN_001.wav,0,What time should we leave tomorrow in vehicle MH12DE3456 to avoid the morning traffic?,0.034090909090909,0.9809408187866212,7.7090249433106575
+real,8914/S02_EN_002,en,answers/references/8914_S02_EN_002.wav,0,Grandma Bhairavi is teaching the kids to make chapatis.,0.0,0.98530912399292,4.388571428571429
+real,9309/speaker1_english_06,en,answers/references/9309_speaker1_english_06.wav,0,"We went to... Actually no, first we stopped at Sri Paramathur for breakfast. Then we went for Sri Varadaraja Perumal Temple.",0.0973451327433628,0.9707947969436646,7.584
+real,9309/speaker2_hindi_08,hi,answers/references/9309_speaker2_hindi_08.wav,0,"डाल में हल्दी, जीरा, अजवैन, हींग, मेथी बस इतना डालो, जादा मसाला नहीं",0.0895522388059701,0.9496691823005676,7.992
+real,9309/speaker2_hindi_09,hi,answers/references/9309_speaker2_hindi_09.wav,0,"मौसी के साथ बेंगलूरो माईसूरो एक्सप्रेस वे से श्री चामुंडेशवरी देवी मंदिर गए, लोट कर करना तक बिसी बेले भात खाया।",0.2452830188679245,0.9581181406974792,9.624
+real,9309/speaker3_hindi_04,hi,answers/references/9309_speaker3_hindi_04.wav,0,"अठारा रुपए की चाय और बतिस रुपए का समोसा। उफ, कितना महंगा हो गया सब।",0.1690140845070422,0.9754693508148192,6.912
+real,9309/speaker3_tamil_02,ta,answers/references/9309_speaker3_tamil_02.wav,0,பங்கனி உத்தரத்துக்கு அருள்மிக ஜம்புகேஷ்வரர் அக்கிலாண்டேஷ்வரி கோவில் ச்பேசியல் தரிசனம் 150 ருபயம் அப்புறம் 2 மணி நேரம் வரிசை வேற.,0.2553191489361702,0.98398619890213,12.552
+real,9309/speaker3_tamil_09,ta,answers/references/9309_speaker3_tamil_09.wav,0,இனிக்கு சமயல் வாலக்கப் பொடிமாச் முருங்கக்க சாம்பார் கொத்துமலி தொகையல் அப்பலம் அவலோதான் சீக்ரமா வாங்க,0.1929824561403508,0.9643172025680542,9.696
+real,9984/Speaker_1_en_08,en,answers/references/9984_Speaker_1_en_08.wav,0,Particularly precarious circumstances necessitate simultaneous negotiations between six multilingual ambassadors.,0.0088495575221238,0.9135395288467408,5.6533125
+real,9984/Speaker_1_en_09,en,answers/references/9984_Speaker_1_en_09.wav,0,The Boa and Boa drifted diagonally through turbulent waterways despite intermittent squalls.,0.0652173913043478,0.910345196723938,4.672
+real,9984/Speaker_1_hi_04,hi,answers/references/9984_Speaker_1_hi_04.wav,0,दुरुष्टी हीन वृद्धि ने चिकित सक से दुरुष्टी और शुष्टी के बीच अंतर पूचा।,0.234375,0.9323565363883972,5.3426875
+real,9984/Speaker_2_ta_10,ta,answers/references/9984_Speaker_2_ta_10.wav,0,அறியவகை சொர்க்களின் பொருளையும் உச்சரிப்பையும் புரிந்துகொள்ளாமல் அவற்றை வேகமாக வாசிப்பது தவறான விலக்கங்களுக்கு வலிவகுக்கும்.,0.073170731707317,0.9824436902999878,8.4053125
+real,9984/Speaker_3_en_02,en,answers/references/9984_Speaker_3_en_02.wav,0,Had you realized? Shamina whispered that the pharmaceutical laboratory had misidentified the supposedly harmless chemical.,0.042016806722689,0.9766912460327148,7.4026875
+real,9984/Speaker_3_en_04,en,answers/references/9984_Speaker_3_en_04.wav,0,"Though thoroughly frustrated, Dr. Shaikh questioned whether the patient's inexplicable symptoms were genuinely neurological.",0.0083333333333333,0.9691031575202942,8.1493125
+real,9984/Speaker_3_en_08,en,answers/references/9984_Speaker_3_en_08.wav,0,"The nocturnal orchestra produced piercing whistles, guttural murmurs, brittle rattles, and peculiar resonances beneath the cavernous observatory.",0.0,0.9777435064315796,8.3626875

@@ -1,0 +1,496 @@
+system,id,pair,slice,group,k,cls,surface,tag_types,tag_ok,text_ok,forbidden,value,lost_at
+spans@e2e,6522/hi-en_10,hi-en,released,fact,0,MONEY,"₹10,000",MONEY,True,False,False,,normaliser
+spans@e2e,6522/hi-en_10,hi-en,released,fact,1,NUMBER,1 air mile,CARDINAL,False,False,False,,tagger
+oracle,6522/hi-en_10,hi-en,released,fact,0,MONEY,"₹10,000",,,False,False,,frontend
+oracle,6522/hi-en_10,hi-en,released,fact,1,NUMBER,1 air mile,,,False,False,,frontend
+raw,6522/hi-en_10,hi-en,released,fact,0,MONEY,"₹10,000",,,False,False,,frontend
+raw,6522/hi-en_10,hi-en,released,fact,1,NUMBER,1 air mile,,,False,False,,frontend
+spans@e2e,9984/hi_017,hi-en,released,fact,0,ID,SRN102938,ID,True,True,False,,
+spans@e2e,9984/hi_017,hi-en,released,fact,1,DATETIME,4:00 PM,DATETIME,True,True,False,,
+spans@e2e,9984/hi_017,hi-en,released,name,0,NAME,Priya,NAME,True,True,False,,
+oracle,9984/hi_017,hi-en,released,fact,0,ID,SRN102938,,,False,False,,frontend
+oracle,9984/hi_017,hi-en,released,fact,1,DATETIME,4:00 PM,,,False,False,,frontend
+oracle,9984/hi_017,hi-en,released,name,0,NAME,Priya,,,False,False,,frontend
+raw,9984/hi_017,hi-en,released,fact,0,ID,SRN102938,,,False,False,,frontend
+raw,9984/hi_017,hi-en,released,fact,1,DATETIME,4:00 PM,,,False,False,,frontend
+raw,9984/hi_017,hi-en,released,name,0,NAME,Priya,,,False,False,,frontend
+spans@e2e,4860/hi_en_019,hi-en,released,fact,0,MONEY,"₹3,00,000",MONEY,True,False,False,,normaliser
+spans@e2e,4860/hi_en_019,hi-en,released,fact,1,DATETIME,15/08/2027,DATETIME,True,False,False,,normaliser
+oracle,4860/hi_en_019,hi-en,released,fact,0,MONEY,"₹3,00,000",,,False,False,,frontend
+oracle,4860/hi_en_019,hi-en,released,fact,1,DATETIME,15/08/2027,,,False,False,,frontend
+raw,4860/hi_en_019,hi-en,released,fact,0,MONEY,"₹3,00,000",,,False,False,,frontend
+raw,4860/hi_en_019,hi-en,released,fact,1,DATETIME,15/08/2027,,,False,False,,frontend
+spans@e2e,1960/HI065,hi-en,released,fact,0,MONEY,"₹9,09,090.09",MONEY,True,False,False,,normaliser
+spans@e2e,1960/HI065,hi-en,released,fact,1,ID,XFER-09A/0009,ID,True,False,False,,normaliser
+spans@e2e,1960/HI065,hi-en,released,fact,2,ID,0000000009,ID,True,True,False,,
+oracle,1960/HI065,hi-en,released,fact,0,MONEY,"₹9,09,090.09",,,False,False,,frontend
+oracle,1960/HI065,hi-en,released,fact,1,ID,XFER-09A/0009,,,False,False,,frontend
+oracle,1960/HI065,hi-en,released,fact,2,ID,0000000009,,,False,False,,frontend
+raw,1960/HI065,hi-en,released,fact,0,MONEY,"₹9,09,090.09",,,False,False,,frontend
+raw,1960/HI065,hi-en,released,fact,1,ID,XFER-09A/0009,,,False,False,,frontend
+raw,1960/HI065,hi-en,released,fact,2,ID,0000000009,,,False,False,,frontend
+spans@e2e,6522/hi-en_39,hi-en,released,fact,0,DATETIME,FY 2025-26,SHORT|RANGE,False,False,False,,tagger
+spans@e2e,6522/hi-en_39,hi-en,released,fact,1,MONEY,"₹2,04,899",MONEY,True,False,False,,normaliser
+spans@e2e,6522/hi-en_39,hi-en,released,fact,2,DATETIME,20th Apr,DATETIME,True,False,False,,normaliser
+spans@e2e,6522/hi-en_39,hi-en,released,fact,3,NUMBER,5%,MEASURE,False,False,False,,tagger
+spans@e2e,6522/hi-en_39,hi-en,released,name,0,NAME,Jahanvi Jangir,NAME,True,True,False,,
+oracle,6522/hi-en_39,hi-en,released,fact,0,DATETIME,FY 2025-26,,,False,False,,frontend
+oracle,6522/hi-en_39,hi-en,released,fact,1,MONEY,"₹2,04,899",,,False,False,,frontend
+oracle,6522/hi-en_39,hi-en,released,fact,2,DATETIME,20th Apr,,,False,False,,frontend
+oracle,6522/hi-en_39,hi-en,released,fact,3,NUMBER,5%,,,False,False,,frontend
+oracle,6522/hi-en_39,hi-en,released,name,0,NAME,Jahanvi Jangir,,,False,False,,frontend
+raw,6522/hi-en_39,hi-en,released,fact,0,DATETIME,FY 2025-26,,,False,False,,frontend
+raw,6522/hi-en_39,hi-en,released,fact,1,MONEY,"₹2,04,899",,,False,False,,frontend
+raw,6522/hi-en_39,hi-en,released,fact,2,DATETIME,20th Apr,,,False,False,,frontend
+raw,6522/hi-en_39,hi-en,released,fact,3,NUMBER,5%,,,False,False,,frontend
+raw,6522/hi-en_39,hi-en,released,name,0,NAME,Jahanvi Jangir,,,False,False,,frontend
+spans@e2e,5709/hi-en-003,hi-en,released,fact,0,MONEY,₹499,MONEY,True,False,False,,normaliser
+spans@e2e,5709/hi-en-003,hi-en,released,fact,1,ID,1930,PHONE,True,True,False,,
+spans@e2e,5709/hi-en-003,hi-en,released,fact,2,ID,6049,ID,True,True,False,,
+spans@e2e,5709/hi-en-003,hi-en,released,name,0,NAME,Rohit Malhotra,NAME,True,True,False,,
+oracle,5709/hi-en-003,hi-en,released,fact,0,MONEY,₹499,,,False,False,,frontend
+oracle,5709/hi-en-003,hi-en,released,fact,1,ID,1930,,,False,False,,frontend
+oracle,5709/hi-en-003,hi-en,released,fact,2,ID,6049,,,False,False,,frontend
+oracle,5709/hi-en-003,hi-en,released,name,0,NAME,Rohit Malhotra,,,False,False,,frontend
+raw,5709/hi-en-003,hi-en,released,fact,0,MONEY,₹499,,,False,False,,frontend
+raw,5709/hi-en-003,hi-en,released,fact,1,ID,1930,,,False,False,,frontend
+raw,5709/hi-en-003,hi-en,released,fact,2,ID,6049,,,False,False,,frontend
+raw,5709/hi-en-003,hi-en,released,name,0,NAME,Rohit Malhotra,,,False,False,,frontend
+spans@e2e,7669/hi-en-027,hi-en,released,fact,0,ID,customer.care@airtel.in,EMAIL,False,True,False,,
+oracle,7669/hi-en-027,hi-en,released,fact,0,ID,customer.care@airtel.in,,,False,False,,frontend
+raw,7669/hi-en-027,hi-en,released,fact,0,ID,customer.care@airtel.in,,,False,False,,frontend
+spans@e2e,5624/hien-008,hi-en,released,fact,0,MONEY,"Rs. 3,450",MONEY,True,True,False,,
+spans@e2e,5624/hien-008,hi-en,released,fact,1,DATETIME,05-12-2027,DATETIME,True,True,False,,
+spans@e2e,5624/hien-008,hi-en,released,fact,2,DATETIME,9th Oct,DATETIME,True,True,False,,
+spans@e2e,5624/hien-008,hi-en,released,fact,3,ID,karthik.nair80@okaxis,EMAIL,False,True,False,,
+spans@e2e,5624/hien-008,hi-en,released,fact,4,DATETIME,00:05,DATETIME,True,True,False,,
+oracle,5624/hien-008,hi-en,released,fact,0,MONEY,"Rs. 3,450",,,False,False,,frontend
+oracle,5624/hien-008,hi-en,released,fact,1,DATETIME,05-12-2027,,,False,False,,frontend
+oracle,5624/hien-008,hi-en,released,fact,2,DATETIME,9th Oct,,,False,False,,frontend
+oracle,5624/hien-008,hi-en,released,fact,3,ID,karthik.nair80@okaxis,,,False,False,,frontend
+oracle,5624/hien-008,hi-en,released,fact,4,DATETIME,00:05,,,False,False,,frontend
+raw,5624/hien-008,hi-en,released,fact,0,MONEY,"Rs. 3,450",,,False,False,,frontend
+raw,5624/hien-008,hi-en,released,fact,1,DATETIME,05-12-2027,,,False,False,,frontend
+raw,5624/hien-008,hi-en,released,fact,2,DATETIME,9th Oct,,,False,False,,frontend
+raw,5624/hien-008,hi-en,released,fact,3,ID,karthik.nair80@okaxis,,,False,False,,frontend
+raw,5624/hien-008,hi-en,released,fact,4,DATETIME,00:05,,,False,False,,frontend
+spans@e2e,2152/h_49,hi-en,released,fact,0,MONEY,₹8⅓ lakh,MONEY,True,False,False,,normaliser
+spans@e2e,2152/h_49,hi-en,released,name,0,NAME,Ankur,NAME,True,True,False,,
+oracle,2152/h_49,hi-en,released,fact,0,MONEY,₹8⅓ lakh,,,False,False,,frontend
+oracle,2152/h_49,hi-en,released,name,0,NAME,Ankur,,,False,False,,frontend
+raw,2152/h_49,hi-en,released,fact,0,MONEY,₹8⅓ lakh,,,False,False,,frontend
+raw,2152/h_49,hi-en,released,name,0,NAME,Ankur,,,False,False,,frontend
+spans@e2e,2259/hien_045,hi-en,released,fact,0,DATETIME,30 November,DATETIME,True,False,False,,normaliser
+spans@e2e,2259/hien_045,hi-en,released,fact,1,ID,110024,ID,True,True,False,,
+oracle,2259/hien_045,hi-en,released,fact,0,DATETIME,30 November,,,False,False,,frontend
+oracle,2259/hien_045,hi-en,released,fact,1,ID,110024,,,False,False,,frontend
+raw,2259/hien_045,hi-en,released,fact,0,DATETIME,30 November,,,False,False,,frontend
+raw,2259/hien_045,hi-en,released,fact,1,ID,110024,,,False,False,,frontend
+spans@e2e,5709/hi-en-024,hi-en,released,fact,0,ID,5063,ID,True,True,False,,
+spans@e2e,5709/hi-en-024,hi-en,released,fact,1,MONEY,"₹1,23,456.78",MONEY,True,False,False,,normaliser
+spans@e2e,5709/hi-en-024,hi-en,released,fact,2,MONEY,"₹6,173",MONEY,True,False,False,,normaliser
+spans@e2e,5709/hi-en-024,hi-en,released,fact,3,DATETIME,18/12/2026,DATETIME,True,False,False,,normaliser
+spans@e2e,5709/hi-en-024,hi-en,released,fact,4,MONEY,₹750,MONEY,True,False,False,,normaliser
+spans@e2e,5709/hi-en-024,hi-en,released,name,0,NAME,Padmini Krishnamurthy,NAME,True,True,False,,
+oracle,5709/hi-en-024,hi-en,released,fact,0,ID,5063,,,False,False,,frontend
+oracle,5709/hi-en-024,hi-en,released,fact,1,MONEY,"₹1,23,456.78",,,False,False,,frontend
+oracle,5709/hi-en-024,hi-en,released,fact,2,MONEY,"₹6,173",,,False,False,,frontend
+oracle,5709/hi-en-024,hi-en,released,fact,3,DATETIME,18/12/2026,,,False,False,,frontend
+oracle,5709/hi-en-024,hi-en,released,fact,4,MONEY,₹750,,,False,False,,frontend
+oracle,5709/hi-en-024,hi-en,released,name,0,NAME,Padmini Krishnamurthy,,,False,False,,frontend
+raw,5709/hi-en-024,hi-en,released,fact,0,ID,5063,,,False,False,,frontend
+raw,5709/hi-en-024,hi-en,released,fact,1,MONEY,"₹1,23,456.78",,,False,False,,frontend
+raw,5709/hi-en-024,hi-en,released,fact,2,MONEY,"₹6,173",,,False,False,,frontend
+raw,5709/hi-en-024,hi-en,released,fact,3,DATETIME,18/12/2026,,,False,False,,frontend
+raw,5709/hi-en-024,hi-en,released,fact,4,MONEY,₹750,,,False,False,,frontend
+raw,5709/hi-en-024,hi-en,released,name,0,NAME,Padmini Krishnamurthy,,,False,False,,frontend
+spans@e2e,7669/hi-en-022,hi-en,released,fact,0,ID,B7K9W2,ID,True,True,False,,
+oracle,7669/hi-en-022,hi-en,released,fact,0,ID,B7K9W2,,,False,False,,frontend
+raw,7669/hi-en-022,hi-en,released,fact,0,ID,B7K9W2,,,False,False,,frontend
+spans@e2e,8914/HE_019,hi-en,released,fact,0,ID,LAB-A804,ID,True,False,False,,normaliser
+oracle,8914/HE_019,hi-en,released,fact,0,ID,LAB-A804,,,False,False,,frontend
+raw,8914/HE_019,hi-en,released,fact,0,ID,LAB-A804,,,False,False,,frontend
+spans@e2e,5709/hi-en-015,hi-en,released,fact,0,NUMBER,2 hafte,MEASURE,False,False,False,,tagger
+spans@e2e,5709/hi-en-015,hi-en,released,fact,1,MONEY,"₹6,800",MONEY,True,False,False,,normaliser
+spans@e2e,5709/hi-en-015,hi-en,released,fact,2,MONEY,"₹1,500",MONEY,True,False,False,,normaliser
+spans@e2e,5709/hi-en-015,hi-en,released,fact,3,ID,Z7384915,ID,True,True,False,,
+spans@e2e,5709/hi-en-015,hi-en,released,fact,4,DATETIME,20/12/2026,DATETIME,True,False,False,,normaliser
+spans@e2e,5709/hi-en-015,hi-en,released,name,0,NAME,Raghavendra Rao,NAME,True,False,False,,normaliser
+oracle,5709/hi-en-015,hi-en,released,fact,0,NUMBER,2 hafte,,,False,False,,frontend
+oracle,5709/hi-en-015,hi-en,released,fact,1,MONEY,"₹6,800",,,False,False,,frontend
+oracle,5709/hi-en-015,hi-en,released,fact,2,MONEY,"₹1,500",,,False,False,,frontend
+oracle,5709/hi-en-015,hi-en,released,fact,3,ID,Z7384915,,,False,False,,frontend
+oracle,5709/hi-en-015,hi-en,released,fact,4,DATETIME,20/12/2026,,,False,False,,frontend
+oracle,5709/hi-en-015,hi-en,released,name,0,NAME,Raghavendra Rao,,,False,False,,frontend
+raw,5709/hi-en-015,hi-en,released,fact,0,NUMBER,2 hafte,,,False,False,,frontend
+raw,5709/hi-en-015,hi-en,released,fact,1,MONEY,"₹6,800",,,False,False,,frontend
+raw,5709/hi-en-015,hi-en,released,fact,2,MONEY,"₹1,500",,,False,False,,frontend
+raw,5709/hi-en-015,hi-en,released,fact,3,ID,Z7384915,,,False,False,,frontend
+raw,5709/hi-en-015,hi-en,released,fact,4,DATETIME,20/12/2026,,,False,False,,frontend
+raw,5709/hi-en-015,hi-en,released,name,0,NAME,Raghavendra Rao,,,False,False,,frontend
+spans@e2e,5624/hien-043,hi-en,released,fact,0,DATETIME,17.03.2026,DATETIME,True,True,False,,
+spans@e2e,5624/hien-043,hi-en,released,fact,1,NUMBER,7-12,RANGE,False,True,False,,
+spans@e2e,5624/hien-043,hi-en,released,fact,2,ID,400062,ID,True,True,False,,
+spans@e2e,5624/hien-043,hi-en,released,fact,3,ID,1800 102 7588,PHONE,True,True,False,,
+spans@e2e,5624/hien-043,hi-en,released,fact,4,DATETIME,10–6 baje,,,True,False,,
+oracle,5624/hien-043,hi-en,released,fact,0,DATETIME,17.03.2026,,,False,False,,frontend
+oracle,5624/hien-043,hi-en,released,fact,1,NUMBER,7-12,,,False,False,,frontend
+oracle,5624/hien-043,hi-en,released,fact,2,ID,400062,,,False,False,,frontend
+oracle,5624/hien-043,hi-en,released,fact,3,ID,1800 102 7588,,,False,False,,frontend
+oracle,5624/hien-043,hi-en,released,fact,4,DATETIME,10–6 baje,,,False,False,,frontend
+raw,5624/hien-043,hi-en,released,fact,0,DATETIME,17.03.2026,,,False,False,,frontend
+raw,5624/hien-043,hi-en,released,fact,1,NUMBER,7-12,,,False,False,,frontend
+raw,5624/hien-043,hi-en,released,fact,2,ID,400062,,,False,False,,frontend
+raw,5624/hien-043,hi-en,released,fact,3,ID,1800 102 7588,,,False,False,,frontend
+raw,5624/hien-043,hi-en,released,fact,4,DATETIME,10–6 baje,,,False,False,,frontend
+spans@e2e,7669/hi-en-041,hi-en,released,fact,0,ID,982374610592,ID,True,True,False,,
+spans@e2e,7669/hi-en-041,hi-en,released,fact,1,ID,RAJ4102,ID,True,True,False,,
+spans@e2e,7669/hi-en-041,hi-en,released,name,0,NAME,Mr. Venkatesh,TITLE|NAME,True,False,False,,normaliser
+oracle,7669/hi-en-041,hi-en,released,fact,0,ID,982374610592,,,False,False,,frontend
+oracle,7669/hi-en-041,hi-en,released,fact,1,ID,RAJ4102,,,False,False,,frontend
+oracle,7669/hi-en-041,hi-en,released,name,0,NAME,Mr. Venkatesh,,,False,False,,frontend
+raw,7669/hi-en-041,hi-en,released,fact,0,ID,982374610592,,,False,False,,frontend
+raw,7669/hi-en-041,hi-en,released,fact,1,ID,RAJ4102,,,False,False,,frontend
+raw,7669/hi-en-041,hi-en,released,name,0,NAME,Mr. Venkatesh,,,False,False,,frontend
+spans@e2e,1960/HI091,hi-en,released,fact,0,MONEY,₹6.022 crore,MONEY,True,False,False,,normaliser
+spans@e2e,1960/HI091,hi-en,released,fact,1,MONEY,₹6 crore 22 lakh,MONEY,True,False,False,,normaliser
+spans@e2e,1960/HI091,hi-en,released,fact,2,ID,EXP-6022/09,ID,True,False,False,,normaliser
+oracle,1960/HI091,hi-en,released,fact,0,MONEY,₹6.022 crore,,,False,False,,frontend
+oracle,1960/HI091,hi-en,released,fact,1,MONEY,₹6 crore 22 lakh,,,False,False,,frontend
+oracle,1960/HI091,hi-en,released,fact,2,ID,EXP-6022/09,,,False,False,,frontend
+raw,1960/HI091,hi-en,released,fact,0,MONEY,₹6.022 crore,,,False,False,,frontend
+raw,1960/HI091,hi-en,released,fact,1,MONEY,₹6 crore 22 lakh,,,False,False,,frontend
+raw,1960/HI091,hi-en,released,fact,2,ID,EXP-6022/09,,,False,False,,frontend
+spans@e2e,3089/hi-026,hi-en,released,fact,0,MONEY,₹200.75,MONEY,True,True,False,,
+spans@e2e,3089/hi-026,hi-en,released,fact,1,DATETIME,3 November,DATETIME,True,True,False,,
+oracle,3089/hi-026,hi-en,released,fact,0,MONEY,₹200.75,,,False,False,,frontend
+oracle,3089/hi-026,hi-en,released,fact,1,DATETIME,3 November,,,False,False,,frontend
+raw,3089/hi-026,hi-en,released,fact,0,MONEY,₹200.75,,,False,False,,frontend
+raw,3089/hi-026,hi-en,released,fact,1,DATETIME,3 November,,,False,False,,frontend
+spans@e2e,9309/R012,hi-en,released,fact,0,DATETIME,12/12,RANGE,False,False,False,,tagger
+spans@e2e,9309/R012,hi-en,released,fact,1,DATETIME,19/12,RANGE,False,False,False,,tagger
+spans@e2e,9309/R012,hi-en,released,fact,2,MONEY,"₹3,47,800",MONEY,True,False,False,,normaliser
+spans@e2e,9309/R012,hi-en,released,fact,3,MONEY,"₹45,000",MONEY,True,False,False,,normaliser
+spans@e2e,9309/R012,hi-en,released,name,0,NAME,Pushpalata Deshpande,NAME,True,True,False,,
+oracle,9309/R012,hi-en,released,fact,0,DATETIME,12/12,,,False,False,,frontend
+oracle,9309/R012,hi-en,released,fact,1,DATETIME,19/12,,,False,False,,frontend
+oracle,9309/R012,hi-en,released,fact,2,MONEY,"₹3,47,800",,,False,False,,frontend
+oracle,9309/R012,hi-en,released,fact,3,MONEY,"₹45,000",,,False,False,,frontend
+oracle,9309/R012,hi-en,released,name,0,NAME,Pushpalata Deshpande,,,False,False,,frontend
+raw,9309/R012,hi-en,released,fact,0,DATETIME,12/12,,,False,False,,frontend
+raw,9309/R012,hi-en,released,fact,1,DATETIME,19/12,,,False,False,,frontend
+raw,9309/R012,hi-en,released,fact,2,MONEY,"₹3,47,800",,,False,False,,frontend
+raw,9309/R012,hi-en,released,fact,3,MONEY,"₹45,000",,,False,False,,frontend
+raw,9309/R012,hi-en,released,name,0,NAME,Pushpalata Deshpande,,,False,False,,frontend
+spans@e2e,7669/hi-en-010,hi-en,released,fact,0,ID,MH 15 DK 4072,ID,True,True,False,,
+spans@e2e,7669/hi-en-010,hi-en,released,fact,1,DATETIME,subah 10 baje,DATETIME,True,False,False,,normaliser
+oracle,7669/hi-en-010,hi-en,released,fact,0,ID,MH 15 DK 4072,,,False,False,,frontend
+oracle,7669/hi-en-010,hi-en,released,fact,1,DATETIME,subah 10 baje,,,False,False,,frontend
+raw,7669/hi-en-010,hi-en,released,fact,0,ID,MH 15 DK 4072,,,False,False,,frontend
+raw,7669/hi-en-010,hi-en,released,fact,1,DATETIME,subah 10 baje,,,False,False,,frontend
+spans@e2e,3089/hi-003,hi-en,released,fact,0,MONEY,₹3.75 lakh,MONEY,True,True,False,,
+spans@e2e,3089/hi-003,hi-en,released,fact,1,DATETIME,15/02/2027,DATETIME,True,True,False,,
+spans@e2e,3089/hi-003,hi-en,released,fact,2,NUMBER,6.8%,MEASURE,False,True,False,,
+oracle,3089/hi-003,hi-en,released,fact,0,MONEY,₹3.75 lakh,,,False,False,,frontend
+oracle,3089/hi-003,hi-en,released,fact,1,DATETIME,15/02/2027,,,False,False,,frontend
+oracle,3089/hi-003,hi-en,released,fact,2,NUMBER,6.8%,,,False,False,,frontend
+raw,3089/hi-003,hi-en,released,fact,0,MONEY,₹3.75 lakh,,,False,False,,frontend
+raw,3089/hi-003,hi-en,released,fact,1,DATETIME,15/02/2027,,,False,False,,frontend
+raw,3089/hi-003,hi-en,released,fact,2,NUMBER,6.8%,,,False,False,,frontend
+spans@e2e,5624/hien-049,hi-en,released,fact,0,DATETIME,03-Nov-26,DATETIME,True,True,False,,
+spans@e2e,5624/hien-049,hi-en,released,fact,1,DATETIME,1.45 baje,DATETIME,True,True,False,,
+spans@e2e,5624/hien-049,hi-en,released,fact,2,ID,2890439965,ID,True,True,False,,
+spans@e2e,5624/hien-049,hi-en,released,fact,3,NUMBER,"4'10""",MEASURE,False,False,False,,tagger
+spans@e2e,5624/hien-049,hi-en,released,fact,4,NUMBER,7–8,,,True,False,,
+spans@e2e,5624/hien-049,hi-en,released,name,0,NAME,Tamizhselvi,NAME,True,True,False,,
+oracle,5624/hien-049,hi-en,released,fact,0,DATETIME,03-Nov-26,,,False,False,,frontend
+oracle,5624/hien-049,hi-en,released,fact,1,DATETIME,1.45 baje,,,False,False,,frontend
+oracle,5624/hien-049,hi-en,released,fact,2,ID,2890439965,,,False,False,,frontend
+oracle,5624/hien-049,hi-en,released,fact,3,NUMBER,"4'10""",,,False,False,,frontend
+oracle,5624/hien-049,hi-en,released,fact,4,NUMBER,7–8,,,False,False,,frontend
+oracle,5624/hien-049,hi-en,released,name,0,NAME,Tamizhselvi,,,False,False,,frontend
+raw,5624/hien-049,hi-en,released,fact,0,DATETIME,03-Nov-26,,,False,False,,frontend
+raw,5624/hien-049,hi-en,released,fact,1,DATETIME,1.45 baje,,,False,False,,frontend
+raw,5624/hien-049,hi-en,released,fact,2,ID,2890439965,,,False,False,,frontend
+raw,5624/hien-049,hi-en,released,fact,3,NUMBER,"4'10""",,,False,False,,frontend
+raw,5624/hien-049,hi-en,released,fact,4,NUMBER,7–8,,,False,False,,frontend
+raw,5624/hien-049,hi-en,released,name,0,NAME,Tamizhselvi,,,False,False,,frontend
+spans@e2e,9309/R055,hi-en,released,fact,0,MONEY,"₹3,220.50",MONEY,True,False,False,,normaliser
+spans@e2e,9309/R055,hi-en,released,fact,1,DATETIME,26-10-26,DATETIME,True,False,False,,normaliser
+spans@e2e,9309/R055,hi-en,released,fact,2,ID,998877665544,ID,True,True,False,,
+spans@e2e,9309/R055,hi-en,released,fact,3,ID,BESC/AP/0099,ID,True,True,False,,
+spans@e2e,9309/R055,hi-en,released,fact,4,DATETIME,26/11,DATETIME,True,False,False,,normaliser
+spans@e2e,9309/R055,hi-en,released,name,0,NAME,BESCOM,LETTERS,False,False,False,,tagger
+oracle,9309/R055,hi-en,released,fact,0,MONEY,"₹3,220.50",,,False,False,,frontend
+oracle,9309/R055,hi-en,released,fact,1,DATETIME,26-10-26,,,False,False,,frontend
+oracle,9309/R055,hi-en,released,fact,2,ID,998877665544,,,False,False,,frontend
+oracle,9309/R055,hi-en,released,fact,3,ID,BESC/AP/0099,,,False,False,,frontend
+oracle,9309/R055,hi-en,released,fact,4,DATETIME,26/11,,,False,False,,frontend
+oracle,9309/R055,hi-en,released,name,0,NAME,BESCOM,,,False,False,,frontend
+raw,9309/R055,hi-en,released,fact,0,MONEY,"₹3,220.50",,,False,False,,frontend
+raw,9309/R055,hi-en,released,fact,1,DATETIME,26-10-26,,,False,False,,frontend
+raw,9309/R055,hi-en,released,fact,2,ID,998877665544,,,False,False,,frontend
+raw,9309/R055,hi-en,released,fact,3,ID,BESC/AP/0099,,,False,False,,frontend
+raw,9309/R055,hi-en,released,fact,4,DATETIME,26/11,,,False,False,,frontend
+raw,9309/R055,hi-en,released,name,0,NAME,BESCOM,,,False,False,,frontend
+spans@e2e,3962/rep_hi_026,hi-en,released,fact,0,MONEY,₹2.5 lakh,MONEY,True,False,False,,normaliser
+spans@e2e,3962/rep_hi_026,hi-en,released,fact,1,DATETIME,4:30 PM,DATETIME,True,True,False,,
+oracle,3962/rep_hi_026,hi-en,released,fact,0,MONEY,₹2.5 lakh,,,False,False,,frontend
+oracle,3962/rep_hi_026,hi-en,released,fact,1,DATETIME,4:30 PM,,,False,False,,frontend
+raw,3962/rep_hi_026,hi-en,released,fact,0,MONEY,₹2.5 lakh,,,False,False,,frontend
+raw,3962/rep_hi_026,hi-en,released,fact,1,DATETIME,4:30 PM,,,False,False,,frontend
+spans@e2e,9984/hi_044,hi-en,released,fact,0,ID,DL192837,ID,True,True,False,,
+spans@e2e,9984/hi_044,hi-en,released,fact,1,MONEY,₹450,MONEY,True,True,False,,
+spans@e2e,9984/hi_044,hi-en,released,fact,2,DATETIME,25/11/2026,DATETIME,True,True,False,,
+spans@e2e,9984/hi_044,hi-en,released,name,0,NAME,Karthik,NAME,True,True,False,,
+oracle,9984/hi_044,hi-en,released,fact,0,ID,DL192837,,,False,False,,frontend
+oracle,9984/hi_044,hi-en,released,fact,1,MONEY,₹450,,,False,False,,frontend
+oracle,9984/hi_044,hi-en,released,fact,2,DATETIME,25/11/2026,,,False,False,,frontend
+oracle,9984/hi_044,hi-en,released,name,0,NAME,Karthik,,,False,False,,frontend
+raw,9984/hi_044,hi-en,released,fact,0,ID,DL192837,,,False,False,,frontend
+raw,9984/hi_044,hi-en,released,fact,1,MONEY,₹450,,,False,False,,frontend
+raw,9984/hi_044,hi-en,released,fact,2,DATETIME,25/11/2026,,,False,False,,frontend
+raw,9984/hi_044,hi-en,released,name,0,NAME,Karthik,,,False,False,,frontend
+spans@e2e,9984/ta_019,ta-en,released,fact,0,ID,TXN847561,ID,True,True,False,,
+spans@e2e,9984/ta_019,ta-en,released,fact,1,DATETIME,02/12/2026,DATETIME,True,True,False,,
+spans@e2e,9984/ta_019,ta-en,released,fact,2,DATETIME,7:30 PM,DATETIME,True,True,False,,
+spans@e2e,9984/ta_019,ta-en,released,name,0,NAME,மீரா,NAME,True,True,False,,
+oracle,9984/ta_019,ta-en,released,fact,0,ID,TXN847561,,,False,False,,frontend
+oracle,9984/ta_019,ta-en,released,fact,1,DATETIME,02/12/2026,,,False,False,,frontend
+oracle,9984/ta_019,ta-en,released,fact,2,DATETIME,7:30 PM,,,False,False,,frontend
+oracle,9984/ta_019,ta-en,released,name,0,NAME,மீரா,,,True,False,,
+raw,9984/ta_019,ta-en,released,fact,0,ID,TXN847561,,,False,False,,frontend
+raw,9984/ta_019,ta-en,released,fact,1,DATETIME,02/12/2026,,,False,False,,frontend
+raw,9984/ta_019,ta-en,released,fact,2,DATETIME,7:30 PM,,,False,False,,frontend
+raw,9984/ta_019,ta-en,released,name,0,NAME,மீரா,,,True,False,,
+spans@e2e,3089/ta-040,ta-en,released,fact,0,DATETIME,14/03,DATETIME,True,True,False,,
+spans@e2e,3089/ta-040,ta-en,released,fact,1,DATETIME,9:30,DATETIME,True,True,False,,
+spans@e2e,3089/ta-040,ta-en,released,fact,2,ID,TN/0412,ID,True,True,False,,
+oracle,3089/ta-040,ta-en,released,fact,0,DATETIME,14/03,,,False,False,,frontend
+oracle,3089/ta-040,ta-en,released,fact,1,DATETIME,9:30,,,False,False,,frontend
+oracle,3089/ta-040,ta-en,released,fact,2,ID,TN/0412,,,False,False,,frontend
+raw,3089/ta-040,ta-en,released,fact,0,DATETIME,14/03,,,False,False,,frontend
+raw,3089/ta-040,ta-en,released,fact,1,DATETIME,9:30,,,False,False,,frontend
+raw,3089/ta-040,ta-en,released,fact,2,ID,TN/0412,,,False,False,,frontend
+spans@e2e,6522/ta-en_06,ta-en,released,fact,0,ID,DL 4471 0928 3365,ID,True,True,False,,
+spans@e2e,6522/ta-en_06,ta-en,released,fact,1,DATETIME,2:40,DATETIME,True,False,False,,normaliser
+spans@e2e,6522/ta-en_06,ta-en,released,fact,2,NUMBER,48 மணி நேரத்துக்குள்ள,MEASURE,False,False,False,,tagger
+spans@e2e,6522/ta-en_06,ta-en,released,name,0,NAME,Thirunavukkarasu,NAME,True,True,False,,
+oracle,6522/ta-en_06,ta-en,released,fact,0,ID,DL 4471 0928 3365,,,False,False,,frontend
+oracle,6522/ta-en_06,ta-en,released,fact,1,DATETIME,2:40,,,False,False,,frontend
+oracle,6522/ta-en_06,ta-en,released,fact,2,NUMBER,48 மணி நேரத்துக்குள்ள,,,False,False,,frontend
+oracle,6522/ta-en_06,ta-en,released,name,0,NAME,Thirunavukkarasu,,,True,False,,
+raw,6522/ta-en_06,ta-en,released,fact,0,ID,DL 4471 0928 3365,,,False,False,,frontend
+raw,6522/ta-en_06,ta-en,released,fact,1,DATETIME,2:40,,,False,False,,frontend
+raw,6522/ta-en_06,ta-en,released,fact,2,NUMBER,48 மணி நேரத்துக்குள்ள,,,False,False,,frontend
+raw,6522/ta-en_06,ta-en,released,name,0,NAME,Thirunavukkarasu,,,True,False,,
+spans@e2e,9984/ta_039,ta-en,released,fact,0,ID,TOKEN847291,ID,True,True,False,,
+spans@e2e,9984/ta_039,ta-en,released,fact,1,DATETIME,12/11/2026,DATETIME,True,True,False,,
+spans@e2e,9984/ta_039,ta-en,released,name,0,NAME,ராஜேஷ்,NAME,True,True,False,,
+oracle,9984/ta_039,ta-en,released,fact,0,ID,TOKEN847291,,,False,False,,frontend
+oracle,9984/ta_039,ta-en,released,fact,1,DATETIME,12/11/2026,,,False,False,,frontend
+oracle,9984/ta_039,ta-en,released,name,0,NAME,ராஜேஷ்,,,True,False,,
+raw,9984/ta_039,ta-en,released,fact,0,ID,TOKEN847291,,,False,False,,frontend
+raw,9984/ta_039,ta-en,released,fact,1,DATETIME,12/11/2026,,,False,False,,frontend
+raw,9984/ta_039,ta-en,released,name,0,NAME,ராஜேஷ்,,,True,False,,
+spans@e2e,5624/taen-018,ta-en,released,fact,0,MONEY,"₹1,999/-",MONEY,True,True,False,,
+spans@e2e,5624/taen-018,ta-en,released,fact,1,NUMBER,5–6,,,True,False,,
+spans@e2e,5624/taen-018,ta-en,released,fact,2,DATETIME,06/12,DATETIME,True,True,False,,
+spans@e2e,5624/taen-018,ta-en,released,fact,3,DATETIME,4.40-க்கு,DATETIME,True,False,False,,normaliser
+spans@e2e,5624/taen-018,ta-en,released,fact,4,NUMBER,"5'2""",MEASURE,False,False,False,,tagger
+oracle,5624/taen-018,ta-en,released,fact,0,MONEY,"₹1,999/-",,,False,False,,frontend
+oracle,5624/taen-018,ta-en,released,fact,1,NUMBER,5–6,,,False,False,,frontend
+oracle,5624/taen-018,ta-en,released,fact,2,DATETIME,06/12,,,False,False,,frontend
+oracle,5624/taen-018,ta-en,released,fact,3,DATETIME,4.40-க்கு,,,False,False,,frontend
+oracle,5624/taen-018,ta-en,released,fact,4,NUMBER,"5'2""",,,False,False,,frontend
+raw,5624/taen-018,ta-en,released,fact,0,MONEY,"₹1,999/-",,,False,False,,frontend
+raw,5624/taen-018,ta-en,released,fact,1,NUMBER,5–6,,,False,False,,frontend
+raw,5624/taen-018,ta-en,released,fact,2,DATETIME,06/12,,,False,False,,frontend
+raw,5624/taen-018,ta-en,released,fact,3,DATETIME,4.40-க்கு,,,False,False,,frontend
+raw,5624/taen-018,ta-en,released,fact,4,NUMBER,"5'2""",,,False,False,,frontend
+spans@e2e,2152/t_35,ta-en,released,fact,0,DATETIME,1:45,DATETIME,True,False,False,,normaliser
+spans@e2e,2152/t_35,ta-en,released,fact,1,NUMBER,1¾ மணி நேரம்,MEASURE,False,False,False,,tagger
+spans@e2e,2152/t_35,ta-en,released,name,0,NAME,Seerkazhi,NAME,True,False,False,,normaliser
+oracle,2152/t_35,ta-en,released,fact,0,DATETIME,1:45,,,False,False,,frontend
+oracle,2152/t_35,ta-en,released,fact,1,NUMBER,1¾ மணி நேரம்,,,False,False,,frontend
+oracle,2152/t_35,ta-en,released,name,0,NAME,Seerkazhi,,,True,False,,
+raw,2152/t_35,ta-en,released,fact,0,DATETIME,1:45,,,False,False,,frontend
+raw,2152/t_35,ta-en,released,fact,1,NUMBER,1¾ மணி நேரம்,,,False,False,,frontend
+raw,2152/t_35,ta-en,released,name,0,NAME,Seerkazhi,,,True,False,,
+spans@e2e,4860/ta_en_035,ta-en,released,fact,0,DATETIME,9:20,DATETIME,True,True,False,,
+spans@e2e,4860/ta_en_035,ta-en,released,fact,1,NUMBER,22,CARDINAL,False,True,False,,
+spans@e2e,4860/ta_en_035,ta-en,released,fact,2,NUMBER,23,CARDINAL,False,True,False,,
+spans@e2e,4860/ta_en_035,ta-en,released,fact,3,MONEY,"₹1,180",MONEY,True,True,False,,
+oracle,4860/ta_en_035,ta-en,released,fact,0,DATETIME,9:20,,,False,False,,frontend
+oracle,4860/ta_en_035,ta-en,released,fact,1,NUMBER,22,,,False,False,,frontend
+oracle,4860/ta_en_035,ta-en,released,fact,2,NUMBER,23,,,False,False,,frontend
+oracle,4860/ta_en_035,ta-en,released,fact,3,MONEY,"₹1,180",,,False,False,,frontend
+raw,4860/ta_en_035,ta-en,released,fact,0,DATETIME,9:20,,,False,False,,frontend
+raw,4860/ta_en_035,ta-en,released,fact,1,NUMBER,22,,,False,False,,frontend
+raw,4860/ta_en_035,ta-en,released,fact,2,NUMBER,23,,,False,False,,frontend
+raw,4860/ta_en_035,ta-en,released,fact,3,MONEY,"₹1,180",,,False,False,,frontend
+spans@e2e,1960/TA062,ta-en,released,fact,0,MONEY,"₹7,07,707.07",MONEY,True,True,False,,
+spans@e2e,1960/TA062,ta-en,released,fact,1,DATETIME,07:07 PM,DATETIME,True,True,False,,
+spans@e2e,1960/TA062,ta-en,released,fact,2,ID,RTGS/0707/000707,ID,True,False,False,,normaliser
+spans@e2e,1960/TA062,ta-en,released,fact,3,ID,BEN-0077,ID,True,True,False,,
+oracle,1960/TA062,ta-en,released,fact,0,MONEY,"₹7,07,707.07",,,False,False,,frontend
+oracle,1960/TA062,ta-en,released,fact,1,DATETIME,07:07 PM,,,False,False,,frontend
+oracle,1960/TA062,ta-en,released,fact,2,ID,RTGS/0707/000707,,,False,False,,frontend
+oracle,1960/TA062,ta-en,released,fact,3,ID,BEN-0077,,,False,False,,frontend
+raw,1960/TA062,ta-en,released,fact,0,MONEY,"₹7,07,707.07",,,False,False,,frontend
+raw,1960/TA062,ta-en,released,fact,1,DATETIME,07:07 PM,,,False,False,,frontend
+raw,1960/TA062,ta-en,released,fact,2,ID,RTGS/0707/000707,,,False,False,,frontend
+raw,1960/TA062,ta-en,released,fact,3,ID,BEN-0077,,,False,False,,frontend
+spans@e2e,1960/TA078,ta-en,released,fact,0,MONEY,₹0.99,MONEY,True,False,False,,normaliser
+spans@e2e,1960/TA078,ta-en,released,fact,1,DATETIME,00:00:09.900,DATETIME,True,False,False,,normaliser
+spans@e2e,1960/TA078,ta-en,released,fact,2,ID,PA/0099/INR,ID,True,False,False,,normaliser
+oracle,1960/TA078,ta-en,released,fact,0,MONEY,₹0.99,,,True,False,,
+oracle,1960/TA078,ta-en,released,fact,1,DATETIME,00:00:09.900,,,False,False,,frontend
+oracle,1960/TA078,ta-en,released,fact,2,ID,PA/0099/INR,,,False,False,,frontend
+raw,1960/TA078,ta-en,released,fact,0,MONEY,₹0.99,,,True,False,,
+raw,1960/TA078,ta-en,released,fact,1,DATETIME,00:00:09.900,,,False,False,,frontend
+raw,1960/TA078,ta-en,released,fact,2,ID,PA/0099/INR,,,False,False,,frontend
+spans@e2e,2152/t_30,ta-en,released,fact,0,NUMBER,40 km/h,MEASURE,False,False,False,,tagger
+spans@e2e,2152/t_30,ta-en,released,fact,1,ID,TN72A0008,ID,True,True,False,,
+spans@e2e,2152/t_30,ta-en,released,name,0,NAME,Kuttralam,NAME,True,False,False,,normaliser
+oracle,2152/t_30,ta-en,released,fact,0,NUMBER,40 km/h,,,False,False,,frontend
+oracle,2152/t_30,ta-en,released,fact,1,ID,TN72A0008,,,False,False,,frontend
+oracle,2152/t_30,ta-en,released,name,0,NAME,Kuttralam,,,True,False,,
+raw,2152/t_30,ta-en,released,fact,0,NUMBER,40 km/h,,,False,False,,frontend
+raw,2152/t_30,ta-en,released,fact,1,ID,TN72A0008,,,False,False,,frontend
+raw,2152/t_30,ta-en,released,name,0,NAME,Kuttralam,,,True,False,,
+spans@e2e,1960/TA106,ta-en,released,fact,0,MONEY,"₹7,099.50",MONEY,True,True,False,,
+spans@e2e,1960/TA106,ta-en,released,fact,1,ID,QP7A/026491,ID,True,False,False,,normaliser
+spans@e2e,1960/TA106,ta-en,released,name,0,NAME,Yazhini,NAME,True,True,False,,
+oracle,1960/TA106,ta-en,released,fact,0,MONEY,"₹7,099.50",,,False,False,,frontend
+oracle,1960/TA106,ta-en,released,fact,1,ID,QP7A/026491,,,False,False,,frontend
+oracle,1960/TA106,ta-en,released,name,0,NAME,Yazhini,,,True,False,,
+raw,1960/TA106,ta-en,released,fact,0,MONEY,"₹7,099.50",,,False,False,,frontend
+raw,1960/TA106,ta-en,released,fact,1,ID,QP7A/026491,,,False,False,,frontend
+raw,1960/TA106,ta-en,released,name,0,NAME,Yazhini,,,True,False,,
+spans@e2e,2259/taen_004,ta-en,released,fact,0,MONEY,"₹58,960",MONEY,True,True,False,,
+spans@e2e,2259/taen_004,ta-en,released,fact,1,MONEY,₹320,MONEY,True,True,False,,
+spans@e2e,2259/taen_004,ta-en,released,fact,2,MONEY,"₹1,62,140",MONEY,True,True,False,,
+oracle,2259/taen_004,ta-en,released,fact,0,MONEY,"₹58,960",,,False,False,,frontend
+oracle,2259/taen_004,ta-en,released,fact,1,MONEY,₹320,,,False,False,,frontend
+oracle,2259/taen_004,ta-en,released,fact,2,MONEY,"₹1,62,140",,,False,False,,frontend
+raw,2259/taen_004,ta-en,released,fact,0,MONEY,"₹58,960",,,False,False,,frontend
+raw,2259/taen_004,ta-en,released,fact,1,MONEY,₹320,,,False,False,,frontend
+raw,2259/taen_004,ta-en,released,fact,2,MONEY,"₹1,62,140",,,False,False,,frontend
+spans@e2e,7114/P3-T027,ta-en,released,fact,0,DATETIME,4:30 PM,DATETIME,True,True,False,,
+oracle,7114/P3-T027,ta-en,released,fact,0,DATETIME,4:30 PM,,,False,False,,frontend
+raw,7114/P3-T027,ta-en,released,fact,0,DATETIME,4:30 PM,,,False,False,,frontend
+spans@e2e,2152/t_07,ta-en,released,fact,0,MONEY,"₹1,00,009.09",MONEY,True,True,False,,
+spans@e2e,2152/t_07,ta-en,released,fact,1,DATETIME,09/10/2027,DATETIME,True,False,False,,normaliser
+spans@e2e,2152/t_07,ta-en,released,name,0,NAME,Manivannan,NAME,True,True,False,,
+oracle,2152/t_07,ta-en,released,fact,0,MONEY,"₹1,00,009.09",,,False,False,,frontend
+oracle,2152/t_07,ta-en,released,fact,1,DATETIME,09/10/2027,,,False,False,,frontend
+oracle,2152/t_07,ta-en,released,name,0,NAME,Manivannan,,,True,False,,
+raw,2152/t_07,ta-en,released,fact,0,MONEY,"₹1,00,009.09",,,False,False,,frontend
+raw,2152/t_07,ta-en,released,fact,1,DATETIME,09/10/2027,,,False,False,,frontend
+raw,2152/t_07,ta-en,released,name,0,NAME,Manivannan,,,True,False,,
+spans@e2e,5709/ta-en-029,ta-en,released,fact,0,ID,BKXPS2913L,ID,True,True,False,,
+spans@e2e,5709/ta-en-029,ta-en,released,fact,1,ID,4731 8265 9014,ID,True,True,False,,
+spans@e2e,5709/ta-en-029,ta-en,released,fact,2,DATETIME,2026-27,ID,False,False,False,,tagger
+spans@e2e,5709/ta-en-029,ta-en,released,fact,3,MONEY,"₹18,342",MONEY,True,False,False,,normaliser
+spans@e2e,5709/ta-en-029,ta-en,released,fact,4,DATETIME,31/12/2026,DATETIME,True,False,False,,normaliser
+spans@e2e,5709/ta-en-029,ta-en,released,name,0,NAME,மீனாட்சி சுந்தரம்,NAME,True,True,False,,
+oracle,5709/ta-en-029,ta-en,released,fact,0,ID,BKXPS2913L,,,False,False,,frontend
+oracle,5709/ta-en-029,ta-en,released,fact,1,ID,4731 8265 9014,,,False,False,,frontend
+oracle,5709/ta-en-029,ta-en,released,fact,2,DATETIME,2026-27,,,False,False,,frontend
+oracle,5709/ta-en-029,ta-en,released,fact,3,MONEY,"₹18,342",,,False,False,,frontend
+oracle,5709/ta-en-029,ta-en,released,fact,4,DATETIME,31/12/2026,,,False,False,,frontend
+oracle,5709/ta-en-029,ta-en,released,name,0,NAME,மீனாட்சி சுந்தரம்,,,True,False,,
+raw,5709/ta-en-029,ta-en,released,fact,0,ID,BKXPS2913L,,,False,False,,frontend
+raw,5709/ta-en-029,ta-en,released,fact,1,ID,4731 8265 9014,,,False,False,,frontend
+raw,5709/ta-en-029,ta-en,released,fact,2,DATETIME,2026-27,,,False,False,,frontend
+raw,5709/ta-en-029,ta-en,released,fact,3,MONEY,"₹18,342",,,False,False,,frontend
+raw,5709/ta-en-029,ta-en,released,fact,4,DATETIME,31/12/2026,,,False,False,,frontend
+raw,5709/ta-en-029,ta-en,released,name,0,NAME,மீனாட்சி சுந்தரம்,,,True,False,,
+spans@e2e,6522/ta-en_04,ta-en,released,fact,0,NUMBER,20 kg,MEASURE,False,True,False,,
+spans@e2e,6522/ta-en_04,ta-en,released,fact,1,NUMBER,2 kg,MEASURE,False,True,False,,
+spans@e2e,6522/ta-en_04,ta-en,released,fact,2,ID,01-G-0412789,ID,True,True,False,,
+spans@e2e,6522/ta-en_04,ta-en,released,fact,3,DATETIME,25-ஆம் தேதி,DATETIME,True,False,False,,normaliser
+spans@e2e,6522/ta-en_04,ta-en,released,name,0,NAME,அறிவு,NAME,True,True,False,,
+oracle,6522/ta-en_04,ta-en,released,fact,0,NUMBER,20 kg,,,False,False,,frontend
+oracle,6522/ta-en_04,ta-en,released,fact,1,NUMBER,2 kg,,,False,False,,frontend
+oracle,6522/ta-en_04,ta-en,released,fact,2,ID,01-G-0412789,,,False,False,,frontend
+oracle,6522/ta-en_04,ta-en,released,fact,3,DATETIME,25-ஆம் தேதி,,,False,False,,frontend
+oracle,6522/ta-en_04,ta-en,released,name,0,NAME,அறிவு,,,True,False,,
+raw,6522/ta-en_04,ta-en,released,fact,0,NUMBER,20 kg,,,False,False,,frontend
+raw,6522/ta-en_04,ta-en,released,fact,1,NUMBER,2 kg,,,False,False,,frontend
+raw,6522/ta-en_04,ta-en,released,fact,2,ID,01-G-0412789,,,False,False,,frontend
+raw,6522/ta-en_04,ta-en,released,fact,3,DATETIME,25-ஆம் தேதி,,,False,False,,frontend
+raw,6522/ta-en_04,ta-en,released,name,0,NAME,அறிவு,,,True,False,,
+spans@e2e,7669/ta-en-005,ta-en,released,fact,0,DATETIME,27/03/2026,DATETIME,True,True,False,,
+spans@e2e,7669/ta-en-005,ta-en,released,fact,1,DATETIME,மாலை 4.30 மணி,DATETIME,True,True,False,,
+spans@e2e,7669/ta-en-005,ta-en,released,fact,2,ID,support@telecare.in,EMAIL,False,True,False,,
+spans@e2e,7669/ta-en-005,ta-en,released,name,0,NAME,குழந்தைவேல்,NAME,True,True,False,,
+oracle,7669/ta-en-005,ta-en,released,fact,0,DATETIME,27/03/2026,,,False,False,,frontend
+oracle,7669/ta-en-005,ta-en,released,fact,1,DATETIME,மாலை 4.30 மணி,,,False,False,,frontend
+oracle,7669/ta-en-005,ta-en,released,fact,2,ID,support@telecare.in,,,False,False,,frontend
+oracle,7669/ta-en-005,ta-en,released,name,0,NAME,குழந்தைவேல்,,,True,False,,
+raw,7669/ta-en-005,ta-en,released,fact,0,DATETIME,27/03/2026,,,False,False,,frontend
+raw,7669/ta-en-005,ta-en,released,fact,1,DATETIME,மாலை 4.30 மணி,,,False,False,,frontend
+raw,7669/ta-en-005,ta-en,released,fact,2,ID,support@telecare.in,,,False,False,,frontend
+raw,7669/ta-en-005,ta-en,released,name,0,NAME,குழந்தைவேல்,,,True,False,,
+spans@e2e,9309/R046,ta-en,released,fact,0,ID,16723,ID,True,True,False,,
+spans@e2e,9309/R046,ta-en,released,fact,1,ID,platform 7,CARDINAL,False,True,False,,
+spans@e2e,9309/R046,ta-en,released,fact,2,ID,platform 2,CARDINAL,False,True,False,,
+spans@e2e,9309/R046,ta-en,released,fact,3,DATETIME,19:55,DATETIME,True,True,False,,
+spans@e2e,9309/R046,ta-en,released,name,0,NAME,Ananthapuri Express,NAME,True,True,False,,
+oracle,9309/R046,ta-en,released,fact,0,ID,16723,,,False,False,,frontend
+oracle,9309/R046,ta-en,released,fact,1,ID,platform 7,,,False,False,,frontend
+oracle,9309/R046,ta-en,released,fact,2,ID,platform 2,,,False,False,,frontend
+oracle,9309/R046,ta-en,released,fact,3,DATETIME,19:55,,,False,False,,frontend
+oracle,9309/R046,ta-en,released,name,0,NAME,Ananthapuri Express,,,True,False,,
+raw,9309/R046,ta-en,released,fact,0,ID,16723,,,False,False,,frontend
+raw,9309/R046,ta-en,released,fact,1,ID,platform 7,,,False,False,,frontend
+raw,9309/R046,ta-en,released,fact,2,ID,platform 2,,,False,False,,frontend
+raw,9309/R046,ta-en,released,fact,3,DATETIME,19:55,,,False,False,,frontend
+raw,9309/R046,ta-en,released,name,0,NAME,Ananthapuri Express,,,True,False,,
+spans@e2e,7669/ta-en-029,ta-en,released,fact,0,NUMBER,7 லட்சம்,MONEY,False,True,False,,
+oracle,7669/ta-en-029,ta-en,released,fact,0,NUMBER,7 லட்சம்,,,False,False,,frontend
+raw,7669/ta-en-029,ta-en,released,fact,0,NUMBER,7 லட்சம்,,,False,False,,frontend
+spans@e2e,4860/ta_en_049,ta-en,released,fact,0,DATETIME,15-ஆம் தேதி,DATETIME,True,True,False,,
+spans@e2e,4860/ta_en_049,ta-en,released,name,0,NAME,வைஷ்ணவி,NAME,True,True,False,,
+oracle,4860/ta_en_049,ta-en,released,fact,0,DATETIME,15-ஆம் தேதி,,,False,False,,frontend
+oracle,4860/ta_en_049,ta-en,released,name,0,NAME,வைஷ்ணவி,,,True,False,,
+raw,4860/ta_en_049,ta-en,released,fact,0,DATETIME,15-ஆம் தேதி,,,False,False,,frontend
+raw,4860/ta_en_049,ta-en,released,name,0,NAME,வைஷ்ணவி,,,True,False,,
+spans@e2e,3962/rep_ta_008,ta-en,released,fact,0,ID,127,ID,True,True,False,,
+spans@e2e,3962/rep_ta_008,ta-en,released,fact,1,DATETIME,30/10/2026,DATETIME,True,False,False,,normaliser
+oracle,3962/rep_ta_008,ta-en,released,fact,0,ID,127,,,False,False,,frontend
+oracle,3962/rep_ta_008,ta-en,released,fact,1,DATETIME,30/10/2026,,,False,False,,frontend
+raw,3962/rep_ta_008,ta-en,released,fact,0,ID,127,,,False,False,,frontend
+raw,3962/rep_ta_008,ta-en,released,fact,1,DATETIME,30/10/2026,,,False,False,,frontend
+spans@e2e,5624/taen-047,ta-en,released,fact,0,MONEY,"₹1,999/-",MONEY,True,True,False,,
+spans@e2e,5624/taen-047,ta-en,released,fact,1,DATETIME,21.11.2027,DATETIME,True,True,False,,
+spans@e2e,5624/taen-047,ta-en,released,fact,2,DATETIME,11/11-க்குள்ள,DATETIME,True,True,False,,
+spans@e2e,5624/taen-047,ta-en,released,fact,3,NUMBER,0.75%,MEASURE,False,True,False,,
+spans@e2e,5624/taen-047,ta-en,released,fact,4,DATETIME,2025-26,RANGE,False,True,False,,
+spans@e2e,5624/taen-047,ta-en,released,fact,5,MONEY,₹15K,MONEY,True,True,False,,
+oracle,5624/taen-047,ta-en,released,fact,0,MONEY,"₹1,999/-",,,False,False,,frontend
+oracle,5624/taen-047,ta-en,released,fact,1,DATETIME,21.11.2027,,,False,False,,frontend
+oracle,5624/taen-047,ta-en,released,fact,2,DATETIME,11/11-க்குள்ள,,,False,False,,frontend
+oracle,5624/taen-047,ta-en,released,fact,3,NUMBER,0.75%,,,False,False,,frontend
+oracle,5624/taen-047,ta-en,released,fact,4,DATETIME,2025-26,,,False,False,,frontend
+oracle,5624/taen-047,ta-en,released,fact,5,MONEY,₹15K,,,False,False,,frontend
+raw,5624/taen-047,ta-en,released,fact,0,MONEY,"₹1,999/-",,,False,False,,frontend
+raw,5624/taen-047,ta-en,released,fact,1,DATETIME,21.11.2027,,,False,False,,frontend
+raw,5624/taen-047,ta-en,released,fact,2,DATETIME,11/11-க்குள்ள,,,False,False,,frontend
+raw,5624/taen-047,ta-en,released,fact,3,NUMBER,0.75%,,,False,False,,frontend
+raw,5624/taen-047,ta-en,released,fact,4,DATETIME,2025-26,,,False,False,,frontend
+raw,5624/taen-047,ta-en,released,fact,5,MONEY,₹15K,,,False,False,,frontend
+spans@e2e,4860/ta_en_012,ta-en,released,fact,0,MONEY,₹99.50,MONEY,True,True,False,,
+oracle,4860/ta_en_012,ta-en,released,fact,0,MONEY,₹99.50,,,False,False,,frontend
+raw,4860/ta_en_012,ta-en,released,fact,0,MONEY,₹99.50,,,False,False,,frontend
+spans@e2e,4860/ta_en_003,ta-en,released,fact,0,MONEY,"₹18,750",MONEY,True,True,False,,
+spans@e2e,4860/ta_en_003,ta-en,released,fact,1,DATETIME,5-ஆம் தேதி,DATETIME,True,True,False,,
+oracle,4860/ta_en_003,ta-en,released,fact,0,MONEY,"₹18,750",,,False,False,,frontend
+oracle,4860/ta_en_003,ta-en,released,fact,1,DATETIME,5-ஆம் தேதி,,,False,False,,frontend
+raw,4860/ta_en_003,ta-en,released,fact,0,MONEY,"₹18,750",,,False,False,,frontend
+raw,4860/ta_en_003,ta-en,released,fact,1,DATETIME,5-ஆம் தேதி,,,False,False,,frontend
+spans@e2e,7114/P3-T012,ta-en,released,fact,0,MONEY,₹1.5 lakh,MONEY,True,True,False,,
+oracle,7114/P3-T012,ta-en,released,fact,0,MONEY,₹1.5 lakh,,,False,False,,frontend
+raw,7114/P3-T012,ta-en,released,fact,0,MONEY,₹1.5 lakh,,,False,False,,frontend

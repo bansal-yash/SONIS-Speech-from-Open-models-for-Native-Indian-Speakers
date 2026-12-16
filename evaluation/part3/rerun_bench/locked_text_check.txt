@@ -1,0 +1,26 @@
+run | ours: texts that differ from the locked manifest | baseline: texts that differ
+attrs_off | 0 of 50 | -
+codes_native | 27 of 50 | -
+fb_off | 5 of 50 | -
+head_r1 | 0 of 50 | 6 of 50
+head_r2 | 0 of 50 | 8 of 50
+head_r3 | 0 of 50 | 6 of 50
+heard | 0 of 50 | 7 of 50
+heard_asr | 0 of 50 | 7 of 50
+heard_asr_5709 | 0 of 50 | 0 of 50
+heard_asr_submitted | 0 of 50 | 0 of 50
+names_table | 1 of 50 | -
+repairs_off | 0 of 50 | -
+sanitize_off | 0 of 50 | -
+sense_l12base | 0 of 50 | -
+sense_l2r | 0 of 50 | -
+sense_off | 0 of 50 | -
+sense_pair6 | 0 of 50 | -
+short_off | 0 of 50 | -
+tg_C3 | 10 of 50 | -
+tg_C8L | 8 of 50 | -
+tg_depth2 | 15 of 50 | -
+tg_depth4 | 15 of 50 | -
+tg_depth8 | 15 of 50 | -
+xlit_none | 30 of 50 | -
+xlit_top1 | 4 of 50 | -

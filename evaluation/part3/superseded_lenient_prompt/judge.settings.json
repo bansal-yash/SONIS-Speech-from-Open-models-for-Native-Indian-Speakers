@@ -1,0 +1,21 @@
+{
+ "model": "google/gemma-4-31B-it",
+ "temperature": 0,
+ "thinking": false,
+ "decoding": "json_schema (xgrammar, disable_any_whitespace)",
+ "max_tokens": 600,
+ "calls": 568,
+ "errors": 0,
+ "seconds": 160.6,
+ "prompt": "You are the adjudicator of a listening test for a customer-service voice agent in India. The written reply mixes {langs}. Decide whether ONE fact of the reply is said correctly.\n\nThe rules:\n{rules}\n\nWritten reply:\n{reply}\n\nThe fact: \"{span}\" (type: {type})\n\nAccepted readings listed by the contributor, one per line:\n{readings}\n\n{source}\n{candidate}\n\nFirst copy into said_as the words of {what} that say this fact, exactly as written there (empty if the fact is not said). Then give the verdict:\n- \"listed\": those words are the same words in the same order as one accepted reading. Script, spelling, spacing and punctuation do not matter: a Hindi or Tamil word in Roman letters is the same word in its own script, and an English word written in Devanagari or Tamil letters is that English word.\n- \"unlisted_correct\": they are not one of the listed readings, but they say the same value and follow the accepted readings policy above (for example the same number in the other language of the pair).\n- \"wrong\": they say a different value, drop, add or reorder a part, or break the policy above.\n- \"missing\": the fact is not said at all.\nGive a short reason.",
+ "sources": {
+  "text": [
+   "A text-to-speech frontend rewrote the reply into the exact words a voice says. Its rewrite:",
+   "the rewrite"
+  ],
+  "heard": [
+   "A voice read the reply aloud and an automatic speech recogniser wrote down what it heard. The recogniser may write numbers as digits or symbols, which a listener would not do: if it shows this fact in digits or symbols, judge whether its digits and words give the same value and the same parts in the same order as an accepted reading. Its transcript:",
+   "the transcript"
+  ]
+ }
+}

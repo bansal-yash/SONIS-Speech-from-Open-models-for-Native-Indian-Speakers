@@ -1,0 +1,142 @@
+{
+  "scene0": {
+    "duration": 10.9551,
+    "beats": {
+      "open": {
+        "start": 0.25,
+        "end": 10.5051
+      }
+    }
+  },
+  "scene1": {
+    "duration": 37.0064,
+    "beats": {
+      "b1": {
+        "start": 0.25,
+        "end": 12.6118
+      },
+      "b2": {
+        "start": 13.0618,
+        "end": 30.6081
+      },
+      "b3": {
+        "start": 31.0581,
+        "end": 36.5564
+      }
+    }
+  },
+  "scene2": {
+    "duration": 73.3293,
+    "beats": {
+      "b1": {
+        "start": 0.25,
+        "end": 12.4926
+      },
+      "b2": {
+        "start": 12.9426,
+        "end": 29.994
+      },
+      "intro_enroll": {
+        "start": 30.494,
+        "end": 33.0618
+      },
+      "clip_enroll": {
+        "start": 33.3418,
+        "end": 42.4418
+      },
+      "intro_bho_base": {
+        "start": 42.8918,
+        "end": 46.6808
+      },
+      "clip_bho_base": {
+        "start": 46.9408,
+        "end": 54.9408
+      },
+      "intro_bho_ours": {
+        "start": 55.3408,
+        "end": 56.5294
+      },
+      "clip_bho_ours": {
+        "start": 56.7894,
+        "end": 66.7894
+      },
+      "bridge": {
+        "start": 67.2394,
+        "end": 72.9292
+      }
+    }
+  },
+  "scene3": {
+    "duration": 117.6873,
+    "beats": {
+      "b1": {
+        "start": 0.25,
+        "end": 14.8098
+      },
+      "b2": {
+        "start": 15.2598,
+        "end": 30.6213
+      },
+      "intro_a_base": {
+        "start": 31.0712,
+        "end": 35.5846
+      },
+      "clip_a_base": {
+        "start": 35.8446,
+        "end": 49.5527
+      },
+      "intro_a_ours": {
+        "start": 49.9727,
+        "end": 51.5882
+      },
+      "clip_a_ours": {
+        "start": 51.8482,
+        "end": 64.1982
+      },
+      "intro_b_base": {
+        "start": 64.6482,
+        "end": 68.3982
+      },
+      "clip_b_base": {
+        "start": 68.6582,
+        "end": 77.9582
+      },
+      "intro_b_ours": {
+        "start": 78.3582,
+        "end": 80.1128
+      },
+      "clip_b_ours": {
+        "start": 80.3728,
+        "end": 88.3728
+      },
+      "rare": {
+        "start": 89.7228,
+        "end": 90.6545
+      },
+      "intro_fail": {
+        "start": 91.1045,
+        "end": 95.6543
+      },
+      "clip_c_ours": {
+        "start": 95.9343,
+        "end": 98.0343
+      },
+      "proof": {
+        "start": 99.0843,
+        "end": 107.1623
+      },
+      "funfact": {
+        "start": 108.3123,
+        "end": 116.1873
+      },
+      "silence": {
+        "start": 107.1623,
+        "end": 108.1623
+      },
+      "hit": {
+        "start": 108.1623,
+        "end": 108.1623
+      }
+    }
+  }
+}

@@ -1,0 +1,49 @@
+== 1. hashes 15:59:44
+all hashes match; arms copied: zs_cascade no_lora no_donor base_seedvc no_chunk voice_gain_baseline
+host: one A100-SXM4-80GB GPU of the cluster (PBS); python: the fresh Part 2 environment (part2/environment/pip_freeze.txt)
+NVIDIA A100-SXM4-80GB, 595.71.05
+== 2. measure 15:59:50
+measure real part 0/1: 75 rows (0 missing) -> ps/parts/real_0of1.csv
+measure final part 0/1: 75 rows (0 missing) -> ps/parts/final_0of1.csv
+measure zero_shot part 0/1: 75 rows (0 missing) -> ps/parts/zero_shot_0of1.csv
+measure zs_cascade part 0/1: 75 rows (0 missing) -> ps/parts/zs_cascade_0of1.csv
+measure no_lora part 0/1: 75 rows (0 missing) -> ps/parts/no_lora_0of1.csv
+measure no_donor part 0/1: 75 rows (0 missing) -> ps/parts/no_donor_0of1.csv
+measure base_seedvc part 0/1: 75 rows (0 missing) -> ps/parts/base_seedvc_0of1.csv
+measure no_chunk part 0/1: 75 rows (0 missing) -> ps/parts/no_chunk_0of1.csv
+measure voice_gain_baseline part 0/1: 75 rows (0 missing) -> ps/parts/voice_gain_baseline_0of1.csv
+== 3. aggregate against zero_shot 16:14:59
+               final speaker_similarity   points 2.000 (measured 2.000 [1.993, 2.000]; missing outputs 0)
+               final intelligibility      points 1.495 (measured 1.495 [1.459, 1.500]; missing outputs 0)
+           zero_shot speaker_similarity   points 2.000 (measured 2.000 [2.000, 2.000]; missing outputs 0)
+           zero_shot intelligibility      points 1.468 (measured 1.468 [1.426, 1.493]; missing outputs 0)
+          zs_cascade speaker_similarity   points 2.000 (measured 2.000 [1.993, 2.000]; missing outputs 0)
+          zs_cascade intelligibility      points 1.480 (measured 1.480 [1.417, 1.500]; missing outputs 0)
+             no_lora speaker_similarity   points 1.999 (measured 1.999 [1.993, 2.000]; missing outputs 0)
+             no_lora intelligibility      points 1.477 (measured 1.477 [1.407, 1.500]; missing outputs 0)
+            no_donor speaker_similarity   points 2.000 (measured 2.000 [2.000, 2.000]; missing outputs 0)
+            no_donor intelligibility      points 1.475 (measured 1.475 [1.442, 1.497]; missing outputs 0)
+         base_seedvc speaker_similarity   points 2.000 (measured 2.000 [1.996, 2.000]; missing outputs 0)
+         base_seedvc intelligibility      points 1.497 (measured 1.497 [1.465, 1.500]; missing outputs 0)
+            no_chunk speaker_similarity   points 2.000 (measured 2.000 [1.993, 2.000]; missing outputs 0)
+            no_chunk intelligibility      points 1.495 (measured 1.495 [1.459, 1.500]; missing outputs 0)
+ voice_gain_baseline speaker_similarity   points 1.999 (measured 1.999 [1.992, 2.000]; missing outputs 0)
+ voice_gain_baseline intelligibility      points 1.489 (measured 1.489 [1.436, 1.500]; missing outputs 0)
+-> ps/REPORT.md, ps_measures.csv, points.csv, details_*.csv
+== 4. aggregate against final 16:15:03
+           zero_shot speaker_similarity   points 2.000 (measured 2.000 [2.000, 2.000]; missing outputs 0)
+           zero_shot intelligibility      points 1.468 (measured 1.468 [1.426, 1.493]; missing outputs 0)
+          zs_cascade speaker_similarity   points 2.000 (measured 2.000 [1.993, 2.000]; missing outputs 0)
+          zs_cascade intelligibility      points 1.480 (measured 1.480 [1.417, 1.500]; missing outputs 0)
+             no_lora speaker_similarity   points 1.999 (measured 1.999 [1.993, 2.000]; missing outputs 0)
+             no_lora intelligibility      points 1.477 (measured 1.477 [1.407, 1.500]; missing outputs 0)
+            no_donor speaker_similarity   points 2.000 (measured 2.000 [2.000, 2.000]; missing outputs 0)
+            no_donor intelligibility      points 1.475 (measured 1.475 [1.442, 1.497]; missing outputs 0)
+         base_seedvc speaker_similarity   points 2.000 (measured 2.000 [1.996, 2.000]; missing outputs 0)
+         base_seedvc intelligibility      points 1.497 (measured 1.497 [1.465, 1.500]; missing outputs 0)
+            no_chunk speaker_similarity   points 2.000 (measured 2.000 [1.993, 2.000]; missing outputs 0)
+            no_chunk intelligibility      points 1.495 (measured 1.495 [1.459, 1.500]; missing outputs 0)
+ voice_gain_baseline speaker_similarity   points 1.999 (measured 1.999 [1.992, 2.000]; missing outputs 0)
+ voice_gain_baseline intelligibility      points 1.489 (measured 1.489 [1.436, 1.500]; missing outputs 0)
+-> ps_vs_final/REPORT.md, ps_measures.csv, points.csv, details_*.csv
+== done 16:15:06

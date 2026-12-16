@@ -1,0 +1,21 @@
+{
+ "model": "google/gemma-4-31B-it",
+ "temperature": 0,
+ "thinking": false,
+ "decoding": "json_schema (xgrammar, disable_any_whitespace)",
+ "max_tokens": 900,
+ "calls": 568,
+ "errors": 0,
+ "seconds": 303.0,
+ "prompt": "You are the adjudicator of a listening test for a customer-service voice agent in India. The written reply mixes {langs}. Decide whether ONE fact of the reply is said correctly.\n\nThe rules:\n{rules}\n\nWritten reply:\n{reply}\n\nThe fact: \"{span}\" (type: {type})\n\nAccepted readings listed by the contributor, one per line:\n{readings}\n\n{source}\n{candidate}\n\nWork in this order and fill every field:\n1. said_as: copy the words of {what} that say this fact, exactly as written there (empty if the fact is not said). Case endings or particles that the written reply itself joins to the fact (for example Tamil -க்குள் \"by\" or Hindi \"तक\") belong to the sentence: leave them out.\n2. closest_reading: the accepted reading closest to said_as, copied from the list.\n3. other_language_words: every word of said_as that is neither {lang_words} nor English, or \"none\". English words count as English in any script (for example फाइव or ஃபைவ் is \"five\"). A Hindi word in a Tamil and English reply, or a Tamil word in a Hindi and English reply, is another language: a listener of this pair would not understand it.\n4. missing_or_changed_parts: compare said_as with closest_reading part by part (each number, the currency word, each unit such as feet or inches, the day, the month, the year, each character of an ID). Write every part that is missing, added, changed in value or moved, or \"none\". A different word for the same part in the other language of the pair, or in a policy-allowed form (a cardinal for an ordinal day, natural digit groups of two in an ID), is not a change.\n5. verdict:\n- \"listed\": other_language_words is none, missing_or_changed_parts is none, and said_as is the same words in the same order as closest_reading. Script, spelling, spacing and punctuation do not matter: a Hindi or Tamil word in Roman letters is the same word in its own script, and an English word written in Devanagari or Tamil letters is that English word.\n- \"unlisted_correct\": other_language_words is none, missing_or_changed_parts is none, the words differ from every listed reading, and they follow the accepted readings policy above.\n- \"wrong\": any other-language word, any missing, added, changed or moved part, or anything the policy above does not accept.\n- \"missing\": the fact is not said at all.\n6. reason: one short sentence.",
+ "sources": {
+  "text": [
+   "A text-to-speech frontend rewrote the reply into the exact words a voice says. Its rewrite:",
+   "the rewrite"
+  ],
+  "heard": [
+   "A voice read the reply aloud and an automatic speech recogniser wrote down what it heard. The recogniser may write numbers as digits or symbols, which a listener would not do: if it shows this fact in digits or symbols, judge whether its digits and words give the same value and the same parts in the same order as an accepted reading. Its transcript:",
+   "the transcript"
+  ]
+ }
+}

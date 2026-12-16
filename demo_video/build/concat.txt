@@ -1,0 +1,4 @@
+file 'C:\RIME_PART1\demo_video\build\scene0_open.mp4'
+file 'C:\RIME_PART1\demo_video\build\scene1_part1.mp4'
+file 'C:\RIME_PART1\demo_video\build\scene2_part2.mp4'
+file 'C:\RIME_PART1\demo_video\build\scene3_part3.mp4'

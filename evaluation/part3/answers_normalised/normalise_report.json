@@ -1,0 +1,135 @@
+{
+ "1960": {
+  "files": [
+   "rime_part3_hinglish_50_reviewed.csv",
+   "rime_part3_tanglish_50_reviewed.csv"
+  ],
+  "replies_selected": 5,
+  "facts_in_team_file": 341,
+  "selected_replies_without_facts": [],
+  "selected_replies_absent_from_files": []
+ },
+ "2152": {
+  "files": [
+   "accepted_readings.csv",
+   "name_pronuciations.csv"
+  ],
+  "replies_selected": 4,
+  "facts_in_team_file": 141,
+  "selected_replies_without_facts": [],
+  "selected_replies_absent_from_files": []
+ },
+ "2259": {
+  "files": [
+   "accepted_readings.csv",
+   "*_name.wav"
+  ],
+  "replies_selected": 2,
+  "facts_in_team_file": 287,
+  "selected_replies_without_facts": [],
+  "selected_replies_absent_from_files": []
+ },
+ "3089": {
+  "files": [
+   "readings.csv"
+  ],
+  "replies_selected": 3,
+  "facts_in_team_file": 193,
+  "selected_replies_without_facts": [],
+  "selected_replies_absent_from_files": []
+ },
+ "3962": {
+  "files": [
+   "accepted_readings.csv"
+  ],
+  "replies_selected": 2,
+  "facts_in_team_file": 200,
+  "selected_replies_without_facts": [],
+  "selected_replies_absent_from_files": []
+ },
+ "4860": {
+  "files": [
+   "answers.docx (table 2)"
+  ],
+  "replies_selected": 5,
+  "facts_in_team_file": 223,
+  "selected_replies_without_facts": [],
+  "selected_replies_absent_from_files": []
+ },
+ "5624": {
+  "files": [
+   "facts_hi-en.jsonl",
+   "facts_ta-en.jsonl"
+  ],
+  "replies_selected": 5,
+  "facts_in_team_file": 512,
+  "selected_replies_without_facts": [],
+  "selected_replies_absent_from_files": []
+ },
+ "5709": {
+  "files": [
+   "100 per-reply .json files"
+  ],
+  "replies_selected": 4,
+  "facts_in_team_file": 402,
+  "selected_replies_without_facts": [],
+  "selected_replies_absent_from_files": []
+ },
+ "6522": {
+  "files": [
+   "accepted_readings.csv",
+   "names.csv"
+  ],
+  "replies_selected": 4,
+  "facts_in_team_file": 330,
+  "selected_replies_without_facts": [],
+  "selected_replies_absent_from_files": []
+ },
+ "7114": {
+  "files": [
+   "readings/accepted_readings.jsonl"
+  ],
+  "replies_selected": 2,
+  "facts_in_team_file": 108,
+  "selected_replies_without_facts": [],
+  "selected_replies_absent_from_files": []
+ },
+ "7669": {
+  "files": [
+   "readings.csv"
+  ],
+  "replies_selected": 6,
+  "facts_in_team_file": 224,
+  "selected_replies_without_facts": [],
+  "selected_replies_absent_from_files": []
+ },
+ "8914": {
+  "files": [
+   "accepted_readings.csv",
+   "names.csv"
+  ],
+  "replies_selected": 1,
+  "facts_in_team_file": 80,
+  "selected_replies_without_facts": [],
+  "selected_replies_absent_from_files": []
+ },
+ "9309": {
+  "files": [
+   "accepted_readings.csv"
+  ],
+  "replies_selected": 3,
+  "facts_in_team_file": 363,
+  "selected_replies_without_facts": [],
+  "selected_replies_absent_from_files": []
+ },
+ "9984": {
+  "files": [
+   "accepted_readings_hi.jsonl",
+   "accepted_readings_ta.jsonl"
+  ],
+  "replies_selected": 4,
+  "facts_in_team_file": 252,
+  "selected_replies_without_facts": [],
+  "selected_replies_absent_from_files": []
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "system": "baseline_clean@e2e",
+ "n": 50,
+ "seconds": 0.00973963737487793,
+ "ms_per_reply": 0.1947927474975586,
+ "errors": 0,
+ "model": "sarvam-m",
+ "url": "http://127.0.0.1:18820/v1",
+ "revision": "01534a53c46f2788e392dbb3d994e0fa8f04d3fd",
+ "decode": "Appendix C: the prompt as the only user message, no system message, thinking off, greedy, at most 1024 new tokens; output = the completion with special tokens removed (vLLM), then the 'Here is ...:' preamble, trailing notes and quotes cut (clean_reply)",
+ "notes_dropped": 0
+}

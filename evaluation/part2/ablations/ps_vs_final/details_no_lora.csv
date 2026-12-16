@@ -1,0 +1,76 @@
+source,item_id,lang,path,missing,hyp,cer,sim,dur
+no_lora,1960/t01_english_s2,en,arms/no_lora/1960/t01_english_s2.wav,0,I didn't have breakfast this morning because I was running late. Now I'm feeling very hungry.,0.0,0.9589678049087524,5.49
+no_lora,1960/t01_english_s9,en,arms/no_lora/1960/t01_english_s9.wav,0,"I'm going to meet an old friend tomorrow. We haven't seen each other in a long time, so we have a lot to talk about.",0.0,0.952538251876831,5.86
+no_lora,1960/t01_tamil_s5,ta,arms/no_lora/1960/t01_tamil_s5.wav,0,இன்று வாணிலே மிகவும் அருமையாக இருக்கிறது. காலையிலிருந்து குளிருந்த காற்று வீசிகிறது. வாணத்திலும் மேகங்கள் காணப்படுகின்றன.,0.0423728813559322,0.9521499872207642,7.6
+no_lora,1960/t02_tamil_s13,ta,arms/no_lora/1960/t02_tamil_s13.wav,0,என் கைப்பேசியின் வின்கலம் தீரப் போகிறது. உன்னிடம் மின்னிட்டு இருக்கிறதா.,0.0869565217391304,0.9771442413330078,4.639958333333333
+no_lora,1960/t03_english_s12,en,arms/no_lora/1960/t03_english_s12.wav,0,I've been waiting for you for a long time. Why haven't you arrived yet?,0.0,0.9719319343566896,4.59
+no_lora,1960/t03_hindi_s11,hi,arms/no_lora/1960/t03_hindi_s11.wav,0,"मुझे बहुत भूख लगी है, सुबह से मैंने कुछ भी नहीं खाया है",0.0,0.9742354154586792,4.24
+no_lora,2152/sent_01,ta,arms/no_lora/2152/sent_01.wav,0,பழக்கடையில் பழுத்த பழம் கேட்ட பழணிக்கி பழுக்காத பழத்தையே பழுத்த பழம் என்று கொடுத்தார்கள்.,0.0581395348837209,0.9294978380203248,7.11
+no_lora,2152/sent_48,hi,arms/no_lora/2152/sent_48.wav,0,दर्जी ने फिरोजी कुर्ते की सिल्वटे सवार कर उसकी ढीली सिलाई फिर से ठीक की,0.0945945945945946,0.9840714335441588,5.3
+no_lora,2152/sent_53,ta,arms/no_lora/2152/sent_53.wav,0,பள்ளிக்குச் செல்லும் பிள்ளைகளுக்காக வள்ளி பல்லமான பாதையை தவிர்த்து வேறொரு வழியை தேர்ந்தெடுத்தாள்.,0.06,0.9606188535690308,7.4
+no_lora,2152/sent_56,ta,arms/no_lora/2152/sent_56.wav,0,"அண்ணன் என்னையில் புரித்த பணியாரங்களை எண்ணிக் கொண்டிருந்த தங்கை, எண்ணிக்கையை மறந்து மீண்டும் எண்ணைத் தொடங்கினாள்.",0.0555555555555555,0.934667706489563,8.5
+no_lora,2259/spk02_en_003,en,arms/no_lora/2259/spk02_en_003.wav,0,Measure 1 cup of white flour before adding the dried lavender flower petals.,0.0389610389610389,0.9583933353424072,6.89
+no_lora,2259/spk02_en_006,en,arms/no_lora/2259/spk02_en_006.wav,0,Can you see the sea that is calm and blue?,0.0,0.9421150088310242,3.4
+no_lora,2259/spk03_ta_005,ta,arms/no_lora/2259/spk03_ta_005.wav,0,ஆமாம் மேம் பேர்க்கோடு அட்டர்ஸ் எக்ஜம் பாட்க்கும் அப்புறம் வெப்சைட் WWW எக்ஜம் பாட்க்கும் வந்தான்,0.5842696629213483,0.9769386053085328,5.6
+no_lora,2259/spk03_ta_008,ta,arms/no_lora/2259/spk03_ta_008.wav,0,எந்த பிரச்சனையும் இல்ல. நான் இங்கே ரொம்ப பாதுகாப்பா இருக்கேன்.,0.0169491525423728,0.9681836366653442,3.92
+no_lora,3089/A_ta_06,ta,arms/no_lora/3089/A_ta_06.wav,0,நான் கேமராவை பயன்படுத்தும் போதெல்லாம் என் கைபேசியின் பேட்டரி மிக விரைவாக தீர்ந்து விடுகிறது. அதனால் சார்ஜரை எப்போதும் எடுத்து செல்வேன்.,0.0,0.9721816778182985,8.1
+no_lora,3089/B_hi_06,hi,arms/no_lora/3089/B_hi_06.wav,0,आज खाना बहुत स्वादिष्ट बनाया है अगर दाल बची हो तो मुझे थोड़ी और दे दो,0.0,0.9736257791519164,4.96
+no_lora,3089/C_hi_09,hi,arms/no_lora/3089/C_hi_09.wav,0,सुन कृपया अपना सामान ध्यान से रखें और टिकट जांच होने तक संबाल कर रखें,0.1975308641975308,0.9697521328926086,6.32
+no_lora,3962/spk1_en_10,en,arms/no_lora/3962/spk1_en_10.wav,0,"The invoice read, Total due 1250 including GST, payable by 30.06.",0.0161290322580645,0.9682196378707886,9.6
+no_lora,3962/spk1_ta_3,ta,arms/no_lora/3962/spk1_ta_3.wav,0,வச்சிருக்காங்க அது முன்னாடி ஒரு நூலகத்திலிருந்து எடுத்த புத்தகத்தை படித்து முடிப்பதற்குள் அதற்கான கடைசி தேதியும் நெருங்கி விட்டது என்பதை அவள் கவனிக்கவில்லை.,0.2936507936507936,0.9507669806480408,11.4
+no_lora,3962/spk1_ta_7,ta,arms/no_lora/3962/spk1_ta_7.wav,0,பேரிந்து வருவதற்குள் கடைக்குச் சென்று தேவையான பொருட்களை வாங்கி விடலாம் என்று நினைத்தோம். ஆனால் எதிர்பாராத விதமாக மழைப்பைய தொடங்கியது.,0.0601503759398496,0.9296368956565856,11.290041666666667
+no_lora,3962/spk1_ta_8,ta,arms/no_lora/3962/spk1_ta_8.wav,0,ரயில் நிலையத்தில் அறிவிக்கப்பட்ட நேரத்தை நம்பி வந்த பயணிகள் ரயில் தாமதமாக வருவதை கேட்டு ஒருவருக்கொருவர் பேசிக் கொண்டிருந்தார்கள்.,0.0232558139534883,0.9284770488739014,11.8
+no_lora,3962/spk1_ta_9,ta,arms/no_lora/3962/spk1_ta_9.wav,0,என்னுடைய தேர்வு இல்லாய் ஒரே ஒண்டா ஒண்ணாண்டா வட்டன. அந்த அன்று காலை ஒண்டா ஒண்ண மணிக்கு தொடங்கி மதியம் ஒண்டா ஒண்ண மணிக்கு முடிவடைகிறது.,0.6666666666666666,0.943167805671692,10.9
+no_lora,3962/spk2_hi_2,hi,arms/no_lora/3962/spk2_hi_2.wav,0,दुकार में दूलिस्तीरी पांच की विशेष पेसकश रखी है लेकिन एक सामान की कीमत दो समिचौली है,0.3943661971830985,0.9793260097503662,6.8
+no_lora,3962/spk2_ta_6,ta,arms/no_lora/3962/spk2_ta_6.wav,0,தத்தி தத்திச் என்ற தட்டான் திடீரென்று தாழ்வான தண்ணீர் தொட்டியின் விளிம்பில் வந்து அமர்ந்தது.,0.0625,0.9754730463027954,7.5
+no_lora,3962/spk2_ta_7,ta,arms/no_lora/3962/spk2_ta_7.wav,0,அலவான அளவில் அழகான அலங்காரங்களை அமைத்தால் அந்த அறை இன்னும் அழகாக தெரியும்.,0.04,0.94481098651886,6.699958333333333
+no_lora,3962/spk3_en_10,en,arms/no_lora/3962/spk3_en_10.wav,0,"The vegetable vendor insisted the tomatoes were fresher than yesterday's, which was clearly untrue.",0.0,0.9863649606704712,6.699958333333333
+no_lora,3962/spk3_en_3,en,arms/no_lora/3962/spk3_en_3.wav,0,"Kaleidoscopic lighting, rhythmic drumming, and an unexpectedly quiet crowd made the festival's opening ceremony memorable.",0.0,0.9846457242965698,8.36
+no_lora,3962/spk3_hi_1,hi,arms/no_lora/3962/spk3_hi_1.wav,0,ध्यान से सुनो उसने कहा था पत्ता पता नहीं दोनों सबदों का अर्थलग है,0.0588235294117647,0.9614715576171876,4.76
+no_lora,3962/spk3_hi_9,hi,arms/no_lora/3962/spk3_hi_9.wav,0,मा ने घबरा कर पूछा यदि बाहर का तापमान अंजग्रेज हो और पानी केवल दस ग्रेज पर हो तो क्या करना चाहिए?,0.2045454545454545,0.9882901906967164,6.76
+no_lora,4860/SP1_EN7,en,arms/no_lora/4860/SP1_EN7.wav,0,Please submit the completed application form along with the required support documents.,0.0,0.9402347207069396,5.04
+no_lora,4860/SP2_HI1,hi,arms/no_lora/4860/SP2_HI1.wav,0,मैच शुरू होने से पहले मैधान पहुँच जाएं वरना अच्छी जगह नहीं मिलेगी,0.0307692307692307,0.97613787651062,4.04
+no_lora,4860/SP2_HI10,hi,arms/no_lora/4860/SP2_HI10.wav,0,सार्वजनिक उद्यान में प्रवेश केवल निर्धारित समय के दोरान ही अनुमत है,0.0149253731343283,0.977549970149994,4.44
+no_lora,4860/SP2_HI4,hi,arms/no_lora/4860/SP2_HI4.wav,0,मेरी बस दस मिनट देर से आई इसलिए पहली कक्षा चूट गई,0.0204081632653061,0.9845755100250244,3.56
+no_lora,5624/spk_en_ta_06,ta,arms/no_lora/5624/spk_en_ta_06.wav,0,நேற்றவு வீட்டில் வைப்ஐ சரியாக வேலை செய்யாததால் மகன் பக்கத்து வீட்டின் பாஸ்வேடை கேட்டு வாங்கி விடியும் வரை படம் பார்த்துக்கொண்டிருந்தான்.,0.0638297872340425,0.9860692024230956,8.5
+no_lora,5624/spk_en_ta_09,ta,arms/no_lora/5624/spk_en_ta_09.wav,0,அலுவலகத்தில் நேற்று கூட்டம் நீண்ட நேரம் நடந்ததால் ஊலியர்கள் மாலை பாமதமாகத்தான் வீடு திருமினார்கள்.,0.0404040404040404,0.9716561436653136,6.68
+no_lora,5624/spk_ta_en_04,en,arms/no_lora/5624/spk_ta_en_04.wav,0,The Wadal Kujambu we read about online took the whole afternoon to prepare.,0.0657894736842105,0.9193100333213806,4.0
+no_lora,5624/spk_ta_hi_10,hi,arms/no_lora/5624/spk_ta_hi_10.wav,0,गरीब जमदार ने खाली खजाने का राज चिपा कर खुसी खुसी फकीर को जेवर दे दिये।,0.25,0.9646210670471193,4.92
+no_lora,5709/en3_6,en,arms/no_lora/5709/en3_6.wav,0,The pharmacy is open on Sundays but the pharmacist usually leaves before sunset. So come in the afternoon.,0.0,0.9659708738327026,8.1
+no_lora,5709/hi2_7,hi,arms/no_lora/5709/hi2_7.wav,0,मौसम विभाग ने चेतावनी दी है कि अगले सब्ता पहाडी इलाकों में भारी हिमपात की संभावना है,0.0459770114942528,0.9505211114883424,5.24
+no_lora,5709/hi3_3,hi,arms/no_lora/5709/hi3_3.wav,0,उसने अपनी गलती मानी और भविश्य में हमेशा सावधान रहने का पक्का वादा सबके सामने किया।,0.024390243902439,0.9794816970825196,7.0
+no_lora,5709/ta1_7,ta,arms/no_lora/5709/ta1_7.wav,0,குமரிக்கண்டம் என்ற பெரிய நிலப்பறப்பு கடலுக்குள் மூழ்கி விட்டது என்று பலங்கதைகள் சொல்கின்றன.,0.0337078651685393,0.9747318029403688,7.3
+no_lora,6522/spk1_ref_hi_04,hi,arms/no_lora/6522/spk1_ref_hi_04.wav,0,मिश्रण का अनुपात 2.5 के अनुपात में ओ रखने के बाद 11.15 बजे मशीन में नेरो पॉइंट पाइंचल गोल मिलाया गया,0.2117647058823529,0.9555663466453552,10.4
+no_lora,6522/spk1_ref_ta_04,ta,arms/no_lora/6522/spk1_ref_ta_04.wav,0,"நீ நேற்று இரவு நாரி திண்டக்குத்தான் வீட்டுக்கு வந்தாயா, இல்லை யொக்குதக்குப் பிரிந்தக்கா?",0.492063492063492,0.9572402238845824,7.9
+no_lora,6522/spk1_ref_ta_06,ta,arms/no_lora/6522/spk1_ref_ta_06.wav,0,இன்னின் கட்டணம் தீனிய நாளியவன எட்ட ஐம்சின் அதில் எட்ட பொய்ன் ஐம்சாம்த வரி சேர்த்து மொத்தம் தீனினஜ எண்ணவன சம்னி சீனின நாளினார் கட்ட வேண்டும்.,1.1506849315068493,0.9595229625701904,10.6
+no_lora,6522/spk1_ref_ta_09,ta,arms/no_lora/6522/spk1_ref_ta_09.wav,0,ரைல் 21 இம்பம் நேட்டத்துக்கு புரப்பட்டு மறு நாள் மேறோம் மேறோம் மேறோம் நேட்துக்கு அடுத்த நிலையத்தை அடைந்தது.,0.7142857142857143,0.9513585567474364,9.0
+no_lora,6522/spk3_ref_hi_03,hi,arms/no_lora/6522/spk3_ref_hi_03.wav,0,"हवा का दबाव 5.55 दर्ज करने के बाद, दोदे पन्ना बजे मौसम बुलेटिन जारी किया गया।",0.1971830985915492,0.9781808257102966,6.3
+no_lora,6522/spk3_ref_hi_06,hi,arms/no_lora/6522/spk3_ref_hi_06.wav,0,वित्य घाटा बोर्ड अन्चो पंच से साथ पांच यूश्ती होने पर बोर्ड ने चारा पन्ना बजे अपातकालीन बैठक बुलाई,0.6666666666666666,0.9819679260253906,6.97
+no_lora,6522/spk3_ref_hi_07,hi,arms/no_lora/6522/spk3_ref_hi_07.wav,0,गोल का फी एच मान आपपांस मिलने पर वैज्ञानिक ने आपपांस बजे माप लिया,0.3272727272727272,0.985328197479248,4.86
+no_lora,7114/spk01_en_04,en,arms/no_lora/7114/spk01_en_04.wav,0,"One day, he meets a mysterious person who completely changes the way he thinks.",0.0,0.9490100145339966,5.699958333333333
+no_lora,7114/spk01_en_08,en,arms/no_lora/7114/spk01_en_08.wav,0,"It teaches us that money, expensive things and a comfortable life cannot always make us happy.",0.0,0.980607807636261,6.9
+no_lora,7114/spk01_ta_01,ta,arms/no_lora/7114/spk01_ta_01.wav,0,தமிழ் எனக்கு ரொம்ப பிடித்த ஒரு அழகான மொழி.,0.0,0.9597275257110596,3.0
+no_lora,7114/spk02_hi_08,hi,arms/no_lora/7114/spk02_hi_08.wav,0,बारिश में चाय पीना अच्छा लगता है,0.0,0.9274734258651732,2.3
+no_lora,7114/spk02_hi_09,hi,arms/no_lora/7114/spk02_hi_09.wav,0,कभी कभी बहुत तेज बारिश होती है,0.032258064516129,0.9413955211639404,2.36
+no_lora,7114/spk03_hi_02,hi,arms/no_lora/7114/spk03_hi_02.wav,0,आस्मान में काले बादल आते हैं,0.037037037037037,0.9751017689704896,2.0
+no_lora,7669/spk1_en_07,en,arms/no_lora/7669/spk1_en_07.wav,0,The parrot next door has learned to imitate the doorbell perfectly.,0.0,0.9567627906799316,4.3
+no_lora,7669/spk1_en_10,en,arms/no_lora/7669/spk1_en_10.wav,0,The mangoes this season are smaller but much sweeter than last year's.,0.0,0.9807499647140504,4.399958333333333
+no_lora,7669/spk1_ta_08,ta,arms/no_lora/7669/spk1_ta_08.wav,0,உண்மையை சொன்னால் பெரிய கடையை விட தெருமுனை சிறு கடையில் காய்கெடி வாங்கவே எனக்கு பிடிக்கும்.,0.0851063829787234,0.9783854484558104,6.199958333333333
+no_lora,7669/spk2_en_05,en,arms/no_lora/7669/spk2_en_05.wav,0,The library extended its hours during exam week. So the students are thrilled.,0.0,0.980980098247528,6.07
+no_lora,7669/spk2_hi_03,hi,arms/no_lora/7669/spk2_hi_03.wav,0,अखिरकार बरसात आ गई पूरे शहर में गीली मिट्टी की खुश्बू फैल गई है,0.032258064516129,0.9673755168914796,5.8
+no_lora,8914/S01_EN_006,en,arms/no_lora/8914/S01_EN_006.wav,0,The Auto RJ-19 CA4037 wanted 50 Rs but we agreed on 40.,0.2461538461538461,0.9686865210533142,7.0
+no_lora,8914/S02_EN_001,en,arms/no_lora/8914/S02_EN_001.wav,0,What time should we leave tomorrow in vehicle MH12DE CINI 456 to avoid the morning traffic?,0.0795454545454545,0.9700521230697632,9.26
+no_lora,8914/S02_EN_002,en,arms/no_lora/8914/S02_EN_002.wav,0,Grandma Bhairavi is teaching the kids to make chapatis.,0.0,0.971000075340271,4.699958333333333
+no_lora,9309/speaker1_english_06,en,arms/no_lora/9309/speaker1_english_06.wav,0,We went to... Actually no. First we stopped at Sri Perumbudur for breakfast. Then went to Sri Varadaraja Perumal Temple.,0.0088495575221238,0.9801278710365297,10.449958333333331
+no_lora,9309/speaker2_hindi_08,hi,arms/no_lora/9309/speaker2_hindi_08.wav,0,"दाल में हल्दी, जीरा, अजवाइन, हींग, मेथी बस इतना डालो ज्यादा मसाला नहीं",0.0149253731343283,0.9849562644958496,6.699958333333333
+no_lora,9309/speaker2_hindi_09,hi,arms/no_lora/9309/speaker2_hindi_09.wav,0,मौसी के साथ बेंगलूरू मैसूरू एक्सप्रेस स्वे से स्री चामुन देशवरी देवी मंदिर गए लोटकर करनाटक बिसी बेले बात खाया।,0.2452830188679245,0.9868686199188232,10.0
+no_lora,9309/speaker3_hindi_04,hi,arms/no_lora/9309/speaker3_hindi_04.wav,0,अठारा रुपे की चाय और बतिस रुपे का समोसा उफ कितना महंगा हो गया सब,0.1408450704225352,0.9747338891029358,6.699958333333333
+no_lora,9309/speaker3_tamil_02,ta,arms/no_lora/9309/speaker3_tamil_02.wav,0,அப்பல் பங்குணி உத்திரத்துக்கு அருள்மிகு ஜம்புகேச்வரர் அகிலாண்டேச்வரி கோவில்ல ச்பேச்யல தரிசனம் 150 ரூபாயாம் அப்புறம் 2 மணி நேரம் வரிசை வேற,0.2411347517730496,0.9728466272354126,14.9
+no_lora,9309/speaker3_tamil_09,ta,arms/no_lora/9309/speaker3_tamil_09.wav,0,இன்னிக்கு சமையல் வாழைக்காய் பொடிமாச் முருங்கைக்காய் சாம்பார் கொத்தமல்லி தொகையல் அவ்வளோதான் சீக்கிரம் வாங்க,0.087719298245614,0.9725993871688844,12.3
+no_lora,9984/Speaker_1_en_08,en,arms/no_lora/9984/Speaker_1_en_08.wav,0,Particularly precarious circumstances necessitated simultaneous negotiations between six multilingual ambassadors.,0.0,0.961170494556427,5.92
+no_lora,9984/Speaker_1_en_09,en,arms/no_lora/9984/Speaker_1_en_09.wav,0,The buoyant buoy drifted diagonally through turbulent waterways despite intermittent squalls.,0.0,0.9425296783447266,4.76
+no_lora,9984/Speaker_1_hi_04,hi,arms/no_lora/9984/Speaker_1_hi_04.wav,0,दृष्टीन वृद्ध ने चिकित्सक से दृष्टी और सृष्टी के बीच अंतर पूछा।,0.0625,0.9539088606834412,3.76
+no_lora,9984/Speaker_2_ta_10,ta,arms/no_lora/9984/Speaker_2_ta_10.wav,0,பெரிய வகைச்சர்க்களின் பொருளையும் உச்சரிப்பையும் புரிந்துகொள்ளாமல் அவற்றை வேகமாக வாசிப்பது தவறான விளக்கங்களுக்கு வழிவகுக்கும்.,0.048780487804878,0.9738141298294068,7.5
+no_lora,9984/Speaker_3_en_02,en,arms/no_lora/9984/Speaker_3_en_02.wav,0,"Oh, had you realized, Ximena whispered, that the pharmaceutical laboratory had misidentified the supposedly harmless chemical?",0.0336134453781512,0.979968249797821,7.89
+no_lora,9984/Speaker_3_en_04,en,arms/no_lora/9984/Speaker_3_en_04.wav,0,"Though thoroughly frustrated, Dr. Sheikh questioned whether the patient's inexplicable symptoms were genuinely neurological.",0.0,0.9800814390182496,8.76
+no_lora,9984/Speaker_3_en_08,en,arms/no_lora/9984/Speaker_3_en_08.wav,0,"The nocturnal orchestra produced piercing whistles, guttural murmurs, brittle rattles, and peculiar resonances beneath the cavernous observatory.",0.0,0.9889403581619264,10.16

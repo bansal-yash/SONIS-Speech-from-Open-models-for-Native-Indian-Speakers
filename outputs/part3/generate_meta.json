@@ -1,0 +1,141 @@
+{
+  "appendix_c_prompt_sha256": "fd58d95d754184495e747e3db3dcb0d20c87c0eec1a8f10fded7855868f5684a",
+  "argv": [
+    "-m",
+    "eval.runner.generate",
+    "--inputs",
+    "replies.csv",
+    "--seed",
+    "20261203",
+    "--prompt-dir",
+    "voice",
+    "--out",
+    "part3",
+    "--system",
+    "both",
+    "--exclude-team",
+    "8511",
+    "--speaker-id",
+    "5709/spk2",
+    "--code-commit",
+    "9c553884",
+    "--id-key",
+    "reply_id",
+    "--text-key",
+    "text",
+    "--pair-key",
+    "language_pair",
+    "--team-key",
+    "source_team"
+  ],
+  "earlier_argv": [],
+  "fake": false,
+  "fallbacks": {
+    "frontend_load": {
+      "failed": [],
+      "step": "shipped"
+    }
+  },
+  "frontend": {
+    "fallback": {
+      "ms_per_span": 49.8,
+      "reader": "gemma-4-e4b+fuzzy+xlit",
+      "spans_read": 11,
+      "spans_sent": 11,
+      "warmup_s": 8.8,
+      "xlit_changed": 0,
+      "xlit_ms_per_word": 12.4,
+      "xlit_read": 1,
+      "xlit_sent": 1
+    },
+    "levels": {
+      "full": 50
+    },
+    "sense": {
+      "forms": 1,
+      "left": 1,
+      "margin": 2.4127831235527992,
+      "ms_per_form": 83.0,
+      "over_rules": 0,
+      "parts": 2,
+      "picked": 0,
+      "system": "lora",
+      "unknown": 0
+    },
+    "settings": {
+      "attrs": true,
+      "bridge": true,
+      "codes": "en",
+      "e4b_engine": "auto",
+      "e4b_ple_int8": "auto",
+      "fallback": true,
+      "fb_retrieval": "fuzzy",
+      "names": "reader",
+      "plain_short": true,
+      "sanitize": true,
+      "sense": "lora",
+      "shape_repairs": true,
+      "source_reader": false,
+      "voice_guard": false,
+      "xlit": "freq",
+      "xlit_fallback": true
+    },
+    "xlit_freq": {
+      "fallback_called": 1,
+      "fallback_changed": 0,
+      "fallback_flagged": 1,
+      "ranked": 15
+    }
+  },
+  "git_commit": "9c553884",
+  "git_dirty": false,
+  "models": {
+    "ENCODER": "weights/muril-large-cased",
+    "FB_LLM": "models/gemma-4-e4b-it",
+    "LLM_MODEL": "sarvam-m",
+    "LLM_URL": "",
+    "MLM": "models/muril-base-cased",
+    "SARVAM_REVISION": "01534a53c46f2788e392dbb3d994e0fa8f04d3fd",
+    "SENSE_LORA": "weights/sense_lora_large_2",
+    "SENSE_PAIR": "",
+    "TAGGER_DIR": "tagger_lora_large/tagger_lora_large.pt",
+    "XLIT_DIR": "models/indicxlit"
+  },
+  "prompt_sha256": {
+    "en.wav": "fc3be37ed2a6206d0ea942c84d8aba7e99cf46020e79c7bf4261a92d0b0a0804"
+  },
+  "seed": 20261203,
+  "settings": {
+    "attrs": true,
+    "bridge": true,
+    "codes": "en",
+    "e4b_engine": "auto",
+    "e4b_ple_int8": "auto",
+    "fallback": true,
+    "fb_retrieval": "fuzzy",
+    "names": "reader",
+    "plain_short": true,
+    "sanitize": true,
+    "sense": "lora",
+    "shape_repairs": true,
+    "source_reader": false,
+    "voice_guard": false,
+    "xlit": "freq",
+    "xlit_fallback": true
+  },
+  "systems": [
+    "ours",
+    "baseline"
+  ],
+  "voice": {
+    "bridge": false,
+    "part2": {
+      "found": true,
+      "p2_seed_base": 42,
+      "part2_commit": "",
+      "script": "scripts/run_inference.sh",
+      "seed_rule": "seed_for(key) = int(sha1(f'{P2_SEED}|{key}')[:8], 16), + the chunk index; key = part3|<seed>|<pair>|<pooled id>",
+      "system": "final"
+    }
+  }
+}

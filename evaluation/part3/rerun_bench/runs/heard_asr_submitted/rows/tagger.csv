@@ -1,0 +1,166 @@
+id,pair,slice,group,cls,surface,tag_types,tag_ok
+6522/hi-en_10,hi-en,released,fact,MONEY,"₹10,000",,False
+6522/hi-en_10,hi-en,released,fact,NUMBER,1 air mile,,False
+9984/hi_017,hi-en,released,fact,ID,SRN102938,,False
+9984/hi_017,hi-en,released,fact,DATETIME,4:00 PM,,False
+9984/hi_017,hi-en,released,name,NAME,Priya,,False
+4860/hi_en_019,hi-en,released,fact,MONEY,"₹3,00,000",,False
+4860/hi_en_019,hi-en,released,fact,DATETIME,15/08/2027,,False
+1960/HI065,hi-en,released,fact,MONEY,"₹9,09,090.09",,False
+1960/HI065,hi-en,released,fact,ID,XFER-09A/0009,,False
+1960/HI065,hi-en,released,fact,ID,0000000009,,False
+6522/hi-en_39,hi-en,released,fact,DATETIME,FY 2025-26,,False
+6522/hi-en_39,hi-en,released,fact,MONEY,"₹2,04,899",,False
+6522/hi-en_39,hi-en,released,fact,DATETIME,20th Apr,,False
+6522/hi-en_39,hi-en,released,fact,NUMBER,5%,,False
+6522/hi-en_39,hi-en,released,name,NAME,Jahanvi Jangir,,False
+5709/hi-en-003,hi-en,released,fact,MONEY,₹499,,False
+5709/hi-en-003,hi-en,released,fact,ID,1930,,False
+5709/hi-en-003,hi-en,released,fact,ID,6049,,False
+5709/hi-en-003,hi-en,released,name,NAME,Rohit Malhotra,,False
+7669/hi-en-027,hi-en,released,fact,ID,customer.care@airtel.in,,False
+5624/hien-008,hi-en,released,fact,MONEY,"Rs. 3,450",,False
+5624/hien-008,hi-en,released,fact,DATETIME,05-12-2027,,False
+5624/hien-008,hi-en,released,fact,DATETIME,9th Oct,,False
+5624/hien-008,hi-en,released,fact,ID,karthik.nair80@okaxis,,False
+5624/hien-008,hi-en,released,fact,DATETIME,00:05,,False
+2152/h_49,hi-en,released,fact,MONEY,₹8⅓ lakh,,False
+2152/h_49,hi-en,released,name,NAME,Ankur,,False
+2259/hien_045,hi-en,released,fact,DATETIME,30 November,,False
+2259/hien_045,hi-en,released,fact,ID,110024,,False
+5709/hi-en-024,hi-en,released,fact,ID,5063,,False
+5709/hi-en-024,hi-en,released,fact,MONEY,"₹1,23,456.78",,False
+5709/hi-en-024,hi-en,released,fact,MONEY,"₹6,173",,False
+5709/hi-en-024,hi-en,released,fact,DATETIME,18/12/2026,,False
+5709/hi-en-024,hi-en,released,fact,MONEY,₹750,,False
+5709/hi-en-024,hi-en,released,name,NAME,Padmini Krishnamurthy,,False
+7669/hi-en-022,hi-en,released,fact,ID,B7K9W2,,False
+8914/HE_019,hi-en,released,fact,ID,LAB-A804,,False
+5709/hi-en-015,hi-en,released,fact,NUMBER,2 hafte,,False
+5709/hi-en-015,hi-en,released,fact,MONEY,"₹6,800",,False
+5709/hi-en-015,hi-en,released,fact,MONEY,"₹1,500",,False
+5709/hi-en-015,hi-en,released,fact,ID,Z7384915,,False
+5709/hi-en-015,hi-en,released,fact,DATETIME,20/12/2026,,False
+5709/hi-en-015,hi-en,released,name,NAME,Raghavendra Rao,,False
+5624/hien-043,hi-en,released,fact,DATETIME,17.03.2026,,False
+5624/hien-043,hi-en,released,fact,NUMBER,7-12,,False
+5624/hien-043,hi-en,released,fact,ID,400062,,False
+5624/hien-043,hi-en,released,fact,ID,1800 102 7588,,False
+5624/hien-043,hi-en,released,fact,DATETIME,10–6 baje,,
+7669/hi-en-041,hi-en,released,fact,ID,982374610592,,False
+7669/hi-en-041,hi-en,released,fact,ID,RAJ4102,,False
+7669/hi-en-041,hi-en,released,name,NAME,Mr. Venkatesh,,False
+1960/HI091,hi-en,released,fact,MONEY,₹6.022 crore,,False
+1960/HI091,hi-en,released,fact,MONEY,₹6 crore 22 lakh,,False
+1960/HI091,hi-en,released,fact,ID,EXP-6022/09,,False
+3089/hi-026,hi-en,released,fact,MONEY,₹200.75,,False
+3089/hi-026,hi-en,released,fact,DATETIME,3 November,,False
+9309/R012,hi-en,released,fact,DATETIME,12/12,,False
+9309/R012,hi-en,released,fact,DATETIME,19/12,,False
+9309/R012,hi-en,released,fact,MONEY,"₹3,47,800",,False
+9309/R012,hi-en,released,fact,MONEY,"₹45,000",,False
+9309/R012,hi-en,released,name,NAME,Pushpalata Deshpande,,False
+7669/hi-en-010,hi-en,released,fact,ID,MH 15 DK 4072,,False
+7669/hi-en-010,hi-en,released,fact,DATETIME,subah 10 baje,,False
+3089/hi-003,hi-en,released,fact,MONEY,₹3.75 lakh,,False
+3089/hi-003,hi-en,released,fact,DATETIME,15/02/2027,,False
+3089/hi-003,hi-en,released,fact,NUMBER,6.8%,,False
+5624/hien-049,hi-en,released,fact,DATETIME,03-Nov-26,,False
+5624/hien-049,hi-en,released,fact,DATETIME,1.45 baje,,False
+5624/hien-049,hi-en,released,fact,ID,2890439965,,False
+5624/hien-049,hi-en,released,fact,NUMBER,"4'10""",,False
+5624/hien-049,hi-en,released,fact,NUMBER,7–8,,
+5624/hien-049,hi-en,released,name,NAME,Tamizhselvi,,False
+9309/R055,hi-en,released,fact,MONEY,"₹3,220.50",,False
+9309/R055,hi-en,released,fact,DATETIME,26-10-26,,False
+9309/R055,hi-en,released,fact,ID,998877665544,,False
+9309/R055,hi-en,released,fact,ID,BESC/AP/0099,,False
+9309/R055,hi-en,released,fact,DATETIME,26/11,,False
+9309/R055,hi-en,released,name,NAME,BESCOM,,False
+3962/rep_hi_026,hi-en,released,fact,MONEY,₹2.5 lakh,,False
+3962/rep_hi_026,hi-en,released,fact,DATETIME,4:30 PM,,False
+9984/hi_044,hi-en,released,fact,ID,DL192837,,False
+9984/hi_044,hi-en,released,fact,MONEY,₹450,,False
+9984/hi_044,hi-en,released,fact,DATETIME,25/11/2026,,False
+9984/hi_044,hi-en,released,name,NAME,Karthik,,False
+9984/ta_019,ta-en,released,fact,ID,TXN847561,,False
+9984/ta_019,ta-en,released,fact,DATETIME,02/12/2026,,False
+9984/ta_019,ta-en,released,fact,DATETIME,7:30 PM,,False
+9984/ta_019,ta-en,released,name,NAME,மீரா,,False
+3089/ta-040,ta-en,released,fact,DATETIME,14/03,,False
+3089/ta-040,ta-en,released,fact,DATETIME,9:30,,False
+3089/ta-040,ta-en,released,fact,ID,TN/0412,,False
+6522/ta-en_06,ta-en,released,fact,ID,DL 4471 0928 3365,,False
+6522/ta-en_06,ta-en,released,fact,DATETIME,2:40,,False
+6522/ta-en_06,ta-en,released,fact,NUMBER,48 மணி நேரத்துக்குள்ள,,False
+6522/ta-en_06,ta-en,released,name,NAME,Thirunavukkarasu,,False
+9984/ta_039,ta-en,released,fact,ID,TOKEN847291,,False
+9984/ta_039,ta-en,released,fact,DATETIME,12/11/2026,,False
+9984/ta_039,ta-en,released,name,NAME,ராஜேஷ்,,False
+5624/taen-018,ta-en,released,fact,MONEY,"₹1,999/-",,False
+5624/taen-018,ta-en,released,fact,NUMBER,5–6,,
+5624/taen-018,ta-en,released,fact,DATETIME,06/12,,False
+5624/taen-018,ta-en,released,fact,DATETIME,4.40-க்கு,,False
+5624/taen-018,ta-en,released,fact,NUMBER,"5'2""",,False
+2152/t_35,ta-en,released,fact,DATETIME,1:45,,False
+2152/t_35,ta-en,released,fact,NUMBER,1¾ மணி நேரம்,,False
+2152/t_35,ta-en,released,name,NAME,Seerkazhi,,False
+4860/ta_en_035,ta-en,released,fact,DATETIME,9:20,,False
+4860/ta_en_035,ta-en,released,fact,NUMBER,22,,False
+4860/ta_en_035,ta-en,released,fact,NUMBER,23,,False
+4860/ta_en_035,ta-en,released,fact,MONEY,"₹1,180",,False
+1960/TA062,ta-en,released,fact,MONEY,"₹7,07,707.07",,False
+1960/TA062,ta-en,released,fact,DATETIME,07:07 PM,,False
+1960/TA062,ta-en,released,fact,ID,RTGS/0707/000707,,False
+1960/TA062,ta-en,released,fact,ID,BEN-0077,,False
+1960/TA078,ta-en,released,fact,MONEY,₹0.99,,False
+1960/TA078,ta-en,released,fact,DATETIME,00:00:09.900,,False
+1960/TA078,ta-en,released,fact,ID,PA/0099/INR,,False
+2152/t_30,ta-en,released,fact,NUMBER,40 km/h,,False
+2152/t_30,ta-en,released,fact,ID,TN72A0008,,False
+2152/t_30,ta-en,released,name,NAME,Kuttralam,,False
+1960/TA106,ta-en,released,fact,MONEY,"₹7,099.50",,False
+1960/TA106,ta-en,released,fact,ID,QP7A/026491,,False
+1960/TA106,ta-en,released,name,NAME,Yazhini,,False
+2259/taen_004,ta-en,released,fact,MONEY,"₹58,960",,False
+2259/taen_004,ta-en,released,fact,MONEY,₹320,,False
+2259/taen_004,ta-en,released,fact,MONEY,"₹1,62,140",,False
+7114/P3-T027,ta-en,released,fact,DATETIME,4:30 PM,,False
+2152/t_07,ta-en,released,fact,MONEY,"₹1,00,009.09",,False
+2152/t_07,ta-en,released,fact,DATETIME,09/10/2027,,False
+2152/t_07,ta-en,released,name,NAME,Manivannan,,False
+5709/ta-en-029,ta-en,released,fact,ID,BKXPS2913L,,False
+5709/ta-en-029,ta-en,released,fact,ID,4731 8265 9014,,False
+5709/ta-en-029,ta-en,released,fact,DATETIME,2026-27,,False
+5709/ta-en-029,ta-en,released,fact,MONEY,"₹18,342",,False
+5709/ta-en-029,ta-en,released,fact,DATETIME,31/12/2026,,False
+5709/ta-en-029,ta-en,released,name,NAME,மீனாட்சி சுந்தரம்,,False
+6522/ta-en_04,ta-en,released,fact,NUMBER,20 kg,,False
+6522/ta-en_04,ta-en,released,fact,NUMBER,2 kg,,False
+6522/ta-en_04,ta-en,released,fact,ID,01-G-0412789,,False
+6522/ta-en_04,ta-en,released,fact,DATETIME,25-ஆம் தேதி,,False
+6522/ta-en_04,ta-en,released,name,NAME,அறிவு,,False
+7669/ta-en-005,ta-en,released,fact,DATETIME,27/03/2026,,False
+7669/ta-en-005,ta-en,released,fact,DATETIME,மாலை 4.30 மணி,,False
+7669/ta-en-005,ta-en,released,fact,ID,support@telecare.in,,False
+7669/ta-en-005,ta-en,released,name,NAME,குழந்தைவேல்,,False
+9309/R046,ta-en,released,fact,ID,16723,,False
+9309/R046,ta-en,released,fact,ID,platform 7,,False
+9309/R046,ta-en,released,fact,ID,platform 2,,False
+9309/R046,ta-en,released,fact,DATETIME,19:55,,False
+9309/R046,ta-en,released,name,NAME,Ananthapuri Express,,False
+7669/ta-en-029,ta-en,released,fact,NUMBER,7 லட்சம்,,False
+4860/ta_en_049,ta-en,released,fact,DATETIME,15-ஆம் தேதி,,False
+4860/ta_en_049,ta-en,released,name,NAME,வைஷ்ணவி,,False
+3962/rep_ta_008,ta-en,released,fact,ID,127,,False
+3962/rep_ta_008,ta-en,released,fact,DATETIME,30/10/2026,,False
+5624/taen-047,ta-en,released,fact,MONEY,"₹1,999/-",,False
+5624/taen-047,ta-en,released,fact,DATETIME,21.11.2027,,False
+5624/taen-047,ta-en,released,fact,DATETIME,11/11-க்குள்ள,,False
+5624/taen-047,ta-en,released,fact,NUMBER,0.75%,,False
+5624/taen-047,ta-en,released,fact,DATETIME,2025-26,,False
+5624/taen-047,ta-en,released,fact,MONEY,₹15K,,False
+4860/ta_en_012,ta-en,released,fact,MONEY,₹99.50,,False
+4860/ta_en_003,ta-en,released,fact,MONEY,"₹18,750",,False
+4860/ta_en_003,ta-en,released,fact,DATETIME,5-ஆம் தேதி,,False
+7114/P3-T012,ta-en,released,fact,MONEY,₹1.5 lakh,,False

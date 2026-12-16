@@ -1,0 +1,67 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Inter,38,&H00F0F6FC,&H00F0F6FC,&H50080B10,&H50080B10,0,0,0,0,100,100,0,0,3,10,0,2,200,200,34,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.24,0:00:03.46,Sub,,0,0,0,,Imagine you have just 9 seconds\Nof someone speaking Hindi.
+Dialogue: 0,0:00:03.50,0:00:06.54,Sub,,0,0,0,,Can you make that exact voice\Nspeak Bhojpuri like a native,
+Dialogue: 0,0:00:06.58,0:00:10.75,Sub,,0,0,0,,and read messy, bilingual phone replies\Nwithout ever messing up a number?
+Dialogue: 0,0:00:11.21,0:00:14.33,Sub,,0,0,0,,Before a model can speak Bhojpuri,\Nit needs training data.
+Dialogue: 0,0:00:14.37,0:00:19.09,Sub,,0,0,0,,Vaani has nearly 500 hours of Bhojpuri\Naudio, but 95% is untranscribed.
+Dialogue: 0,0:00:19.13,0:00:22.08,Sub,,0,0,0,,The baseline recipe only cleans\Nthe human-transcribed clips,
+Dialogue: 0,0:00:22.12,0:00:23.81,Sub,,0,0,0,,leaving just 24 hours.
+Dialogue: 0,0:00:24.03,0:00:26.29,Sub,,0,0,0,,Our Part 1 pipeline\Nunlocks the whole pool.
+Dialogue: 0,0:00:26.33,0:00:29.42,Sub,,0,0,0,,A language filter strips\N71 hours of Hindi bleed-through.
+Dialogue: 0,0:00:29.46,0:00:31.02,Sub,,0,0,0,,A speech gate drops dead air.
+Dialogue: 0,0:00:31.06,0:00:35.43,Sub,,0,0,0,,Automatic speech recognition with a trained\NByT5 corrector cleans the transcripts,
+Dialogue: 0,0:00:35.47,0:00:38.16,Sub,,0,0,0,,and a lexicon restores English\Nloanwords to Latin script,
+Dialogue: 0,0:00:38.20,0:00:41.80,Sub,,0,0,0,,giving us 374 hours, 15 times more data.
+Dialogue: 0,0:00:42.02,0:00:44.84,Sub,,0,0,0,,That cuts severe Bhojpuri\Nbreakdown clips nearly fourfold,
+Dialogue: 0,0:00:44.88,0:00:47.46,Sub,,0,0,0,,and gives us a rich native\Nspeaker bank for Part 2.
+Dialogue: 0,0:00:48.26,0:00:50.67,Sub,,0,0,0,,In Part 2, we want one\Nshort clip to speak Hindi,
+Dialogue: 0,0:00:50.71,0:00:53.37,Sub,,0,0,0,,Tamil, English and Bhojpuri\Nin that same person's voice.
+Dialogue: 0,0:00:53.41,0:00:57.10,Sub,,0,0,0,,The baseline, zero-shot OmniVoice,\Nclones the enrollment directly,
+Dialogue: 0,0:00:57.14,0:01:00.70,Sub,,0,0,0,,keeping the voice but carrying over\Nthe source accent and room noise.
+Dialogue: 0,0:01:00.96,0:01:04.14,Sub,,0,0,0,,So we cascade. We denoise the clip,\Npick the nearest native donor,
+Dialogue: 0,0:01:04.18,0:01:06.59,Sub,,0,0,0,,convert their speech into our\Nspeaker's voice with Seed-VC,
+Dialogue: 0,0:01:06.63,0:01:09.57,Sub,,0,0,0,,and feed both halves to\Nour LoRA-adapted OmniVoice.
+Dialogue: 0,0:01:09.61,0:01:14.51,Sub,,0,0,0,,Character errors drop across languages,\Nfrom 22.4 to 19.9% in Bhojpuri,
+Dialogue: 0,0:01:14.55,0:01:18.21,Sub,,0,0,0,,and 11.7 to 9.3% in Hindi.
+Dialogue: 0,0:01:18.48,0:01:21.30,Sub,,0,0,0,,Here is our speaker's\N9-second Hindi recording.
+Dialogue: 0,0:01:30.90,0:01:33.63,Sub,,0,0,0,,Now the same voice reading\Na Bhojpuri flood warning.
+Dialogue: 0,0:01:33.76,0:01:34.90,Sub,,0,0,0,,Baseline first.
+Dialogue: 0,0:01:43.33,0:01:44.75,Sub,,0,0,0,,And now ours.
+Dialogue: 0,0:01:55.24,0:01:57.80,Sub,,0,0,0,,Now that the voice can\Nspeak 4 languages cleanly,
+Dialogue: 0,0:01:57.84,0:02:01.15,Sub,,0,0,0,,what happens when it has to read\Na live, code-mixed agent reply?
+Dialogue: 0,0:02:01.57,0:02:05.47,Sub,,0,0,0,,The Part 3 baseline asks a\N24-billion-parameter language model,
+Dialogue: 0,0:02:05.51,0:02:08.65,Sub,,0,0,0,,Sarvam-M, to rewrite the\Nwhole reply as spoken words.
+Dialogue: 0,0:02:08.69,0:02:11.24,Sub,,0,0,0,,The caller waits two and a\Nhalf seconds of dead air.
+Dialogue: 0,0:02:11.28,0:02:14.21,Sub,,0,0,0,,Because a language model\Ngenerates text token by token,
+Dialogue: 0,0:02:14.25,0:02:16.40,Sub,,0,0,0,,it is still prone to making mistakes.
+Dialogue: 0,0:02:16.59,0:02:19.22,Sub,,0,0,0,,Instead, we separate\Ncontext from arithmetic.
+Dialogue: 0,0:02:19.26,0:02:23.18,Sub,,0,0,0,,A lightweight MuRIL tagger marks each word's\Nlanguage and span type without writing
+Dialogue: 0,0:02:23.22,0:02:26.38,Sub,,0,0,0,,a single digit. Deterministic\Nrules expand every number and code,
+Dialogue: 0,0:02:26.42,0:02:29.19,Sub,,0,0,0,,with a grammar-locked\Nfallback only if no rule fits.
+Dialogue: 0,0:02:29.23,0:02:32.22,Sub,,0,0,0,,And the whole reply is ready\Nin just 20 milliseconds.
+Dialogue: 0,0:02:32.38,0:02:34.45,Sub,,0,0,0,,Listen to a real\NHindi-English prescription.
+Dialogue: 0,0:02:34.49,0:02:35.69,Sub,,0,0,0,,Watch the fever temperature.
+Dialogue: 0,0:02:35.73,0:02:37.14,Sub,,0,0,0,,Sarvam-M first.
+Dialogue: 0,0:02:51.30,0:02:53.16,Sub,,0,0,0,,Now our frontend, same voice.
+Dialogue: 0,0:03:05.98,0:03:08.51,Sub,,0,0,0,,Now a Tamil bank alert with\Na 12-digit account number.
+Dialogue: 0,0:03:08.55,0:03:09.96,Sub,,0,0,0,,Sarvam-M first.
+Dialogue: 0,0:03:19.68,0:03:21.30,Sub,,0,0,0,,Now ours, chunked in groups of 4.
+Dialogue: 0,0:03:31.08,0:03:32.23,Sub,,0,0,0,,We rarely fail,
+Dialogue: 0,0:03:32.41,0:03:33.67,Sub,,0,0,0,,but here is one case.
+Dialogue: 0,0:03:33.71,0:03:37.20,Sub,,0,0,0,,4 foot 10 is read as "4 and 10",\Nso the feet and inches are lost.
+Dialogue: 0,0:03:40.41,0:03:45.82,Sub,,0,0,0,,Across 500 test replies, we score\N93% versus 66.8% for Sarvam-M,
+Dialogue: 0,0:03:45.86,0:03:48.74,Sub,,0,0,0,,and 90.8% on hand-written replies.
+Dialogue: 0,0:03:49.70,0:03:51.28,Sub,,0,0,0,,Oh, and one fun fact:
+Dialogue: 0,0:03:51.32,0:03:54.75,Sub,,0,0,0,,this entire narration was generated\Nusing our voice cloning system,
+Dialogue: 0,0:03:54.79,0:03:57.41,Sub,,0,0,0,,from a 20-second clip of\Nthe original narrator.

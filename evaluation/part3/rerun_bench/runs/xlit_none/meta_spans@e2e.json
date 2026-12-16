@@ -1,0 +1,43 @@
+{
+ "system": "spans@e2e",
+ "n": 50,
+ "seconds": 0.814603328704834,
+ "ms_per_reply": 16.29206657409668,
+ "errors": 0,
+ "settings": {
+  "attrs": true,
+  "plain_short": true,
+  "source_reader": false,
+  "bridge": true,
+  "fallback": true,
+  "xlit": "none",
+  "xlit_fallback": true,
+  "fb_retrieval": "fuzzy",
+  "sanitize": true,
+  "voice_guard": false,
+  "codes": "en",
+  "sense": "lora",
+  "shape_repairs": true,
+  "e4b_engine": "auto",
+  "e4b_ple_int8": "auto",
+  "names": "reader"
+ },
+ "fallback": {
+  "reader": "gemma-4-e4b+fuzzy+xlit",
+  "spans_sent": 11,
+  "spans_read": 11,
+  "ms_per_span": 52.1,
+  "warmup_s": 9.1
+ },
+ "sense": {
+  "system": "lora",
+  "forms": 0,
+  "left": 0,
+  "picked": 0,
+  "over_rules": 0,
+  "unknown": 0,
+  "ms_per_form": 0.0,
+  "margin": 2.4127831235527992,
+  "parts": 2
+ }
+}

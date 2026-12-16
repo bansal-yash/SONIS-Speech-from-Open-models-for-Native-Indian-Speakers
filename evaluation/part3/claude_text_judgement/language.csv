@@ -1,0 +1,51 @@
+n,ours,baseline,note
+1,0,0,ours: mile written मिले (Hindi word); baseline: Hindi left in Latin script
+2,1,1,ours: behen written बेहें (misspelt; still Hindi)
+3,1,1,
+4,1,1,
+5,1,1,baseline translates Mrs. to श्रीमती and baaki to बकाया
+6,1,1,
+7,1,1,
+8,1,1,
+9,1,1,baseline: anudaan becomes दान
+10,1,1,
+11,1,1,
+12,0,1,ours: Main gate written मैं gate (Hindi 'I')
+13,1,1,
+14,1,1,baseline translates Mr. to श्री
+15,1,1,
+16,1,1,
+17,1,1,
+18,1,1,
+19,1,1,baseline translates Situation to स्थिति
+20,1,1,
+21,1,1,
+22,1,1,
+23,1,1,
+24,1,1,
+25,1,1,
+26,1,0,baseline: Devanagari letters inside Tamil words
+27,1,1,
+28,1,1,
+29,1,1,
+30,1,0,baseline: the Tamil reply rewritten in Hindi
+31,1,1,
+32,1,0,baseline: the Tamil reply translated into Hindi
+33,1,0,baseline: the Tamil reply rewritten in Hindi
+34,1,1,
+35,1,1,
+36,1,0,baseline: the Tamil reply translated into Hindi
+37,1,1,baseline: பவுன் becomes பவுண்ட்
+38,1,0,baseline: the Tamil reply translated into Hindi
+39,1,0,baseline: the Tamil reply translated into Hindi
+40,1,1,
+41,1,1,
+42,1,0,baseline: Devanagari letters inside Tamil words
+43,1,0,baseline: Devanagari and Malayalam letters inside Tamil words
+44,1,1,
+45,1,1,
+46,1,1,
+47,1,0,baseline: the Tamil reply rewritten in Hindi
+48,1,1,
+49,1,1,
+50,1,1,

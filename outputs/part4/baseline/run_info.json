@@ -1,0 +1,114 @@
+{
+  "system": "Part 4 baselines (one public evaluator per criterion)",
+  "code": {
+    "commit": "9c553884f75f59018a53600bf26180bae001f42f",
+    "branch": "main",
+    "folder_in_repository": "part4/",
+    "tracked_files_modified": false
+  },
+  "versions": {
+    "python": "3.14.2",
+    "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "pandas": "3.1.0",
+    "soundfile": "0.14.0",
+    "librosa": "1.0.0",
+    "onnxruntime": "1.31.1",
+    "torch": "2.14.1",
+    "transformers": "5.20.2",
+    "av": "19.0.2"
+  },
+  "baselines": {
+    "naturalness": {
+      "model": "UTMOS22 strong (SpeechMOS port, third_party/speechmos)",
+      "checkpoint_url": "https://github.com/tarepan/SpeechMOS/releases/download/v1.0.0/utmos22_strong_step7459_v1.pt",
+      "checkpoint_sha256": "38aa51ab79e2a4e09a1449758a4b37e9cbb2e8235a49662a732d33a9ba1e9bff",
+      "command": "naturalness.score --model utmos"
+    },
+    "speaker_similarity": {
+      "model": "microsoft/wavlm-base-plus-sv",
+      "revision": "feb593a6c23c1cc3d9510425c29b0a14d2b07b1e",
+      "command": "speaker_similarity.score --method wavlm_sv"
+    },
+    "pronunciation": {
+      "model": "ai4bharat/indic-conformer-600m-multilingual",
+      "revision": "2a77d305038dfc502fd9464e7d028b90381976cb",
+      "tokenizers": "AI4Bharat/IndicVoices@1d4c3cf3842760e6a03c7f8bac5de30a2740a956",
+      "command": "baselines.pron_indicconformer_gop",
+      "run_info": null
+    }
+  },
+  "seed": 20261203,
+  "command": [
+    "scoring/make_part4_outputs.py",
+    "--input_manifest",
+    "../scratch/endterm/full/manifest.csv",
+    "--seed",
+    "20261203",
+    "--python",
+    "python3.14",
+    "--device",
+    "cpu",
+    "--pron_python",
+    "pronunciation/.venv/bin/python",
+    "--no_lock",
+    "--output_dir",
+    "baseline"
+  ],
+  "lock": "none",
+  "rows": 3620,
+  "criteria": [
+    "naturalness",
+    "pronunciation",
+    "speaker_similarity"
+  ],
+  "stage_exit_codes": {
+    "naturalness": 0,
+    "speaker_similarity": 0,
+    "pronunciation": 0
+  },
+  "input_manifest_sha256": "8807296e59f60e85bc9ff4ffe83f369e4a5340c5786a467a3a2d3bd5613c56df",
+  "output_csv": "part4_baseline_scores.csv",
+  "output_csv_sha256": "8ffb9818386a70216136f42be40615cb8c31c145922b7a883fc9509c84d7bfbc",
+  "fallback_log_lines": {
+    "naturalness": [],
+    "speaker_similarity": [
+      "[speaker_similarity] 8914/ta_0045: fallback neutral score 0.798002690076828 (clip unusable)"
+    ],
+    "pronunciation": []
+  },
+  "neutral_fallback_counts": {
+    "naturalness": {
+      "hi": {
+        "neutral": 0,
+        "scorable": 1813
+      },
+      "ta": {
+        "neutral": 0,
+        "scorable": 1807
+      }
+    },
+    "pronunciation": {
+      "hi": {
+        "neutral": 0,
+        "scorable": 1813
+      },
+      "ta": {
+        "neutral": 0,
+        "scorable": 1807
+      }
+    },
+    "speaker_similarity": {
+      "hi": {
+        "neutral": 0,
+        "scorable": 1813
+      },
+      "ta": {
+        "neutral": 1,
+        "scorable": 1807
+      }
+    }
+  }
+}

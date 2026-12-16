@@ -1,0 +1,136 @@
+{
+  "system": "Part 4 combined run",
+  "code": {
+    "commit": "9c553884f75f59018a53600bf26180bae001f42f",
+    "branch": "main",
+    "folder_in_repository": "part4/",
+    "tracked_files_modified": false
+  },
+  "versions": {
+    "python": "3.14.2",
+    "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "pandas": "3.1.0",
+    "soundfile": "0.14.0",
+    "librosa": "1.0.0",
+    "onnxruntime": "1.31.1",
+    "torch": "2.14.1",
+    "transformers": "5.20.2",
+    "av": "19.0.2"
+  },
+  "model_revisions": {
+    "pronunciation": {
+      "Hindi": "ai4bharat/indic-conformer-600m-multilingual@2a77d305038dfc502fd9464e7d028b90381976cb (tokenizer IndicVoices@1d4c3cf3842760e6a03c7f8bac5de30a2740a956)",
+      "Tamil": "P6 ensemble (p6_tamil.py): facebook/mms-1b-all@3d33597edbdaaba14a8e858e2c8caa76e3cec0cd (tam) + cdactvm/w2v-bert-tamil_new@e21e77a7dd38161a2bb90be07dcaeabb1767bb28 + ai4bharat/indic-conformer-600m-multilingual CTC head (revision of the local snapshot: fd8f3422/2a77d305)"
+    },
+    "files": {
+      "naturalness_e52_weights": {
+        "path": "models/naturalness_e52.npz",
+        "sha256": "dd9cb2058fa22801dac8bcbf7ae744b9106cd3c16212aa6ab32adf0e8afc6cd4"
+      },
+      "naturalness_e31_raw_weights": {
+        "path": "models/naturalness_e31_raw.npz",
+        "sha256": "e39c1204bb7f72629806456b8925a1abaf24c1dd8e838e50f0002f4133bf4ee4"
+      },
+      "speaker_params": {
+        "path": "speaker_similarity/params.json",
+        "sha256": "8491717dc3f622cf2c0627eccf8a0a8aa7d56ed9ebdff8fed313735ec105a2e6"
+      },
+      "pronunciation_freeze": {
+        "path": "pronunciation/freeze.txt",
+        "sha256": "8f718a134e32a92c2d96334677cec452b995bf791cf8e044b047686f6dd1e3a2"
+      }
+    },
+    "naturalness_model": "e31_raw",
+    "speaker_method": "campp_ecapa"
+  },
+  "seed": 20261203,
+  "command": [
+    "scoring/make_part4_outputs.py",
+    "--input_manifest",
+    "../scratch/endterm/full/manifest.csv",
+    "--seed",
+    "20261203",
+    "--python",
+    "python3.14",
+    "--device",
+    "cpu",
+    "--pron_python",
+    "pronunciation/.venv/bin/python",
+    "--no_lock",
+    "--output_dir",
+    "system"
+  ],
+  "lock": "none",
+  "rows": 3620,
+  "criteria": [
+    "naturalness",
+    "pronunciation",
+    "speaker_similarity"
+  ],
+  "stage_exit_codes": {
+    "naturalness": 0,
+    "speaker_similarity": 0,
+    "pronunciation": 0
+  },
+  "input_manifest_sha256": "8807296e59f60e85bc9ff4ffe83f369e4a5340c5786a467a3a2d3bd5613c56df",
+  "output_csv": "part4_scores.csv",
+  "output_csv_sha256": "a82f93270db4ce179fbf0df25ed09ffb2a4d9bda6418d1e542d79cbb8a08ff78",
+  "fallback_rows": {
+    "naturalness_log_lines": [],
+    "speaker_similarity_log_lines": [
+      "[speaker_similarity] 8914/ta_0045: fallback neutral score -0.2789387106895447 (clip unusable)"
+    ],
+    "pronunciation": [
+      {
+        "clip_id": "3962/hi_svara_006",
+        "reason": "fallback: ValueError: zero-size array to reduction operation maximum which has no identity",
+        "neutral_score": 0.5
+      },
+      {
+        "clip_id": "9984/hi_0113",
+        "reason": "fallback: ValueError: zero-size array to reduction operation maximum which has no identity",
+        "neutral_score": 0.5
+      },
+      {
+        "clip_id": "9984/hi_0123",
+        "reason": "fallback: ValueError: zero-size array to reduction operation maximum which has no identity",
+        "neutral_score": 0.5
+      }
+    ]
+  },
+  "neutral_fallback_counts": {
+    "naturalness": {
+      "hi": {
+        "neutral": 0,
+        "scorable": 1813
+      },
+      "ta": {
+        "neutral": 0,
+        "scorable": 1807
+      }
+    },
+    "pronunciation": {
+      "hi": {
+        "neutral": 3,
+        "scorable": 1813
+      },
+      "ta": {
+        "neutral": 0,
+        "scorable": 1807
+      }
+    },
+    "speaker_similarity": {
+      "hi": {
+        "neutral": 0,
+        "scorable": 1813
+      },
+      "ta": {
+        "neutral": 1,
+        "scorable": 1807
+      }
+    }
+  }
+}
